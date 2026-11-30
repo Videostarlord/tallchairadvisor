@@ -1,32 +1,9 @@
 {
-  "data": {
-    "source": "data/clarity/latest.json",
-    "pulledAt": "2026-11-27T19:23:32.001Z",
-    "ageHours": 35.4,
-    "slaHours": 192,
-    "numOfDays": 2,
-    "pageCount": 28,
-    "deviceSplit": {
-      "mobile": 0.408,
-      "pc": 0.592,
-      "other": 0
-    },
-    "alertCount": 16,
-    "alertsByIssue": {
-      "low-scroll-depth": 16
-    },
-    "credential": {
-      "envVar": "CLARITY_TOKEN",
-      "present": true,
-      "live": true,
-      "checkedAt": "2026-11-29T06:50:02.618Z",
-      "detail": null
-    }
-  },
+  "data": null,
   "meta": {
-    "collectedAt": "2026-11-29T06:50:03.485Z",
-    "rowCount": 28,
-    "healthy": true,
-    "reason": null
+    "collectedAt": "2026-11-30T07:32:41.001Z",
+    "rowCount": 0,
+    "healthy": false,
+    "reason": "data/clarity/latest.json: schema requires 'deviceSplit.other' (number); key absent. (Clarity latest). data/clarity/latest.json is written by `npm run agent:clarity-history` (clarity-history.yml + the Monday workflow)."
   }
 }
