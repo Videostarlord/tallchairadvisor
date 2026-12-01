@@ -1,6 +1,6 @@
-# Session Brief — 2026-11-30
+# Session Brief — 2026-12-01
 
-_Generated 2026-11-30T07:33:54.320Z. Deterministic, no model call. Everything below is joined from the pipeline's own data._
+_Generated 2026-12-01T15:27:27.848Z. Deterministic, no model call. Everything below is joined from the pipeline's own data._
 
 ## ⚠ Could not read
 
@@ -16,36 +16,34 @@ Nothing below draws on these. A source named here was NOT consulted:
 
 ## Traffic
 
-- **GSC 90d:** 37,036 impressions, **271 clicks**, CTR 0.732%, avg position 8.5
-- **Momentum:** Impressions up 1.7% WoW (2326 vs 2288), clicks down 7.7% (24 vs 26), avg position stable
-- **GA4 28d:** 769 sessions total — but Direct is 534 (69%), engagement 29.8%, 78s.
-  **Treat ~238 non-Direct sessions as the real number.** Site-wide GA4 engagement metrics are not trustworthy while Direct dominates.
-  - Direct: 534 (69.4%)
-  - Organic Search: 215 (28.0%)
-  - AI Assistant: 12 (1.6%)
-  - Unassigned: 7 (0.9%)
-  - Referral: 4 (0.5%)
+- **GSC 90d:** 36,000 impressions, **297 clicks**, CTR 0.825%, avg position 8.3
+- **Momentum:** Impressions up 75.3% WoW (4078 vs 2326), clicks up 108.3% (50 vs 24), avg position stable
+- **GA4 28d:** 893 sessions total — but Direct is 588 (66%), engagement 30.9%, 85s.
+  **Treat ~306 non-Direct sessions as the real number.** Site-wide GA4 engagement metrics are not trustworthy while Direct dominates.
+  - Direct: 588 (65.8%)
+  - Organic Search: 278 (31.1%)
+  - AI Assistant: 18 (2.0%)
+  - Unassigned: 6 (0.7%)
+  - Referral: 4 (0.4%)
 
 ## Opportunity (scored on ADDRESSABLE impressions)
 
 | page | type | score | addressable | of total | pos |
 |---|---|---:|---:|---:|---:|
-| /monitor-arm-tall-people/ | near-p1 | 670.8 | 2046 | 3038 | 6.1 |
-| /chairs/herman-miller-aeron/size-guide/ | content-depth | 545 | 471 | 1090 | 21.5 |
-| /chairs/herman-miller-aeron/ | content-depth | 297.5 | 255 | 595 | 25.3 |
-| /review/leap-plus/ | near-p1 | 186.4 | 727 | 4772 | 7.8 |
-| /office-chairs-for-6-foot-3/ | near-p1 | 150.4 | 534 | 534 | 7.1 |
-| /chair-headrest-tall-people/ | near-p1 | 138.9 | 500 | 500 | 7.2 |
-| /chairs/steelcase-gesture/weight-limit/ | near-p1 | 137.1 | 521 | 521 | 7.6 |
-| /chairs/steelcase-leap-plus/tall-people/ | near-p1 | 126.5 | 487 | 487 | 7.7 |
+| /monitor-arm-tall-people/ | near-p1 | 709.7 | 2129 | 3120 | 6.0 |
+| /chairs/herman-miller-aeron/size-guide/ | content-depth | 689.5 | 538 | 1379 | 18.9 |
+| /chairs/herman-miller-aeron/ | content-depth | 329 | 313 | 658 | 24.7 |
+| /office-chairs-for-6-foot-4/ | near-p1 | 168 | 504 | 504 | 6.0 |
+| /office-chairs-for-tall-people/ | near-p1 | 167.1 | 610 | 3959 | 7.3 |
+| /office-chairs-for-6-foot-3/ | near-p1 | 149.1 | 522 | 522 | 7.0 |
+| /chairs/steelcase-gesture/weight-limit/ | near-p1 | 137.3 | 515 | 515 | 7.5 |
+| /review/leap-plus/ | near-p1 | 133.5 | 514 | 3174 | 7.7 |
 
-**5 page(s) are AI/agent retrieval, not human demand — do not plan CTR work on these:**
+**3 page(s) are AI/agent retrieval, not human demand — do not plan CTR work on these:**
 
-- `/office-chairs-for-tall-people/` — 3,353 impressions, only 14.2% carry a named query. GEO asset; judge on AI-assistant referrals.
-- `/correct-chair-dimensions/` — 4,452 impressions, only 8.6% carry a named query. GEO asset; judge on AI-assistant referrals.
-- `/chairs/herman-miller-aeron/tall-people/` — 1,279 impressions, only 3.0% carry a named query. GEO asset; judge on AI-assistant referrals.
-- `/review/gesture/` — 2,655 impressions, only 12.6% carry a named query. GEO asset; judge on AI-assistant referrals.
-- `/knee-pain-seat-depth/` — 4,414 impressions, only 3.0% carry a named query. GEO asset; judge on AI-assistant referrals.
+- `/correct-chair-dimensions/` — 4,097 impressions, only 8.3% carry a named query. GEO asset; judge on AI-assistant referrals.
+- `/chairs/herman-miller-aeron/tall-people/` — 1,166 impressions, only 3.0% carry a named query. GEO asset; judge on AI-assistant referrals.
+- `/knee-pain-seat-depth/` — 3,943 impressions, only 3.0% carry a named query. GEO asset; judge on AI-assistant referrals.
 
 ## Conversion join — affiliate clicks × scroll depth × CTA position
 
@@ -62,12 +60,12 @@ _Needs both GA4 and Clarity; one or both were unreadable this run._
 ## Open work the pipeline is tracking
 
 - Ledger: {"open": 0, "closed": 64, "escalated": 1, "regressed": 4, "total": 69, "retractedSkipped": 0}
-  - **/best-office-chairs-under-500/** — position 10.5 does not satisfy < 9.1
+  - **/best-office-chairs-under-500/** — position 10.6 does not satisfy < 9.1
   - **collector:clarity** — collector clarity unhealthy — data/clarity/latest.json: schema requires 'deviceSplit.other' (number); key absent. (Clarity latest). data/clarity/latest.json is written by `npm run agent:clarity-history` (clarity-history.yml + the Monday workflow).
   - **/correct-chair-dimensions/** — missing Direct Answer block
-  - **collector:amazon** — collector amazon unhealthy — affiliate data is 74 days stale — newest export is raw/affiliate/2026-09-17-amazon-associates-report.md (2026-09-17, dated by filename), SLA is 7 days. Amazon Associates → Reports → Download Report (all four: Category, Linked Product, Top Sellers, Tracking ID). Drop the CSVs in raw/affiliate/YYYY-MM-DD-amazon-csv/ and RECORD THE SELECTED DATE RANGE — the CSV does not contain it, and a window that is guessed rather than recorded has already caused one export in this archive to be misread as a second positive month. Amazon Associates exposes no reporting API for individual associates (PRD §4, §10.2), and the 2026-08-09 session-replay workaround was retired 2026-08-26 — see wiki/synthesis/decisions-log.md. Affiliate data is hand-exported by Jackson. This collector reports export staleness only; it never pulls, estimates, or infers affiliate revenue.
+  - **collector:amazon** — collector amazon unhealthy — affiliate data is 75 days stale — newest export is raw/affiliate/2026-09-17-amazon-associates-report.md (2026-09-17, dated by filename), SLA is 7 days. Amazon Associates → Reports → Download Report (all four: Category, Linked Product, Top Sellers, Tracking ID). Drop the CSVs in raw/affiliate/YYYY-MM-DD-amazon-csv/ and RECORD THE SELECTED DATE RANGE — the CSV does not contain it, and a window that is guessed rather than recorded has already caused one export in this archive to be misread as a second positive month. Amazon Associates exposes no reporting API for individual associates (PRD §4, §10.2), and the 2026-08-09 session-replay workaround was retired 2026-08-26 — see wiki/synthesis/decisions-log.md. Affiliate data is hand-exported by Jackson. This collector reports export staleness only; it never pulls, estimates, or infers affiliate revenue.
   - **/chair-specs/** — meta description is 215 chars, outside [130, 165]
-  - **/best-office-chairs-under-500/** — position 10.5 does not satisfy < 9.1
+  - **/best-office-chairs-under-500/** — position 10.6 does not satisfy < 9.1
 
 ---
 
