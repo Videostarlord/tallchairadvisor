@@ -1,7 +1,7 @@
 {
-  "collectedAt": "2026-12-01T15:26:13.033Z",
-  "finishedAt": "2026-12-01T15:27:26.124Z",
-  "durationMs": 73091,
+  "collectedAt": "2026-12-02T21:03:16.566Z",
+  "finishedAt": "2026-12-02T21:04:30.370Z",
+  "durationMs": 73804,
   "healthy": false,
   "healthyCount": 5,
   "total": 7,
@@ -13,7 +13,7 @@
     },
     {
       "name": "amazon",
-      "reason": "affiliate data is 75 days stale — newest export is raw/affiliate/2026-09-17-amazon-associates-report.md (2026-09-17, dated by filename), SLA is 7 days. Amazon Associates → Reports → Download Report (all four: Category, Linked Product, Top Sellers, Tracking ID). Drop the CSVs in raw/affiliate/YYYY-MM-DD-amazon-csv/ and RECORD THE SELECTED DATE RANGE — the CSV does not contain it, and a window that is guessed rather than recorded has already caused one export in this archive to be misread as a second positive month. Amazon Associates exposes no reporting API for individual associates (PRD §4, §10.2), and the 2026-08-09 session-replay workaround was retired 2026-08-26 — see wiki/synthesis/decisions-log.md. Affiliate data is hand-exported by Jackson. This collector reports export staleness only; it never pulls, estimates, or infers affiliate revenue."
+      "reason": "affiliate data is 76 days stale — newest export is raw/affiliate/2026-09-17-amazon-associates-report.md (2026-09-17, dated by filename), SLA is 7 days. Amazon Associates → Reports → Download Report (all four: Category, Linked Product, Top Sellers, Tracking ID). Drop the CSVs in raw/affiliate/YYYY-MM-DD-amazon-csv/ and RECORD THE SELECTED DATE RANGE — the CSV does not contain it, and a window that is guessed rather than recorded has already caused one export in this archive to be misread as a second positive month. Amazon Associates exposes no reporting API for individual associates (PRD §4, §10.2), and the 2026-08-09 session-replay workaround was retired 2026-08-26 — see wiki/synthesis/decisions-log.md. Affiliate data is hand-exported by Jackson. This collector reports export staleness only; it never pulls, estimates, or infers affiliate revenue."
     }
   ],
   "envNameDrift": [],
@@ -34,7 +34,7 @@
         },
         "performance": {
           "pulledAt": "2026-11-30T21:00:00.267Z",
-          "ageHours": 18.4,
+          "ageHours": 48.1,
           "dateRange": {
             "start": "2026-09-01",
             "end": "2026-11-30",
@@ -51,7 +51,7 @@
         },
         "analysis": {
           "generatedAt": "2026-11-30T21:00:00.856Z",
-          "ageHours": 18.4,
+          "ageHours": 48.1,
           "opportunityCount": 47,
           "ctrLeakCount": 19,
           "decayAlertCount": 0
@@ -90,13 +90,13 @@
               "indexingState": "INDEXING_ALLOWED",
               "robotsTxtState": "ALLOWED",
               "pageFetchState": "SUCCESSFUL",
-              "lastCrawlTime": "2026-11-16T05:01:55Z",
+              "lastCrawlTime": "2026-12-01T22:22:04Z",
               "googleCanonical": "https://tallchairadvisor.com/",
               "userCanonical": "https://tallchairadvisor.com/",
               "error": null,
-              "inspectedAt": "2026-11-27T07:47:38.629Z",
-              "fresh": false,
-              "ageDays": 4
+              "inspectedAt": "2026-12-02T21:03:52.612Z",
+              "fresh": true,
+              "ageDays": 0
             },
             {
               "url": "https://tallchairadvisor.com/about/",
@@ -112,7 +112,7 @@
               "error": null,
               "inspectedAt": "2026-11-30T07:33:00.490Z",
               "fresh": false,
-              "ageDays": 1
+              "ageDays": 2
             },
             {
               "url": "https://tallchairadvisor.com/aeron-size-c-vs-leap-plus/",
@@ -128,7 +128,7 @@
               "error": null,
               "inspectedAt": "2026-11-30T07:33:07.929Z",
               "fresh": false,
-              "ageDays": 1
+              "ageDays": 2
             },
             {
               "url": "https://tallchairadvisor.com/aeron-vs-gesture/",
@@ -144,7 +144,7 @@
               "error": null,
               "inspectedAt": "2026-11-30T07:33:15.371Z",
               "fresh": false,
-              "ageDays": 1
+              "ageDays": 2
             },
             {
               "url": "https://tallchairadvisor.com/aeron-vs-leap-plus/",
@@ -160,7 +160,7 @@
               "error": null,
               "inspectedAt": "2026-11-30T07:33:22.786Z",
               "fresh": false,
-              "ageDays": 1
+              "ageDays": 2
             },
             {
               "url": "https://tallchairadvisor.com/back-pain-spine-height/",
@@ -176,7 +176,7 @@
               "error": null,
               "inspectedAt": "2026-11-30T07:33:30.199Z",
               "fresh": false,
-              "ageDays": 1
+              "ageDays": 2
             },
             {
               "url": "https://tallchairadvisor.com/best-big-and-tall-office-chairs/",
@@ -191,8 +191,8 @@
               "userCanonical": "https://tallchairadvisor.com/best-big-and-tall-office-chairs/",
               "error": null,
               "inspectedAt": "2026-12-01T15:27:18.680Z",
-              "fresh": true,
-              "ageDays": 0
+              "fresh": false,
+              "ageDays": 1
             },
             {
               "url": "https://tallchairadvisor.com/best-office-chairs-under-500/",
@@ -207,8 +207,8 @@
               "userCanonical": "https://tallchairadvisor.com/best-office-chairs-under-500/",
               "error": null,
               "inspectedAt": "2026-12-01T15:27:03.596Z",
-              "fresh": true,
-              "ageDays": 0
+              "fresh": false,
+              "ageDays": 1
             },
             {
               "url": "https://tallchairadvisor.com/chair-headrest-tall-people/",
@@ -224,7 +224,7 @@
               "error": null,
               "inspectedAt": "2026-11-30T07:33:37.617Z",
               "fresh": false,
-              "ageDays": 1
+              "ageDays": 2
             },
             {
               "url": "https://tallchairadvisor.com/chair-specs/",
@@ -239,8 +239,8 @@
               "userCanonical": null,
               "error": null,
               "inspectedAt": "2026-12-01T15:26:56.263Z",
-              "fresh": true,
-              "ageDays": 0
+              "fresh": false,
+              "ageDays": 1
             },
             {
               "url": "https://tallchairadvisor.com/chairs/herman-miller-aeron/",
@@ -256,7 +256,7 @@
               "error": null,
               "inspectedAt": "2026-11-29T06:50:09.200Z",
               "fresh": false,
-              "ageDays": 2
+              "ageDays": 3
             },
             {
               "url": "https://tallchairadvisor.com/chairs/herman-miller-aeron/size-guide/",
@@ -272,7 +272,7 @@
               "error": null,
               "inspectedAt": "2026-11-29T06:50:16.462Z",
               "fresh": false,
-              "ageDays": 2
+              "ageDays": 3
             },
             {
               "url": "https://tallchairadvisor.com/chairs/herman-miller-aeron/tall-people/",
@@ -287,8 +287,8 @@
               "userCanonical": "https://tallchairadvisor.com/chairs/herman-miller-aeron/tall-people/",
               "error": null,
               "inspectedAt": "2026-12-01T15:27:26.035Z",
-              "fresh": true,
-              "ageDays": 0
+              "fresh": false,
+              "ageDays": 1
             },
             {
               "url": "https://tallchairadvisor.com/chairs/steelcase-gesture/",
@@ -304,7 +304,7 @@
               "error": null,
               "inspectedAt": "2026-11-29T06:50:23.913Z",
               "fresh": false,
-              "ageDays": 2
+              "ageDays": 3
             },
             {
               "url": "https://tallchairadvisor.com/chairs/steelcase-gesture/seat-depth/",
@@ -318,9 +318,9 @@
               "googleCanonical": "https://tallchairadvisor.com/chairs/steelcase-gesture/seat-depth/",
               "userCanonical": "https://tallchairadvisor.com/chairs/steelcase-gesture/seat-depth/",
               "error": null,
-              "inspectedAt": "2026-11-27T07:47:45.869Z",
-              "fresh": false,
-              "ageDays": 4
+              "inspectedAt": "2026-12-02T21:04:00.581Z",
+              "fresh": true,
+              "ageDays": 0
             },
             {
               "url": "https://tallchairadvisor.com/chairs/steelcase-gesture/weight-limit/",
@@ -334,9 +334,9 @@
               "googleCanonical": "https://tallchairadvisor.com/chairs/steelcase-gesture/weight-limit/",
               "userCanonical": "https://tallchairadvisor.com/chairs/steelcase-gesture/weight-limit/",
               "error": null,
-              "inspectedAt": "2026-11-27T07:48:07.547Z",
-              "fresh": false,
-              "ageDays": 4
+              "inspectedAt": "2026-12-02T21:04:22.779Z",
+              "fresh": true,
+              "ageDays": 0
             },
             {
               "url": "https://tallchairadvisor.com/chairs/steelcase-leap-plus/",
@@ -350,9 +350,9 @@
               "googleCanonical": "https://tallchairadvisor.com/chairs/steelcase-leap-plus/",
               "userCanonical": "https://tallchairadvisor.com/chairs/steelcase-leap-plus/",
               "error": null,
-              "inspectedAt": "2026-11-27T07:48:14.805Z",
-              "fresh": false,
-              "ageDays": 4
+              "inspectedAt": "2026-12-02T21:04:30.306Z",
+              "fresh": true,
+              "ageDays": 0
             },
             {
               "url": "https://tallchairadvisor.com/chairs/steelcase-leap-plus/seat-height/",
@@ -368,7 +368,7 @@
               "error": null,
               "inspectedAt": "2026-11-28T07:16:23.560Z",
               "fresh": false,
-              "ageDays": 3
+              "ageDays": 4
             },
             {
               "url": "https://tallchairadvisor.com/chairs/steelcase-leap-plus/tall-people/",
@@ -384,7 +384,7 @@
               "error": null,
               "inspectedAt": "2026-11-28T07:16:30.803Z",
               "fresh": false,
-              "ageDays": 3
+              "ageDays": 4
             },
             {
               "url": "https://tallchairadvisor.com/chairs/steelcase-leap-plus/weight-limit/",
@@ -400,7 +400,7 @@
               "error": null,
               "inspectedAt": "2026-11-28T07:16:38.095Z",
               "fresh": false,
-              "ageDays": 3
+              "ageDays": 4
             },
             {
               "url": "https://tallchairadvisor.com/correct-chair-dimensions/",
@@ -416,7 +416,7 @@
               "error": null,
               "inspectedAt": "2026-11-30T07:32:45.622Z",
               "fresh": false,
-              "ageDays": 1
+              "ageDays": 2
             },
             {
               "url": "https://tallchairadvisor.com/fit-guides/",
@@ -426,13 +426,13 @@
               "indexingState": "INDEXING_ALLOWED",
               "robotsTxtState": "ALLOWED",
               "pageFetchState": "SUCCESSFUL",
-              "lastCrawlTime": "2026-11-16T15:24:34Z",
+              "lastCrawlTime": "2026-12-01T23:37:03Z",
               "googleCanonical": "https://tallchairadvisor.com/fit-guides/",
               "userCanonical": "https://tallchairadvisor.com/fit-guides/",
               "error": null,
-              "inspectedAt": "2026-11-27T07:47:09.684Z",
-              "fresh": false,
-              "ageDays": 4
+              "inspectedAt": "2026-12-02T21:03:23.139Z",
+              "fresh": true,
+              "ageDays": 0
             },
             {
               "url": "https://tallchairadvisor.com/gesture-vs-leap-plus/",
@@ -448,7 +448,7 @@
               "error": null,
               "inspectedAt": "2026-11-28T07:16:45.634Z",
               "fresh": false,
-              "ageDays": 3
+              "ageDays": 4
             },
             {
               "url": "https://tallchairadvisor.com/heavy-duty-ergonomic-chairs-tall-people/",
@@ -464,7 +464,7 @@
               "error": null,
               "inspectedAt": "2026-11-30T07:33:45.040Z",
               "fresh": false,
-              "ageDays": 1
+              "ageDays": 2
             },
             {
               "url": "https://tallchairadvisor.com/how-to-adjust-chair/",
@@ -478,9 +478,9 @@
               "googleCanonical": "https://tallchairadvisor.com/how-to-adjust-chair/",
               "userCanonical": "https://tallchairadvisor.com/how-to-adjust-chair/",
               "error": null,
-              "inspectedAt": "2026-11-27T07:47:16.933Z",
-              "fresh": false,
-              "ageDays": 4
+              "inspectedAt": "2026-12-02T21:03:30.511Z",
+              "fresh": true,
+              "ageDays": 0
             },
             {
               "url": "https://tallchairadvisor.com/keyboard-tray-tall-people/",
@@ -494,9 +494,9 @@
               "googleCanonical": "https://tallchairadvisor.com/keyboard-tray-tall-people/",
               "userCanonical": "https://tallchairadvisor.com/keyboard-tray-tall-people/",
               "error": null,
-              "inspectedAt": "2026-11-27T07:47:24.154Z",
-              "fresh": false,
-              "ageDays": 4
+              "inspectedAt": "2026-12-02T21:03:37.783Z",
+              "fresh": true,
+              "ageDays": 0
             },
             {
               "url": "https://tallchairadvisor.com/knee-pain-seat-depth/",
@@ -512,7 +512,7 @@
               "error": null,
               "inspectedAt": "2026-11-30T07:32:53.045Z",
               "fresh": false,
-              "ageDays": 1
+              "ageDays": 2
             },
             {
               "url": "https://tallchairadvisor.com/leg-pain-circulation/",
@@ -526,9 +526,9 @@
               "googleCanonical": "https://tallchairadvisor.com/leg-pain-circulation/",
               "userCanonical": "https://tallchairadvisor.com/leg-pain-circulation/",
               "error": null,
-              "inspectedAt": "2026-11-27T07:47:31.387Z",
-              "fresh": false,
-              "ageDays": 4
+              "inspectedAt": "2026-12-02T21:03:45.075Z",
+              "fresh": true,
+              "ageDays": 0
             },
             {
               "url": "https://tallchairadvisor.com/lumbar-support-tall-people/",
@@ -544,7 +544,7 @@
               "error": null,
               "inspectedAt": "2026-11-28T07:16:52.900Z",
               "fresh": false,
-              "ageDays": 3
+              "ageDays": 4
             },
             {
               "url": "https://tallchairadvisor.com/monitor-arm-tall-people/",
@@ -560,7 +560,7 @@
               "error": null,
               "inspectedAt": "2026-11-28T07:17:00.385Z",
               "fresh": false,
-              "ageDays": 3
+              "ageDays": 4
             },
             {
               "url": "https://tallchairadvisor.com/office-chair-lower-back-pain-tall-people/",
@@ -576,7 +576,7 @@
               "error": null,
               "inspectedAt": "2026-11-28T07:17:07.627Z",
               "fresh": false,
-              "ageDays": 3
+              "ageDays": 4
             },
             {
               "url": "https://tallchairadvisor.com/office-chair-return-policy/",
@@ -592,7 +592,7 @@
               "error": null,
               "inspectedAt": "2026-11-28T07:17:15.073Z",
               "fresh": false,
-              "ageDays": 3
+              "ageDays": 4
             },
             {
               "url": "https://tallchairadvisor.com/office-chairs-for-6-foot-3/",
@@ -607,8 +607,8 @@
               "userCanonical": "https://tallchairadvisor.com/office-chairs-for-6-foot-3/",
               "error": null,
               "inspectedAt": "2026-12-01T15:26:19.792Z",
-              "fresh": true,
-              "ageDays": 0
+              "fresh": false,
+              "ageDays": 1
             },
             {
               "url": "https://tallchairadvisor.com/office-chairs-for-6-foot-4/",
@@ -623,8 +623,8 @@
               "userCanonical": "https://tallchairadvisor.com/office-chairs-for-6-foot-4/",
               "error": null,
               "inspectedAt": "2026-12-01T15:26:27.108Z",
-              "fresh": true,
-              "ageDays": 0
+              "fresh": false,
+              "ageDays": 1
             },
             {
               "url": "https://tallchairadvisor.com/office-chairs-for-6-foot-5/",
@@ -639,8 +639,8 @@
               "userCanonical": "https://tallchairadvisor.com/office-chairs-for-6-foot-5/",
               "error": null,
               "inspectedAt": "2026-12-01T15:26:34.377Z",
-              "fresh": true,
-              "ageDays": 0
+              "fresh": false,
+              "ageDays": 1
             },
             {
               "url": "https://tallchairadvisor.com/office-chairs-for-6-foot-6/",
@@ -656,7 +656,7 @@
               "error": null,
               "inspectedAt": "2026-11-29T06:50:31.380Z",
               "fresh": false,
-              "ageDays": 2
+              "ageDays": 3
             },
             {
               "url": "https://tallchairadvisor.com/office-chairs-for-6-foot-7/",
@@ -671,8 +671,8 @@
               "userCanonical": "https://tallchairadvisor.com/office-chairs-for-6-foot-7/",
               "error": null,
               "inspectedAt": "2026-12-01T15:26:41.726Z",
-              "fresh": true,
-              "ageDays": 0
+              "fresh": false,
+              "ageDays": 1
             },
             {
               "url": "https://tallchairadvisor.com/office-chairs-for-tall-people/",
@@ -688,7 +688,7 @@
               "error": null,
               "inspectedAt": "2026-11-30T07:33:52.457Z",
               "fresh": false,
-              "ageDays": 1
+              "ageDays": 2
             },
             {
               "url": "https://tallchairadvisor.com/pain-ergonomics/",
@@ -704,7 +704,7 @@
               "error": null,
               "inspectedAt": "2026-11-28T07:17:22.535Z",
               "fresh": false,
-              "ageDays": 3
+              "ageDays": 4
             },
             {
               "url": "https://tallchairadvisor.com/refurbished-steelcase-leap-tall-people/",
@@ -719,8 +719,8 @@
               "userCanonical": "https://tallchairadvisor.com/refurbished-steelcase-leap-tall-people/",
               "error": null,
               "inspectedAt": "2026-12-01T15:26:48.996Z",
-              "fresh": true,
-              "ageDays": 0
+              "fresh": false,
+              "ageDays": 1
             },
             {
               "url": "https://tallchairadvisor.com/review/aeron-size-c/",
@@ -734,9 +734,9 @@
               "googleCanonical": "https://tallchairadvisor.com/review/aeron-size-c/",
               "userCanonical": "https://tallchairadvisor.com/review/aeron-size-c/",
               "error": null,
-              "inspectedAt": "2026-11-27T07:48:00.296Z",
-              "fresh": false,
-              "ageDays": 4
+              "inspectedAt": "2026-12-02T21:04:15.542Z",
+              "fresh": true,
+              "ageDays": 0
             },
             {
               "url": "https://tallchairadvisor.com/review/gesture/",
@@ -751,8 +751,8 @@
               "userCanonical": "https://tallchairadvisor.com/review/gesture/",
               "error": null,
               "inspectedAt": "2026-12-01T15:27:11.165Z",
-              "fresh": true,
-              "ageDays": 0
+              "fresh": false,
+              "ageDays": 1
             },
             {
               "url": "https://tallchairadvisor.com/review/leap-plus/",
@@ -766,9 +766,9 @@
               "googleCanonical": "https://tallchairadvisor.com/review/leap-plus/",
               "userCanonical": "https://tallchairadvisor.com/review/leap-plus/",
               "error": null,
-              "inspectedAt": "2026-11-27T07:47:53.089Z",
-              "fresh": false,
-              "ageDays": 4
+              "inspectedAt": "2026-12-02T21:04:08.056Z",
+              "fresh": true,
+              "ageDays": 0
             },
             {
               "url": "https://tallchairadvisor.com/review/sihoo-doro-s300/",
@@ -784,7 +784,7 @@
               "error": null,
               "inspectedAt": "2026-11-28T07:17:29.770Z",
               "fresh": false,
-              "ageDays": 3
+              "ageDays": 4
             },
             {
               "url": "https://tallchairadvisor.com/seat-cushion-height-tall-people/",
@@ -800,7 +800,7 @@
               "error": null,
               "inspectedAt": "2026-11-29T06:50:38.736Z",
               "fresh": false,
-              "ageDays": 2
+              "ageDays": 3
             },
             {
               "url": "https://tallchairadvisor.com/shoulder-pain-tall-people/",
@@ -816,7 +816,7 @@
               "error": null,
               "inspectedAt": "2026-11-29T06:50:46.040Z",
               "fresh": false,
-              "ageDays": 2
+              "ageDays": 3
             },
             {
               "url": "https://tallchairadvisor.com/standing-desk-converter-tall-people/",
@@ -832,7 +832,7 @@
               "error": null,
               "inspectedAt": "2026-11-29T06:50:53.473Z",
               "fresh": false,
-              "ageDays": 2
+              "ageDays": 3
             },
             {
               "url": "https://tallchairadvisor.com/standing-desk-height-tall-people/",
@@ -848,7 +848,7 @@
               "error": null,
               "inspectedAt": "2026-11-29T06:51:00.785Z",
               "fresh": false,
-              "ageDays": 2
+              "ageDays": 3
             },
             {
               "url": "https://tallchairadvisor.com/why-standard-chairs-dont-fit/",
@@ -864,7 +864,7 @@
               "error": null,
               "inspectedAt": "2026-11-29T06:51:08.264Z",
               "fresh": false,
-              "ageDays": 2
+              "ageDays": 3
             },
             {
               "url": "https://tallchairadvisor.com/wide-seat-office-chairs-tall-people/",
@@ -880,16 +880,16 @@
               "error": null,
               "inspectedAt": "2026-11-29T06:51:15.924Z",
               "fresh": false,
-              "ageDays": 2
+              "ageDays": 3
             }
           ],
           "rotation": {
             "batchSize": 10,
             "statePersisting": true,
             "stateNote": null,
-            "stateAgeHours": 31.9,
+            "stateAgeHours": 29.6,
             "sweeping": false,
-            "runs": 113,
+            "runs": 114,
             "cycleNumber": 23,
             "cycleStartedAt": "2026-11-30T07:32:39.233Z",
             "cycleBudgetNights": 5,
@@ -897,46 +897,46 @@
             "lastCompletedCycle": 22,
             "lastCompletedAt": "2026-11-29T06:51:15.924Z",
             "lastCompletedNights": 4,
-            "coveredInCycle": 20,
+            "coveredInCycle": 30,
             "selected": [
               {
-                "url": "https://tallchairadvisor.com/office-chairs-for-6-foot-3/",
+                "url": "https://tallchairadvisor.com/fit-guides/",
                 "reason": "due"
               },
               {
-                "url": "https://tallchairadvisor.com/office-chairs-for-6-foot-4/",
+                "url": "https://tallchairadvisor.com/how-to-adjust-chair/",
                 "reason": "due"
               },
               {
-                "url": "https://tallchairadvisor.com/office-chairs-for-6-foot-5/",
+                "url": "https://tallchairadvisor.com/keyboard-tray-tall-people/",
                 "reason": "due"
               },
               {
-                "url": "https://tallchairadvisor.com/office-chairs-for-6-foot-7/",
+                "url": "https://tallchairadvisor.com/leg-pain-circulation/",
                 "reason": "due"
               },
               {
-                "url": "https://tallchairadvisor.com/refurbished-steelcase-leap-tall-people/",
+                "url": "https://tallchairadvisor.com/",
                 "reason": "due"
               },
               {
-                "url": "https://tallchairadvisor.com/chair-specs/",
+                "url": "https://tallchairadvisor.com/chairs/steelcase-gesture/seat-depth/",
                 "reason": "due"
               },
               {
-                "url": "https://tallchairadvisor.com/best-office-chairs-under-500/",
+                "url": "https://tallchairadvisor.com/review/leap-plus/",
                 "reason": "due"
               },
               {
-                "url": "https://tallchairadvisor.com/review/gesture/",
+                "url": "https://tallchairadvisor.com/review/aeron-size-c/",
                 "reason": "due"
               },
               {
-                "url": "https://tallchairadvisor.com/best-big-and-tall-office-chairs/",
+                "url": "https://tallchairadvisor.com/chairs/steelcase-gesture/weight-limit/",
                 "reason": "due"
               },
               {
-                "url": "https://tallchairadvisor.com/chairs/herman-miller-aeron/tall-people/",
+                "url": "https://tallchairadvisor.com/chairs/steelcase-leap-plus/",
                 "reason": "due"
               }
             ],
@@ -947,7 +947,7 @@
         }
       },
       "meta": {
-        "collectedAt": "2026-12-01T15:27:26.037Z",
+        "collectedAt": "2026-12-02T21:04:30.308Z",
         "rowCount": 50,
         "healthy": true,
         "reason": null
@@ -959,7 +959,7 @@
         "propertyId": "516318682",
         "propertyIdEnvMatches": true,
         "pulledAt": "2026-11-30T21:00:08.295Z",
-        "ageHours": 18.4,
+        "ageHours": 48.1,
         "slaHours": 192,
         "dateRange": {
           "start": "2026-11-02",
@@ -1007,7 +1007,7 @@
         "aiReferralSessions": 19
       },
       "meta": {
-        "collectedAt": "2026-12-01T15:26:13.049Z",
+        "collectedAt": "2026-12-02T21:03:16.579Z",
         "rowCount": 54,
         "healthy": true,
         "reason": null
@@ -1016,7 +1016,7 @@
     "clarity": {
       "data": null,
       "meta": {
-        "collectedAt": "2026-12-01T15:26:14.146Z",
+        "collectedAt": "2026-12-02T21:03:17.631Z",
         "rowCount": 0,
         "healthy": false,
         "reason": "data/clarity/latest.json: schema requires 'deviceSplit.other' (number); key absent. (Clarity latest). data/clarity/latest.json is written by `npm run agent:clarity-history` (clarity-history.yml + the Monday workflow)."
@@ -1036,30 +1036,36 @@
         },
         "pages": {
           "project": "tallchairadvisor",
-          "deploymentId": "08f08e40-d5cb-4c18-8878-5f7d7a090e2d",
-          "shortId": "08f08e40",
+          "deploymentId": "4bb888ed-e6f4-42f8-8382-186374893311",
+          "shortId": "4bb888ed",
           "environment": "production",
-          "url": "https://08f08e40.tallchairadvisor.pages.dev",
-          "createdOn": "2026-11-30T21:06:04.82482Z",
+          "url": "https://4bb888ed.tallchairadvisor.pages.dev",
+          "createdOn": "2026-12-02T07:39:03.643095Z",
           "stage": "deploy",
           "status": "success",
           "branch": "main",
-          "commitHash": "50289e19daec599206a53cc8b8afc2066ed9b16b",
-          "commitMessage": "[skip cd] data: Monday pull + index fixes 2026-11-30"
+          "commitHash": "8ce4c495f1ad82ec6b0261435c65317c3cc0c0bf",
+          "commitMessage": "[skip cd] data: Clarity history 2026-12-02"
         },
         "cache": {
           "windowDays": 7,
-          "requests": 25379,
-          "cachedRequests": 773,
-          "hitRatePct": 3,
-          "bytes": 256091266,
-          "cachedBytes": 96749127,
+          "requests": 25872,
+          "cachedRequests": 807,
+          "hitRatePct": 3.1,
+          "bytes": 257819448,
+          "cachedBytes": 103473760,
           "byDay": [
             {
+              "date": "2026-12-02",
+              "requests": 1297,
+              "cachedRequests": 44,
+              "hitRatePct": 3.4
+            },
+            {
               "date": "2026-12-01",
-              "requests": 2949,
-              "cachedRequests": 66,
-              "hitRatePct": 2.2
+              "requests": 5355,
+              "cachedRequests": 107,
+              "hitRatePct": 2
             },
             {
               "date": "2026-11-30",
@@ -1090,29 +1096,23 @@
               "requests": 3544,
               "cachedRequests": 100,
               "hitRatePct": 2.8
-            },
-            {
-              "date": "2026-11-25",
-              "requests": 3210,
-              "cachedRequests": 51,
-              "hitRatePct": 1.6
             }
           ]
         },
         "waf": {
           "windowDays": 1,
-          "totalEvents": 20,
+          "totalEvents": 2,
           "byAction": {
-            "block": 20
+            "block": 2
           },
           "bySource": {
-            "firewallManaged": 20
+            "firewallManaged": 2
           }
         },
         "unavailable": []
       },
       "meta": {
-        "collectedAt": "2026-12-01T15:26:16.578Z",
+        "collectedAt": "2026-12-02T21:03:18.570Z",
         "rowCount": 3,
         "healthy": true,
         "reason": null
@@ -1132,21 +1132,21 @@
             "cron": "0 7 1 * *",
             "expectedCadenceDays": 31,
             "lastRun": {
-              "runNumber": 3,
+              "runNumber": 4,
               "status": "completed",
               "conclusion": "success",
-              "startedAt": "2026-11-01T14:02:35Z",
-              "finishedAt": "2026-11-01T14:03:37Z",
-              "daysAgo": 30,
-              "url": "https://github.com/Videostarlord/tallchairadvisor/actions/runs/41314176857",
-              "headSha": "8205e6c565ecbf5f8121a14e7e304caef08a0d4b",
+              "startedAt": "2026-12-02T03:58:10Z",
+              "finishedAt": "2026-12-02T03:59:28Z",
+              "daysAgo": 0,
+              "url": "https://github.com/Videostarlord/tallchairadvisor/actions/runs/46806433048",
+              "headSha": "49662e822c39a9f91a94e1a77e0f13bcb1df1af1",
               "event": "schedule"
             },
             "committedDuringRun": 1,
             "commitSubjects": [
-              "[skip cd] data: ASIN liveness 2026-11-01"
+              "[skip cd] data: ASIN liveness 2026-12-02"
             ],
-            "commitInferenceMethod": "bot commits on main between run start (2026-11-01T14:02:35Z) and run end + 15min (2026-11-01T14:18:37.000Z) — inferred, not authoritative",
+            "commitInferenceMethod": "bot commits on main between run start (2026-12-02T03:58:10Z) and run end + 15min (2026-12-02T04:14:28.000Z) — inferred, not authoritative",
             "stale": false
           },
           {
@@ -1156,21 +1156,21 @@
             "cron": "0 10 */2 * *",
             "expectedCadenceDays": 2,
             "lastRun": {
-              "runNumber": 86,
+              "runNumber": 87,
               "status": "completed",
               "conclusion": "success",
-              "startedAt": "2026-11-29T18:34:41Z",
-              "finishedAt": "2026-11-29T18:35:10Z",
-              "daysAgo": 1,
-              "url": "https://github.com/Videostarlord/tallchairadvisor/actions/runs/46296028708",
-              "headSha": "c0f2d1bd96b66bbcbc852f961f55d98fdc384999",
+              "startedAt": "2026-12-02T07:38:33Z",
+              "finishedAt": "2026-12-02T07:39:05Z",
+              "daysAgo": 0,
+              "url": "https://github.com/Videostarlord/tallchairadvisor/actions/runs/46834329516",
+              "headSha": "104e95fa28d67380037d69d0c59e0126ad31631a",
               "event": "schedule"
             },
             "committedDuringRun": 1,
             "commitSubjects": [
-              "[skip cd] data: Clarity history 2026-11-29"
+              "[skip cd] data: Clarity history 2026-12-02"
             ],
-            "commitInferenceMethod": "bot commits on main between run start (2026-11-29T18:34:41Z) and run end + 15min (2026-11-29T18:50:10.000Z) — inferred, not authoritative",
+            "commitInferenceMethod": "bot commits on main between run start (2026-12-02T07:38:33Z) and run end + 15min (2026-12-02T07:54:05.000Z) — inferred, not authoritative",
             "stale": false
           },
           {
@@ -1185,7 +1185,7 @@
               "conclusion": "success",
               "startedAt": "2026-08-28T19:47:51Z",
               "finishedAt": "2026-08-28T19:52:15Z",
-              "daysAgo": 94,
+              "daysAgo": 96,
               "url": "https://github.com/Videostarlord/tallchairadvisor/actions/runs/33205438230",
               "headSha": "1652943d974df95df74cb150eca18607a520e831",
               "event": "schedule"
@@ -1202,21 +1202,21 @@
             "cron": "0 8 1 * *",
             "expectedCadenceDays": 31,
             "lastRun": {
-              "runNumber": 6,
+              "runNumber": 7,
               "status": "completed",
               "conclusion": "success",
-              "startedAt": "2026-11-01T14:37:47Z",
-              "finishedAt": "2026-11-01T14:38:21Z",
-              "daysAgo": 30,
-              "url": "https://github.com/Videostarlord/tallchairadvisor/actions/runs/41317141140",
-              "headSha": "34ada978f0fc006b0c7688e6d0de25c044146916",
+              "startedAt": "2026-12-02T05:14:19Z",
+              "finishedAt": "2026-12-02T05:14:45Z",
+              "daysAgo": 0,
+              "url": "https://github.com/Videostarlord/tallchairadvisor/actions/runs/46815626818",
+              "headSha": "003c4bedda7d05da711103c526dc1459d75358d5",
               "event": "schedule"
             },
             "committedDuringRun": 1,
             "commitSubjects": [
-              "[skip cd] data: monthly keyword discovery 2026-11-01"
+              "[skip cd] data: monthly keyword discovery 2026-12-02"
             ],
-            "commitInferenceMethod": "bot commits on main between run start (2026-11-01T14:37:47Z) and run end + 15min (2026-11-01T14:53:21.000Z) — inferred, not authoritative",
+            "commitInferenceMethod": "bot commits on main between run start (2026-12-02T05:14:19Z) and run end + 15min (2026-12-02T05:29:45.000Z) — inferred, not authoritative",
             "stale": false
           },
           {
@@ -1231,7 +1231,7 @@
               "conclusion": "success",
               "startedAt": "2026-11-30T20:59:32Z",
               "finishedAt": "2026-11-30T21:06:07Z",
-              "daysAgo": 0,
+              "daysAgo": 1,
               "url": "https://github.com/Videostarlord/tallchairadvisor/actions/runs/46511928232",
               "headSha": "6e0190e0000764a3a779913cf24d61bceb801bb4",
               "event": "schedule"
@@ -1250,19 +1250,19 @@
             "cron": "0 0 * * *",
             "expectedCadenceDays": 1,
             "lastRun": {
-              "runNumber": 124,
+              "runNumber": 125,
               "status": "in_progress",
               "conclusion": null,
-              "startedAt": "2026-12-01T15:25:54Z",
-              "finishedAt": "2026-12-01T15:25:57Z",
+              "startedAt": "2026-12-02T21:03:01Z",
+              "finishedAt": "2026-12-02T21:03:05Z",
               "daysAgo": 0,
-              "url": "https://github.com/Videostarlord/tallchairadvisor/actions/runs/46678974497",
-              "headSha": "50289e19daec599206a53cc8b8afc2066ed9b16b",
+              "url": "https://github.com/Videostarlord/tallchairadvisor/actions/runs/46970073899",
+              "headSha": "8ce4c495f1ad82ec6b0261435c65317c3cc0c0bf",
               "event": "schedule"
             },
             "committedDuringRun": 0,
             "commitSubjects": [],
-            "commitInferenceMethod": "bot commits on main between run start (2026-12-01T15:25:54Z) and run end + 15min (2026-12-01T15:40:57.000Z) — inferred, not authoritative",
+            "commitInferenceMethod": "bot commits on main between run start (2026-12-02T21:03:01Z) and run end + 15min (2026-12-02T21:18:05.000Z) — inferred, not authoritative",
             "stale": false
           },
           {
@@ -1277,7 +1277,7 @@
               "conclusion": "success",
               "startedAt": "2026-09-01T19:40:01Z",
               "finishedAt": "2026-09-01T19:41:13Z",
-              "daysAgo": 90,
+              "daysAgo": 92,
               "url": "https://github.com/Videostarlord/tallchairadvisor/actions/runs/33550829749",
               "headSha": "bc76b54901c24177c826b9704cf7958e0b831dc3",
               "event": "pull_request"
@@ -1304,7 +1304,7 @@
               "conclusion": "failure",
               "startedAt": "2026-11-28T17:14:29Z",
               "finishedAt": "2026-11-28T17:14:50Z",
-              "daysAgo": 2,
+              "daysAgo": 4,
               "url": "https://github.com/Videostarlord/tallchairadvisor/actions/runs/46169412566",
               "headSha": "f3c084eba1d0d762e60b82b379aa4bcf988e52f0",
               "event": "schedule"
@@ -1326,7 +1326,7 @@
               "conclusion": "failure",
               "startedAt": "2026-09-18T01:18:16Z",
               "finishedAt": "2026-09-18T01:19:03Z",
-              "daysAgo": 74,
+              "daysAgo": 75,
               "url": "https://github.com/Videostarlord/tallchairadvisor/actions/runs/35294772719",
               "headSha": "48741d729f50a5c8e47c77c6e828de29c26aec01",
               "event": "push"
@@ -1348,7 +1348,7 @@
               "conclusion": "success",
               "startedAt": "2026-08-27T18:26:31Z",
               "finishedAt": "2026-08-27T18:41:49Z",
-              "daysAgo": 95,
+              "daysAgo": 97,
               "url": "https://github.com/Videostarlord/tallchairadvisor/actions/runs/33103476786",
               "headSha": "74fc7fc2fc611700edded12b7a81107e61813439",
               "event": "schedule"
@@ -1370,7 +1370,7 @@
               "conclusion": "success",
               "startedAt": "2026-09-15T13:09:31Z",
               "finishedAt": "2026-09-15T13:09:37Z",
-              "daysAgo": 77,
+              "daysAgo": 78,
               "url": "https://github.com/Videostarlord/tallchairadvisor/actions/runs/34973216300",
               "headSha": "a6e7e5e5d3cb5d586c63c79aa60fb52d76ed06f4",
               "event": "schedule"
@@ -1392,7 +1392,7 @@
               "conclusion": "success",
               "startedAt": "2026-08-27T05:30:33Z",
               "finishedAt": "2026-08-27T05:32:02Z",
-              "daysAgo": 96,
+              "daysAgo": 97,
               "url": "https://github.com/Videostarlord/tallchairadvisor/actions/runs/33042713071",
               "headSha": "cee0d50f14f9a7b3994a1b46e28fd1daedcd9365",
               "event": "workflow_dispatch"
@@ -1423,7 +1423,7 @@
         ]
       },
       "meta": {
-        "collectedAt": "2026-12-01T15:26:25.113Z",
+        "collectedAt": "2026-12-02T21:03:27.144Z",
         "rowCount": 12,
         "healthy": true,
         "reason": null
@@ -1461,7 +1461,7 @@
             "configured": true,
             "unit": "pages",
             "used": null,
-            "remaining": 19653,
+            "remaining": 19643,
             "limit": 1000,
             "pctRemaining": null,
             "knownFreeTierLimit": 500,
@@ -1484,7 +1484,7 @@
             "configured": true,
             "unit": "usd",
             "used": null,
-            "remaining": 44.580619999999996,
+            "remaining": 44.36846,
             "limit": null,
             "pctRemaining": null,
             "knownFreeTierLimit": null,
@@ -1500,7 +1500,7 @@
         "low": []
       },
       "meta": {
-        "collectedAt": "2026-12-01T15:26:13.839Z",
+        "collectedAt": "2026-12-02T21:03:17.266Z",
         "rowCount": 3,
         "healthy": true,
         "reason": null
@@ -1522,7 +1522,7 @@
           "path": "raw/affiliate/2026-09-17-amazon-associates-report.md",
           "date": "2026-09-17",
           "dateSource": "filename",
-          "ageDays": 75,
+          "ageDays": 76,
           "sizeBytes": 7025,
           "dataRows": null
         },
@@ -1531,7 +1531,7 @@
             "path": "raw/affiliate/2026-09-17-amazon-associates-report.md",
             "date": "2026-09-17",
             "dateSource": "filename",
-            "ageDays": 75,
+            "ageDays": 76,
             "sizeBytes": 7025,
             "dataRows": null
           },
@@ -1539,7 +1539,7 @@
             "path": "raw/affiliate/2026-09-17-amazon-csv/1789680282988-Linked-Product-006a69c6-cf09-4c9b-84fe-76e32f301253-CSV.csv",
             "date": "2026-09-17",
             "dateSource": "filename",
-            "ageDays": 75,
+            "ageDays": 76,
             "sizeBytes": 769,
             "dataRows": 3
           },
@@ -1547,7 +1547,7 @@
             "path": "raw/affiliate/2026-09-17-amazon-csv/1789680282988-Category-6e48f7ed-bbfc-41c4-93f4-54bbe98addd6-CSV.csv",
             "date": "2026-09-17",
             "dateSource": "filename",
-            "ageDays": 75,
+            "ageDays": 76,
             "sizeBytes": 508,
             "dataRows": 2
           },
@@ -1555,7 +1555,7 @@
             "path": "raw/affiliate/2026-09-17-amazon-csv/1789680282988-Tracking-Id-800670cb-6140-45ed-8fca-311c1d7d42fb-CSV.csv",
             "date": "2026-09-17",
             "dateSource": "filename",
-            "ageDays": 75,
+            "ageDays": 76,
             "sizeBytes": 339,
             "dataRows": 3
           },
@@ -1563,7 +1563,7 @@
             "path": "raw/affiliate/2026-08-30-amazon-associates-report.md",
             "date": "2026-08-30",
             "dateSource": "filename",
-            "ageDays": 93,
+            "ageDays": 94,
             "sizeBytes": 9723,
             "dataRows": null
           },
@@ -1571,7 +1571,7 @@
             "path": "raw/affiliate/2026-08-30-amazon-csv/linked-product.csv",
             "date": "2026-08-30",
             "dateSource": "filename",
-            "ageDays": 93,
+            "ageDays": 94,
             "sizeBytes": 1311,
             "dataRows": 5
           },
@@ -1579,7 +1579,7 @@
             "path": "raw/affiliate/2026-08-30-amazon-csv/category.csv",
             "date": "2026-08-30",
             "dateSource": "filename",
-            "ageDays": 93,
+            "ageDays": 94,
             "sizeBytes": 498,
             "dataRows": 2
           },
@@ -1587,7 +1587,7 @@
             "path": "raw/affiliate/2026-08-30-amazon-csv/tracking-id.csv",
             "date": "2026-08-30",
             "dateSource": "filename",
-            "ageDays": 93,
+            "ageDays": 94,
             "sizeBytes": 350,
             "dataRows": 3
           }
@@ -1595,10 +1595,10 @@
         "overdue": true
       },
       "meta": {
-        "collectedAt": "2026-12-01T15:26:13.079Z",
+        "collectedAt": "2026-12-02T21:03:16.605Z",
         "rowCount": 52,
         "healthy": false,
-        "reason": "affiliate data is 75 days stale — newest export is raw/affiliate/2026-09-17-amazon-associates-report.md (2026-09-17, dated by filename), SLA is 7 days. Amazon Associates → Reports → Download Report (all four: Category, Linked Product, Top Sellers, Tracking ID). Drop the CSVs in raw/affiliate/YYYY-MM-DD-amazon-csv/ and RECORD THE SELECTED DATE RANGE — the CSV does not contain it, and a window that is guessed rather than recorded has already caused one export in this archive to be misread as a second positive month. Amazon Associates exposes no reporting API for individual associates (PRD §4, §10.2), and the 2026-08-09 session-replay workaround was retired 2026-08-26 — see wiki/synthesis/decisions-log.md. Affiliate data is hand-exported by Jackson. This collector reports export staleness only; it never pulls, estimates, or infers affiliate revenue."
+        "reason": "affiliate data is 76 days stale — newest export is raw/affiliate/2026-09-17-amazon-associates-report.md (2026-09-17, dated by filename), SLA is 7 days. Amazon Associates → Reports → Download Report (all four: Category, Linked Product, Top Sellers, Tracking ID). Drop the CSVs in raw/affiliate/YYYY-MM-DD-amazon-csv/ and RECORD THE SELECTED DATE RANGE — the CSV does not contain it, and a window that is guessed rather than recorded has already caused one export in this archive to be misread as a second positive month. Amazon Associates exposes no reporting API for individual associates (PRD §4, §10.2), and the 2026-08-09 session-replay workaround was retired 2026-08-26 — see wiki/synthesis/decisions-log.md. Affiliate data is hand-exported by Jackson. This collector reports export staleness only; it never pulls, estimates, or infers affiliate revenue."
       }
     }
   }

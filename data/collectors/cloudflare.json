@@ -12,30 +12,36 @@
     },
     "pages": {
       "project": "tallchairadvisor",
-      "deploymentId": "08f08e40-d5cb-4c18-8878-5f7d7a090e2d",
-      "shortId": "08f08e40",
+      "deploymentId": "4bb888ed-e6f4-42f8-8382-186374893311",
+      "shortId": "4bb888ed",
       "environment": "production",
-      "url": "https://08f08e40.tallchairadvisor.pages.dev",
-      "createdOn": "2026-11-30T21:06:04.82482Z",
+      "url": "https://4bb888ed.tallchairadvisor.pages.dev",
+      "createdOn": "2026-12-02T07:39:03.643095Z",
       "stage": "deploy",
       "status": "success",
       "branch": "main",
-      "commitHash": "50289e19daec599206a53cc8b8afc2066ed9b16b",
-      "commitMessage": "[skip cd] data: Monday pull + index fixes 2026-11-30"
+      "commitHash": "8ce4c495f1ad82ec6b0261435c65317c3cc0c0bf",
+      "commitMessage": "[skip cd] data: Clarity history 2026-12-02"
     },
     "cache": {
       "windowDays": 7,
-      "requests": 25379,
-      "cachedRequests": 773,
-      "hitRatePct": 3,
-      "bytes": 256091266,
-      "cachedBytes": 96749127,
+      "requests": 25872,
+      "cachedRequests": 807,
+      "hitRatePct": 3.1,
+      "bytes": 257819448,
+      "cachedBytes": 103473760,
       "byDay": [
         {
+          "date": "2026-12-02",
+          "requests": 1297,
+          "cachedRequests": 44,
+          "hitRatePct": 3.4
+        },
+        {
           "date": "2026-12-01",
-          "requests": 2949,
-          "cachedRequests": 66,
-          "hitRatePct": 2.2
+          "requests": 5355,
+          "cachedRequests": 107,
+          "hitRatePct": 2
         },
         {
           "date": "2026-11-30",
@@ -66,29 +72,23 @@
           "requests": 3544,
           "cachedRequests": 100,
           "hitRatePct": 2.8
-        },
-        {
-          "date": "2026-11-25",
-          "requests": 3210,
-          "cachedRequests": 51,
-          "hitRatePct": 1.6
         }
       ]
     },
     "waf": {
       "windowDays": 1,
-      "totalEvents": 20,
+      "totalEvents": 2,
       "byAction": {
-        "block": 20
+        "block": 2
       },
       "bySource": {
-        "firewallManaged": 20
+        "firewallManaged": 2
       }
     },
     "unavailable": []
   },
   "meta": {
-    "collectedAt": "2026-12-01T15:26:16.578Z",
+    "collectedAt": "2026-12-02T21:03:18.570Z",
     "rowCount": 3,
     "healthy": true,
     "reason": null
