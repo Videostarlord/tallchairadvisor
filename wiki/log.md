@@ -2,6 +2,20 @@
 type: log
 ---
 
+## [2026-12-02] clarity-history | Behavioral Data
+
+- Window: 2 days ending 2026-12-02
+- Pages recorded: 39
+- Device split: {"mobile":0.333,"tablet":0.015,"pc":0.652}
+- Behavioral alerts: 17
+  - [low-scroll-depth] https://tallchairadvisor.pages.dev/best-office-chairs-under-500/: 39% avg scroll depth — content below fold not seen
+  - [low-scroll-depth] https://tallchairadvisor.com/review/leap-plus/: 35% avg scroll depth — content below fold not seen
+  - [low-scroll-depth] https://tallchairadvisor.com/correct-chair-dimensions/: 34% avg scroll depth — content below fold not seen
+  - [low-scroll-depth] https://tallchairadvisor.com/: 32% avg scroll depth — content below fold not seen
+  - [low-scroll-depth] https://tallchairadvisor.com/why-standard-chairs-dont-fit/: 28% avg scroll depth — content below fold not seen
+- history.jsonl total dates: 99
+
+
 ## [2026-12-02] keywords-approve | Automated keyword approval
 
 - Candidates judged: 12 (of 12 total)
