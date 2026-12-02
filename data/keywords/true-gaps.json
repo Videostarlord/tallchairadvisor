@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-01T14:38:16.579Z",
+  "generatedAt": "2026-12-02T05:14:40.730Z",
   "mode": "production",
   "source": {
     "intelligence_path": "data/competitors/intelligence.json",
     "gsc_path": "data/gsc/latest.json",
-    "raw_dataforseo_path": "data/keywords/raw/2026-11-01T14-38-16-competitor-ranked-keywords.json",
+    "raw_dataforseo_path": "data/keywords/raw/2026-12-02T05-14-40-competitor-ranked-keywords.json",
     "endpoint": "dataforseo_labs/google/ranked_keywords/live"
   },
   "settings": {
@@ -16,12 +16,12 @@
     "competitor_targets_analyzed": 16,
     "successful_tasks": 16,
     "failed_tasks": 0,
-    "gsc_queries_loaded": 520,
-    "ranked_keyword_rows": 44,
-    "filtered_already_ranking": 14,
+    "gsc_queries_loaded": 501,
+    "ranked_keyword_rows": 54,
+    "filtered_already_ranking": 12,
     "filtered_navigational": 0,
     "filtered_zero_volume": 0,
-    "true_gap_keywords": 25
+    "true_gap_keywords": 36
   },
   "competitor_targets": [
     {
@@ -198,25 +198,25 @@
       "normalized_keyword": "office chair for tall men",
       "core_keyword": null,
       "search_volume": 1000,
-      "cpc": 6.079999923706055,
+      "cpc": 4.28000020980835,
       "competition_level": "HIGH",
       "keyword_difficulty": 0,
       "intent": "transactional",
       "search_volume_trend": {
-        "monthly": -23,
-        "quarterly": 14,
-        "yearly": 0
+        "monthly": 30,
+        "quarterly": 0,
+        "yearly": 30
       },
       "tca_status": "not-ranking",
-      "best_competitor_rank": 2,
+      "best_competitor_rank": 3,
       "competitor_count": 1,
       "competitors": [
         {
           "domain": "thehumansolution.com",
           "page_url": "https://www.thehumansolution.com/big-tall-office-chairs.html",
           "page_title": "Big and Tall Office Chairs | Shop Ergonomic Chairs",
-          "rank_group": 2,
-          "rank_absolute": 2,
+          "rank_group": 3,
+          "rank_absolute": 7,
           "surfaced_count": 14,
           "surfaced_by_queries": [
             "best office chairs for tall people",
@@ -225,32 +225,32 @@
           ]
         }
       ],
-      "score": 0.861
+      "score": 0.851
     },
     {
-      "keyword": "chair for tall people",
-      "normalized_keyword": "chair for tall people",
+      "keyword": "tall person desk chair",
+      "normalized_keyword": "tall person desk chair",
       "core_keyword": null,
-      "search_volume": 390,
-      "cpc": 2.1700000762939453,
+      "search_volume": 1000,
+      "cpc": 4.28000020980835,
       "competition_level": "HIGH",
       "keyword_difficulty": 0,
       "intent": "transactional",
       "search_volume_trend": {
-        "monthly": 0,
+        "monthly": 30,
         "quarterly": 0,
-        "yearly": 22
+        "yearly": 30
       },
       "tca_status": "not-ranking",
-      "best_competitor_rank": 2,
+      "best_competitor_rank": 3,
       "competitor_count": 1,
       "competitors": [
         {
           "domain": "thehumansolution.com",
           "page_url": "https://www.thehumansolution.com/big-tall-office-chairs.html",
           "page_title": "Big and Tall Office Chairs | Shop Ergonomic Chairs",
-          "rank_group": 2,
-          "rank_absolute": 5,
+          "rank_group": 3,
+          "rank_absolute": 4,
           "surfaced_count": 14,
           "surfaced_by_queries": [
             "best office chairs for tall people",
@@ -259,20 +259,88 @@
           ]
         }
       ],
-      "score": 0.835
+      "score": 0.851
+    },
+    {
+      "keyword": "best desk chair for tall people",
+      "normalized_keyword": "best desk chair for tall people",
+      "core_keyword": null,
+      "search_volume": 1000,
+      "cpc": 4.75,
+      "competition_level": "HIGH",
+      "keyword_difficulty": 3,
+      "intent": "commercial",
+      "search_volume_trend": {
+        "monthly": -47,
+        "quarterly": -38,
+        "yearly": 14
+      },
+      "tca_status": "not-ranking",
+      "best_competitor_rank": 5,
+      "competitor_count": 1,
+      "competitors": [
+        {
+          "domain": "thehumansolution.com",
+          "page_url": "https://www.thehumansolution.com/big-tall-office-chairs.html",
+          "page_title": "Big and Tall Office Chairs | Shop Ergonomic Chairs",
+          "rank_group": 5,
+          "rank_absolute": 7,
+          "surfaced_count": 14,
+          "surfaced_by_queries": [
+            "best office chairs for tall people",
+            "office chair for tall person",
+            "office chairs for tall people"
+          ]
+        }
+      ],
+      "score": 0.831
+    },
+    {
+      "keyword": "best office chairs for tall man",
+      "normalized_keyword": "best office chairs for tall man",
+      "core_keyword": null,
+      "search_volume": 1000,
+      "cpc": 4.75,
+      "competition_level": "HIGH",
+      "keyword_difficulty": 3,
+      "intent": "commercial",
+      "search_volume_trend": {
+        "monthly": -47,
+        "quarterly": -38,
+        "yearly": 14
+      },
+      "tca_status": "not-ranking",
+      "best_competitor_rank": 6,
+      "competitor_count": 1,
+      "competitors": [
+        {
+          "domain": "thehumansolution.com",
+          "page_url": "https://www.thehumansolution.com/big-tall-office-chairs.html",
+          "page_title": "Big and Tall Office Chairs | Shop Ergonomic Chairs",
+          "rank_group": 6,
+          "rank_absolute": 9,
+          "surfaced_count": 14,
+          "surfaced_by_queries": [
+            "best office chairs for tall people",
+            "office chair for tall person",
+            "office chairs for tall people"
+          ]
+        }
+      ],
+      "score": 0.821
     },
     {
       "keyword": "ergonomic chair for tall people",
       "normalized_keyword": "ergonomic chair for tall people",
       "core_keyword": null,
       "search_volume": 210,
-      "cpc": 3.369999885559082,
+      "cpc": 3.0899999141693115,
       "competition_level": "HIGH",
       "keyword_difficulty": 0,
       "intent": "transactional",
       "search_volume_trend": {
         "monthly": 0,
-        "quarterly": -18,
+        "quarterly": 0,
         "yearly": -33
       },
       "tca_status": "not-ranking",
@@ -296,18 +364,52 @@
       "score": 0.818
     },
     {
-      "keyword": "ergonomic office chair for tall people",
-      "normalized_keyword": "ergonomic office chair for tall people",
+      "keyword": "tall chair",
+      "normalized_keyword": "tall chair",
       "core_keyword": null,
-      "search_volume": 110,
-      "cpc": 6.75,
+      "search_volume": 2400,
+      "cpc": 1.690000057220459,
       "competition_level": "HIGH",
       "keyword_difficulty": 0,
       "intent": "transactional",
       "search_volume_trend": {
-        "monthly": -47,
-        "quarterly": -72,
-        "yearly": 29
+        "monthly": 21,
+        "quarterly": 21,
+        "yearly": 21
+      },
+      "tca_status": "not-ranking",
+      "best_competitor_rank": 9,
+      "competitor_count": 1,
+      "competitors": [
+        {
+          "domain": "thehumansolution.com",
+          "page_url": "https://www.thehumansolution.com/big-tall-office-chairs.html",
+          "page_title": "Big and Tall Office Chairs | Shop Ergonomic Chairs",
+          "rank_group": 9,
+          "rank_absolute": 14,
+          "surfaced_count": 14,
+          "surfaced_by_queries": [
+            "best office chairs for tall people",
+            "office chair for tall person",
+            "office chairs for tall people"
+          ]
+        }
+      ],
+      "score": 0.815
+    },
+    {
+      "keyword": "ergonomic office chair for tall people",
+      "normalized_keyword": "ergonomic office chair for tall people",
+      "core_keyword": null,
+      "search_volume": 110,
+      "cpc": 2.7899999618530273,
+      "competition_level": "HIGH",
+      "keyword_difficulty": 0,
+      "intent": "transactional",
+      "search_volume_trend": {
+        "monthly": -22,
+        "quarterly": -22,
+        "yearly": 40
       },
       "tca_status": "not-ranking",
       "best_competitor_rank": 2,
@@ -334,14 +436,14 @@
       "normalized_keyword": "chair for tall men",
       "core_keyword": null,
       "search_volume": 90,
-      "cpc": 8.819999694824219,
+      "cpc": 1.4800000190734863,
       "competition_level": "HIGH",
       "keyword_difficulty": 0,
       "intent": "transactional",
       "search_volume_trend": {
         "monthly": 0,
         "quarterly": 0,
-        "yearly": 0
+        "yearly": -22
       },
       "tca_status": "not-ranking",
       "best_competitor_rank": 3,
@@ -368,14 +470,14 @@
       "normalized_keyword": "tall ergonomic office chair",
       "core_keyword": null,
       "search_volume": 320,
-      "cpc": 6.369999885559082,
+      "cpc": 3.7899999618530273,
       "competition_level": "HIGH",
       "keyword_difficulty": 0,
       "intent": "transactional",
       "search_volume_trend": {
-        "monthly": 0,
-        "quarterly": 0,
-        "yearly": -19
+        "monthly": 23,
+        "quarterly": 23,
+        "yearly": 23
       },
       "tca_status": "not-ranking",
       "best_competitor_rank": 7,
@@ -402,14 +504,14 @@
       "normalized_keyword": "computer chair for tall person",
       "core_keyword": null,
       "search_volume": 90,
-      "cpc": 2.690000057220459,
+      "cpc": 2.7799999713897705,
       "competition_level": "HIGH",
       "keyword_difficulty": 0,
       "intent": "transactional",
       "search_volume_trend": {
-        "monthly": 29,
-        "quarterly": 29,
-        "yearly": 29
+        "monthly": 22,
+        "quarterly": 57,
+        "yearly": 57
       },
       "tca_status": "not-ranking",
       "best_competitor_rank": 4,
@@ -436,14 +538,14 @@
       "normalized_keyword": "ergonomic office chair for tall person",
       "core_keyword": null,
       "search_volume": 70,
-      "cpc": 3.2699999809265137,
+      "cpc": 6.820000171661377,
       "competition_level": "HIGH",
       "keyword_difficulty": 2,
       "intent": "transactional",
       "search_volume_trend": {
-        "monthly": 29,
-        "quarterly": 80,
-        "yearly": 125
+        "monthly": 22,
+        "quarterly": 57,
+        "yearly": 57
       },
       "tca_status": "not-ranking",
       "best_competitor_rank": 4,
@@ -470,14 +572,14 @@
       "normalized_keyword": "comfortable chairs for tall people",
       "core_keyword": null,
       "search_volume": 30,
-      "cpc": 1.6100000143051147,
+      "cpc": 1.440000057220459,
       "competition_level": "HIGH",
       "keyword_difficulty": 0,
       "intent": "transactional",
       "search_volume_trend": {
-        "monthly": -25,
-        "quarterly": 0,
-        "yearly": 0
+        "monthly": -33,
+        "quarterly": -50,
+        "yearly": -50
       },
       "tca_status": "not-ranking",
       "best_competitor_rank": 3,
@@ -500,18 +602,52 @@
       "score": 0.756
     },
     {
+      "keyword": "best ergonomic office chair for tall person",
+      "normalized_keyword": "best ergonomic office chair for tall person",
+      "core_keyword": null,
+      "search_volume": 90,
+      "cpc": 3.7699999809265137,
+      "competition_level": "HIGH",
+      "keyword_difficulty": 0,
+      "intent": "commercial",
+      "search_volume_trend": {
+        "monthly": 100,
+        "quarterly": 56,
+        "yearly": 56
+      },
+      "tca_status": "not-ranking",
+      "best_competitor_rank": 6,
+      "competitor_count": 1,
+      "competitors": [
+        {
+          "domain": "thehumansolution.com",
+          "page_url": "https://www.thehumansolution.com/big-tall-office-chairs.html",
+          "page_title": "Big and Tall Office Chairs | Shop Ergonomic Chairs",
+          "rank_group": 6,
+          "rank_absolute": 9,
+          "surfaced_count": 14,
+          "surfaced_by_queries": [
+            "best office chairs for tall people",
+            "office chair for tall person",
+            "office chairs for tall people"
+          ]
+        }
+      ],
+      "score": 0.755
+    },
+    {
       "keyword": "best tall office chairs",
       "normalized_keyword": "best tall office chairs",
       "core_keyword": null,
       "search_volume": 110,
-      "cpc": 5.970000267028809,
+      "cpc": 3.8899998664855957,
       "competition_level": "HIGH",
       "keyword_difficulty": 12,
       "intent": "commercial",
       "search_volume_trend": {
-        "monthly": 0,
-        "quarterly": 0,
-        "yearly": 0
+        "monthly": 27,
+        "quarterly": 27,
+        "yearly": 27
       },
       "tca_status": "not-ranking",
       "best_competitor_rank": 7,
@@ -534,18 +670,86 @@
       "score": 0.751
     },
     {
+      "keyword": "best office chair for tall person with back pain",
+      "normalized_keyword": "best office chair for tall person with back pain",
+      "core_keyword": null,
+      "search_volume": 70,
+      "cpc": 3.430000066757202,
+      "competition_level": "HIGH",
+      "keyword_difficulty": 33,
+      "intent": "commercial",
+      "search_volume_trend": {
+        "monthly": 29,
+        "quarterly": 29,
+        "yearly": 29
+      },
+      "tca_status": "not-ranking",
+      "best_competitor_rank": 7,
+      "competitor_count": 1,
+      "competitors": [
+        {
+          "domain": "thehumansolution.com",
+          "page_url": "https://www.thehumansolution.com/big-tall-office-chairs.html",
+          "page_title": "Big and Tall Office Chairs | Shop Ergonomic Chairs",
+          "rank_group": 7,
+          "rank_absolute": 11,
+          "surfaced_count": 14,
+          "surfaced_by_queries": [
+            "best office chairs for tall people",
+            "office chair for tall person",
+            "office chairs for tall people"
+          ]
+        }
+      ],
+      "score": 0.739
+    },
+    {
+      "keyword": "desk chairs tall",
+      "normalized_keyword": "desk chairs tall",
+      "core_keyword": null,
+      "search_volume": 3600,
+      "cpc": 3.9600000381469727,
+      "competition_level": "HIGH",
+      "keyword_difficulty": 3,
+      "intent": "transactional",
+      "search_volume_trend": {
+        "monthly": 52,
+        "quarterly": 22,
+        "yearly": 22
+      },
+      "tca_status": "not-ranking",
+      "best_competitor_rank": 18,
+      "competitor_count": 1,
+      "competitors": [
+        {
+          "domain": "thehumansolution.com",
+          "page_url": "https://www.thehumansolution.com/big-tall-office-chairs.html",
+          "page_title": "Big and Tall Office Chairs | Shop Ergonomic Chairs",
+          "rank_group": 18,
+          "rank_absolute": 24,
+          "surfaced_count": 14,
+          "surfaced_by_queries": [
+            "best office chairs for tall people",
+            "office chair for tall person",
+            "office chairs for tall people"
+          ]
+        }
+      ],
+      "score": 0.736
+    },
+    {
       "keyword": "office chair for 6'5 person",
       "normalized_keyword": "office chair for 65 person",
       "core_keyword": null,
-      "search_volume": 40,
-      "cpc": 4.420000076293945,
+      "search_volume": 30,
+      "cpc": 2.9200000762939453,
       "competition_level": "HIGH",
       "keyword_difficulty": 0,
       "intent": "transactional",
       "search_volume_trend": {
         "monthly": 0,
-        "quarterly": 50,
-        "yearly": -57
+        "quarterly": -33,
+        "yearly": -60
       },
       "tca_status": "not-ranking",
       "best_competitor_rank": 6,
@@ -565,21 +769,55 @@
           ]
         }
       ],
-      "score": 0.733
+      "score": 0.726
+    },
+    {
+      "keyword": "best big tall office chair",
+      "normalized_keyword": "best big tall office chair",
+      "core_keyword": null,
+      "search_volume": 1000,
+      "cpc": 4.130000114440918,
+      "competition_level": "HIGH",
+      "keyword_difficulty": 7,
+      "intent": "commercial",
+      "search_volume_trend": {
+        "monthly": 48,
+        "quarterly": 48,
+        "yearly": 30
+      },
+      "tca_status": "not-ranking",
+      "best_competitor_rank": 16,
+      "competitor_count": 1,
+      "competitors": [
+        {
+          "domain": "thehumansolution.com",
+          "page_url": "https://www.thehumansolution.com/big-tall-office-chairs.html",
+          "page_title": "Big and Tall Office Chairs | Shop Ergonomic Chairs",
+          "rank_group": 16,
+          "rank_absolute": 21,
+          "surfaced_count": 14,
+          "surfaced_by_queries": [
+            "best office chairs for tall people",
+            "office chair for tall person",
+            "office chairs for tall people"
+          ]
+        }
+      ],
+      "score": 0.721
     },
     {
       "keyword": "steelcase leap chair plus",
       "normalized_keyword": "steelcase leap chair plus",
       "core_keyword": null,
       "search_volume": 170,
-      "cpc": 9.1899995803833,
+      "cpc": 2.700000047683716,
       "competition_level": "HIGH",
       "keyword_difficulty": 0,
       "intent": "transactional",
       "search_volume_trend": {
-        "monthly": 0,
-        "quarterly": 21,
-        "yearly": 21
+        "monthly": -18,
+        "quarterly": -18,
+        "yearly": -18
       },
       "tca_status": "not-ranking",
       "best_competitor_rank": 5,
@@ -611,17 +849,60 @@
       "score": 0.716
     },
     {
+      "keyword": "steelcase leap plus office chair",
+      "normalized_keyword": "steelcase leap plus office chair",
+      "core_keyword": null,
+      "search_volume": 480,
+      "cpc": 5.789999961853027,
+      "competition_level": "HIGH",
+      "keyword_difficulty": 10,
+      "intent": "transactional",
+      "search_volume_trend": {
+        "monthly": 0,
+        "quarterly": -33,
+        "yearly": 0
+      },
+      "tca_status": "not-ranking",
+      "best_competitor_rank": 9,
+      "competitor_count": 2,
+      "competitors": [
+        {
+          "domain": "thebackstore.com",
+          "page_url": "https://www.thebackstore.com/office-chairs/steelcase/steelcase-leap-plus-office-chair.html",
+          "page_title": "Steelcase Leap Plus Office Chair",
+          "rank_group": 9,
+          "rank_absolute": 13,
+          "surfaced_count": 1,
+          "surfaced_by_queries": [
+            "steelcase leap plus review"
+          ]
+        },
+        {
+          "domain": "ofcdallas.com",
+          "page_url": "https://www.ofcdallas.com/shop/p/steelcase-leap-63aph",
+          "page_title": "Steelcase Leap Plus Big & Tall Executive Chair",
+          "rank_group": 13,
+          "rank_absolute": 19,
+          "surfaced_count": 1,
+          "surfaced_by_queries": [
+            "steelcase leap plus for tall people"
+          ]
+        }
+      ],
+      "score": 0.704
+    },
+    {
       "keyword": "leap v2 plus",
       "normalized_keyword": "leap v2 plus",
       "core_keyword": null,
       "search_volume": 110,
-      "cpc": 5.190000057220459,
+      "cpc": 2.950000047683716,
       "competition_level": "HIGH",
       "keyword_difficulty": 0,
       "intent": "transactional",
       "search_volume_trend": {
-        "monthly": 0,
-        "quarterly": -18,
+        "monthly": -22,
+        "quarterly": -22,
         "yearly": -36
       },
       "tca_status": "not-ranking",
@@ -654,61 +935,18 @@
       "score": 0.704
     },
     {
-      "keyword": "steelcase leap plus office chair",
-      "normalized_keyword": "steelcase leap plus office chair",
-      "core_keyword": null,
-      "search_volume": 390,
-      "cpc": 7.130000114440918,
-      "competition_level": "HIGH",
-      "keyword_difficulty": 10,
-      "intent": "transactional",
-      "search_volume_trend": {
-        "monthly": -33,
-        "quarterly": 23,
-        "yearly": 85
-      },
-      "tca_status": "not-ranking",
-      "best_competitor_rank": 9,
-      "competitor_count": 2,
-      "competitors": [
-        {
-          "domain": "thebackstore.com",
-          "page_url": "https://www.thebackstore.com/office-chairs/steelcase/steelcase-leap-plus-office-chair.html",
-          "page_title": "Steelcase Leap Plus Office Chair",
-          "rank_group": 9,
-          "rank_absolute": 13,
-          "surfaced_count": 1,
-          "surfaced_by_queries": [
-            "steelcase leap plus review"
-          ]
-        },
-        {
-          "domain": "ofcdallas.com",
-          "page_url": "https://www.ofcdallas.com/shop/p/steelcase-leap-63aph",
-          "page_title": "Steelcase Leap Plus Big & Tall Executive Chair",
-          "rank_group": 13,
-          "rank_absolute": 19,
-          "surfaced_count": 1,
-          "surfaced_by_queries": [
-            "steelcase leap plus for tall people"
-          ]
-        }
-      ],
-      "score": 0.699
-    },
-    {
       "keyword": "best office chairs for big men",
       "normalized_keyword": "best office chairs for big men",
       "core_keyword": null,
       "search_volume": 260,
-      "cpc": 3.5999999046325684,
+      "cpc": 5.269999980926514,
       "competition_level": "HIGH",
       "keyword_difficulty": 2,
       "intent": "commercial",
       "search_volume_trend": {
-        "monthly": 0,
-        "quarterly": 0,
-        "yearly": -34
+        "monthly": 24,
+        "quarterly": 24,
+        "yearly": 0
       },
       "tca_status": "not-ranking",
       "best_competitor_rank": 5,
@@ -735,14 +973,14 @@
       "normalized_keyword": "big and tall office chair with lumbar support",
       "core_keyword": null,
       "search_volume": 40,
-      "cpc": 3.119999885559082,
+      "cpc": 3.009999990463257,
       "competition_level": "HIGH",
       "keyword_difficulty": 0,
       "intent": "transactional",
       "search_volume_trend": {
-        "monthly": 0,
-        "quarterly": 67,
-        "yearly": 150
+        "monthly": -20,
+        "quarterly": -20,
+        "yearly": 100
       },
       "tca_status": "not-ranking",
       "best_competitor_rank": 10,
@@ -765,17 +1003,94 @@
       "score": 0.693
     },
     {
+      "keyword": "chair for large people",
+      "normalized_keyword": "chair for large people",
+      "core_keyword": null,
+      "search_volume": 590,
+      "cpc": 2.950000047683716,
+      "competition_level": "HIGH",
+      "keyword_difficulty": 0,
+      "intent": "transactional",
+      "search_volume_trend": {
+        "monthly": 0,
+        "quarterly": 0,
+        "yearly": 0
+      },
+      "tca_status": "not-ranking",
+      "best_competitor_rank": 8,
+      "competitor_count": 1,
+      "competitors": [
+        {
+          "domain": "thehumansolution.com",
+          "page_url": "https://www.thehumansolution.com/big-tall-office-chairs.html",
+          "page_title": "Big and Tall Office Chairs | Shop Ergonomic Chairs",
+          "rank_group": 8,
+          "rank_absolute": 12,
+          "surfaced_count": 14,
+          "surfaced_by_queries": [
+            "best office chairs for tall people",
+            "office chair for tall person",
+            "office chairs for tall people"
+          ]
+        }
+      ],
+      "score": 0.687
+    },
+    {
+      "keyword": "leap plus chair",
+      "normalized_keyword": "leap plus chair",
+      "core_keyword": null,
+      "search_volume": 90,
+      "cpc": 3.0899999141693115,
+      "competition_level": "HIGH",
+      "keyword_difficulty": 1,
+      "intent": "transactional",
+      "search_volume_trend": {
+        "monthly": -43,
+        "quarterly": -20,
+        "yearly": -64
+      },
+      "tca_status": "not-ranking",
+      "best_competitor_rank": 7,
+      "competitor_count": 2,
+      "competitors": [
+        {
+          "domain": "thebackstore.com",
+          "page_url": "https://www.thebackstore.com/office-chairs/steelcase/steelcase-leap-plus-office-chair.html",
+          "page_title": "Steelcase Leap Plus Office Chair",
+          "rank_group": 7,
+          "rank_absolute": 8,
+          "surfaced_count": 1,
+          "surfaced_by_queries": [
+            "steelcase leap plus review"
+          ]
+        },
+        {
+          "domain": "ofcdallas.com",
+          "page_url": "https://www.ofcdallas.com/shop/p/steelcase-leap-63aph",
+          "page_title": "Steelcase Leap Plus Big & Tall Executive Chair",
+          "rank_group": 13,
+          "rank_absolute": 19,
+          "surfaced_count": 1,
+          "surfaced_by_queries": [
+            "steelcase leap plus for tall people"
+          ]
+        }
+      ],
+      "score": 0.679
+    },
+    {
       "keyword": "steelcase leap v2 plus",
       "normalized_keyword": "steelcase leap v2 plus",
       "core_keyword": null,
-      "search_volume": 260,
-      "cpc": 4.190000057220459,
+      "search_volume": 210,
+      "cpc": 3.299999952316284,
       "competition_level": "HIGH",
       "keyword_difficulty": 7,
       "intent": "transactional",
       "search_volume_trend": {
-        "monthly": -35,
-        "quarterly": -35,
+        "monthly": 24,
+        "quarterly": -19,
         "yearly": -19
       },
       "tca_status": "not-ranking",
@@ -805,21 +1120,121 @@
           ]
         }
       ],
-      "score": 0.658
+      "score": 0.652
+    },
+    {
+      "keyword": "steelcase leap office chair",
+      "normalized_keyword": "steelcase leap office chair",
+      "core_keyword": null,
+      "search_volume": 8100,
+      "cpc": 3.299999952316284,
+      "competition_level": "HIGH",
+      "keyword_difficulty": 19,
+      "intent": "transactional",
+      "search_volume_trend": {
+        "monthly": -56,
+        "quarterly": -79,
+        "yearly": -91
+      },
+      "tca_status": "not-ranking",
+      "best_competitor_rank": 19,
+      "competitor_count": 1,
+      "competitors": [
+        {
+          "domain": "thebackstore.com",
+          "page_url": "https://www.thebackstore.com/office-chairs/steelcase/steelcase-leap-plus-office-chair.html",
+          "page_title": "Steelcase Leap Plus Office Chair",
+          "rank_group": 19,
+          "rank_absolute": 22,
+          "surfaced_count": 1,
+          "surfaced_by_queries": [
+            "steelcase leap plus review"
+          ]
+        }
+      ],
+      "score": 0.648
+    },
+    {
+      "keyword": "office chair for larger person",
+      "normalized_keyword": "office chair for larger person",
+      "core_keyword": null,
+      "search_volume": 1900,
+      "cpc": 4.28000020980835,
+      "competition_level": "HIGH",
+      "keyword_difficulty": 2,
+      "intent": "transactional",
+      "search_volume_trend": {
+        "monthly": 19,
+        "quarterly": 0,
+        "yearly": 0
+      },
+      "tca_status": "not-ranking",
+      "best_competitor_rank": 17,
+      "competitor_count": 1,
+      "competitors": [
+        {
+          "domain": "thehumansolution.com",
+          "page_url": "https://www.thehumansolution.com/big-tall-office-chairs.html",
+          "page_title": "Big and Tall Office Chairs | Shop Ergonomic Chairs",
+          "rank_group": 17,
+          "rank_absolute": 22,
+          "surfaced_count": 14,
+          "surfaced_by_queries": [
+            "best office chairs for tall people",
+            "office chair for tall person",
+            "office chairs for tall people"
+          ]
+        }
+      ],
+      "score": 0.628
+    },
+    {
+      "keyword": "office chairs for large people",
+      "normalized_keyword": "office chairs for large people",
+      "core_keyword": null,
+      "search_volume": 1900,
+      "cpc": 4.28000020980835,
+      "competition_level": "HIGH",
+      "keyword_difficulty": 0,
+      "intent": "transactional",
+      "search_volume_trend": {
+        "monthly": 19,
+        "quarterly": 0,
+        "yearly": 0
+      },
+      "tca_status": "not-ranking",
+      "best_competitor_rank": 18,
+      "competitor_count": 1,
+      "competitors": [
+        {
+          "domain": "thehumansolution.com",
+          "page_url": "https://www.thehumansolution.com/big-tall-office-chairs.html",
+          "page_title": "Big and Tall Office Chairs | Shop Ergonomic Chairs",
+          "rank_group": 18,
+          "rank_absolute": 26,
+          "surfaced_count": 14,
+          "surfaced_by_queries": [
+            "best office chairs for tall people",
+            "office chair for tall person",
+            "office chairs for tall people"
+          ]
+        }
+      ],
+      "score": 0.618
     },
     {
       "keyword": "steelcase leap plus refurbished",
       "normalized_keyword": "steelcase leap plus refurbished",
       "core_keyword": null,
       "search_volume": 50,
-      "cpc": 2.069999933242798,
+      "cpc": 2.200000047683716,
       "competition_level": "HIGH",
       "keyword_difficulty": 8,
       "intent": "transactional",
       "search_volume_trend": {
-        "monthly": 0,
-        "quarterly": 75,
-        "yearly": 75
+        "monthly": 29,
+        "quarterly": 29,
+        "yearly": 125
       },
       "tca_status": "not-ranking",
       "best_competitor_rank": 12,
@@ -851,84 +1266,16 @@
       "score": 0.613
     },
     {
-      "keyword": "office chair for larger person",
-      "normalized_keyword": "office chair for larger person",
+      "keyword": "office chair for large person",
+      "normalized_keyword": "office chair for large person",
       "core_keyword": null,
       "search_volume": 1900,
-      "cpc": 3.4800000190734863,
+      "cpc": 4.28000020980835,
       "competition_level": "HIGH",
-      "keyword_difficulty": 1,
+      "keyword_difficulty": 2,
       "intent": "transactional",
       "search_volume_trend": {
         "monthly": 19,
-        "quarterly": 0,
-        "yearly": -21
-      },
-      "tca_status": "not-ranking",
-      "best_competitor_rank": 20,
-      "competitor_count": 1,
-      "competitors": [
-        {
-          "domain": "thehumansolution.com",
-          "page_url": "https://www.thehumansolution.com/big-tall-office-chairs.html",
-          "page_title": "Big and Tall Office Chairs | Shop Ergonomic Chairs",
-          "rank_group": 20,
-          "rank_absolute": 31,
-          "surfaced_count": 14,
-          "surfaced_by_queries": [
-            "best office chairs for tall people",
-            "office chair for tall person",
-            "office chairs for tall people"
-          ]
-        }
-      ],
-      "score": 0.598
-    },
-    {
-      "keyword": "office chairs for large people",
-      "normalized_keyword": "office chairs for large people",
-      "core_keyword": null,
-      "search_volume": 1900,
-      "cpc": 3.559999942779541,
-      "competition_level": "HIGH",
-      "keyword_difficulty": 0,
-      "intent": "transactional",
-      "search_volume_trend": {
-        "monthly": -16,
-        "quarterly": 0,
-        "yearly": -33
-      },
-      "tca_status": "not-ranking",
-      "best_competitor_rank": 20,
-      "competitor_count": 1,
-      "competitors": [
-        {
-          "domain": "thehumansolution.com",
-          "page_url": "https://www.thehumansolution.com/big-tall-office-chairs.html",
-          "page_title": "Big and Tall Office Chairs | Shop Ergonomic Chairs",
-          "rank_group": 20,
-          "rank_absolute": 32,
-          "surfaced_count": 14,
-          "surfaced_by_queries": [
-            "best office chairs for tall people",
-            "office chair for tall person",
-            "office chairs for tall people"
-          ]
-        }
-      ],
-      "score": 0.598
-    },
-    {
-      "keyword": "best office chairs for large people",
-      "normalized_keyword": "best office chairs for large people",
-      "core_keyword": null,
-      "search_volume": 480,
-      "cpc": 3.759999990463257,
-      "competition_level": "HIGH",
-      "keyword_difficulty": 7,
-      "intent": "commercial",
-      "search_volume_trend": {
-        "monthly": 23,
         "quarterly": 0,
         "yearly": 0
       },
@@ -941,7 +1288,7 @@
           "page_url": "https://www.thehumansolution.com/big-tall-office-chairs.html",
           "page_title": "Big and Tall Office Chairs | Shop Ergonomic Chairs",
           "rank_group": 20,
-          "rank_absolute": 30,
+          "rank_absolute": 27,
           "surfaced_count": 14,
           "surfaced_by_queries": [
             "best office chairs for tall people",
@@ -950,21 +1297,21 @@
           ]
         }
       ],
-      "score": 0.561
+      "score": 0.598
     },
     {
       "keyword": "computer chairs for large person",
       "normalized_keyword": "computer chairs for large person",
       "core_keyword": null,
       "search_volume": 320,
-      "cpc": 2.3299999237060547,
+      "cpc": 2.0999999046325684,
       "competition_level": "HIGH",
       "keyword_difficulty": 0,
       "intent": "transactional",
       "search_volume_trend": {
-        "monthly": 0,
-        "quarterly": 23,
-        "yearly": 23
+        "monthly": 22,
+        "quarterly": 22,
+        "yearly": 50
       },
       "tca_status": "not-ranking",
       "best_competitor_rank": 19,
@@ -991,14 +1338,14 @@
       "normalized_keyword": "best chair for big guys",
       "core_keyword": null,
       "search_volume": 40,
-      "cpc": 3.009999990463257,
+      "cpc": 1.9700000286102295,
       "competition_level": "HIGH",
       "keyword_difficulty": 8,
       "intent": "commercial",
       "search_volume_trend": {
-        "monthly": 0,
-        "quarterly": 67,
-        "yearly": 25
+        "monthly": -25,
+        "quarterly": -40,
+        "yearly": -25
       },
       "tca_status": "not-ranking",
       "best_competitor_rank": 14,
@@ -1025,14 +1372,14 @@
       "normalized_keyword": "steelcase leap price",
       "core_keyword": null,
       "search_volume": 40,
-      "cpc": 1.440000057220459,
+      "cpc": 0.6800000071525574,
       "competition_level": "HIGH",
       "keyword_difficulty": 24,
       "intent": "commercial",
       "search_volume_trend": {
-        "monthly": -43,
-        "quarterly": 0,
-        "yearly": 33
+        "monthly": 25,
+        "quarterly": -29,
+        "yearly": 67
       },
       "tca_status": "not-ranking",
       "best_competitor_rank": 16,
@@ -1053,6 +1400,40 @@
       "score": 0.533
     },
     {
+      "keyword": "best big and tall office chair",
+      "normalized_keyword": "best big and tall office chair",
+      "core_keyword": null,
+      "search_volume": 1000,
+      "cpc": 4.130000114440918,
+      "competition_level": "HIGH",
+      "keyword_difficulty": 1,
+      "intent": "informational",
+      "search_volume_trend": {
+        "monthly": 48,
+        "quarterly": 48,
+        "yearly": 30
+      },
+      "tca_status": "not-ranking",
+      "best_competitor_rank": 16,
+      "competitor_count": 1,
+      "competitors": [
+        {
+          "domain": "thehumansolution.com",
+          "page_url": "https://www.thehumansolution.com/big-tall-office-chairs.html",
+          "page_title": "Big and Tall Office Chairs | Shop Ergonomic Chairs",
+          "rank_group": 16,
+          "rank_absolute": 19,
+          "surfaced_count": 14,
+          "surfaced_by_queries": [
+            "best office chairs for tall people",
+            "office chair for tall person",
+            "office chairs for tall people"
+          ]
+        }
+      ],
+      "score": 0.511
+    },
+    {
       "keyword": "tall task",
       "normalized_keyword": "tall task",
       "core_keyword": null,
@@ -1062,9 +1443,9 @@
       "keyword_difficulty": 0,
       "intent": "informational",
       "search_volume_trend": {
-        "monthly": 53,
-        "quarterly": 24,
-        "yearly": 0
+        "monthly": 50,
+        "quarterly": 129,
+        "yearly": 50
       },
       "tca_status": "not-ranking",
       "best_competitor_rank": 19,

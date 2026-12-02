@@ -2,6 +2,22 @@
 type: log
 ---
 
+## [2026-12-02] keywords-approve | Automated keyword approval
+
+- Candidates judged: 12 (of 12 total)
+- **Approved: 0**
+- Existing pages checked against: 55
+- Nothing qualified. This is a recorded result, not a skipped step — see `approval_reason` on each entry.
+
+
+### 2026-12-02 — keyword-discovery.ts run
+- Seeds: GSC=13, Competitor=1, Deduped=14
+- Estimated cost: $0.0201 (1 task)
+- Keywords returned from DataForSEO: 14
+- After filter: 12 keywords pass (KD ≤ 35, vol ≥ 50, non-navigational)
+- Opportunities written: 12 (gap=0, targeting=0, ranking=12)
+- Mode: production
+
 ## [2026-11-30] ga4-pull | GA4 Data Pull
 
 - Period: 2026-11-02 → 2026-11-30 (28 days)
