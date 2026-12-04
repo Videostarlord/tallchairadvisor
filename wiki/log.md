@@ -2,6 +2,20 @@
 type: log
 ---
 
+## [2026-12-04] clarity-history | Behavioral Data
+
+- Window: 2 days ending 2026-12-04
+- Pages recorded: 27
+- Device split: {"mobile":0.217,"pc":0.783,"other":0}
+- Behavioral alerts: 18
+  - [low-scroll-depth] https://tallchairadvisor.com/heavy-duty-ergonomic-chairs-tall-people/: 39% avg scroll depth — content below fold not seen
+  - [low-scroll-depth] https://tallchairadvisor.com/office-chairs-for-tall-people/: 38% avg scroll depth — content below fold not seen
+  - [low-scroll-depth] https://tallchairadvisor.com/office-chairs-for-6-foot-5/: 36% avg scroll depth — content below fold not seen
+  - [low-scroll-depth] https://tallchairadvisor.com/review/sihoo-doro-s300/: 26% avg scroll depth — content below fold not seen
+  - [low-scroll-depth] https://tallchairadvisor.com/review/aeron-size-c/: 25% avg scroll depth — content below fold not seen
+- history.jsonl total dates: 100
+
+
 ## [2026-12-02] clarity-history | Behavioral Data
 
 - Window: 2 days ending 2026-12-02
