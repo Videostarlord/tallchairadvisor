@@ -1,12 +1,6 @@
-# Session Brief — 2026-12-04
+# Session Brief — 2026-12-05
 
-_Generated 2026-12-04T00:43:30.911Z. Deterministic, no model call. Everything below is joined from the pipeline's own data._
-
-## ⚠ Could not read
-
-Nothing below draws on these. A source named here was NOT consulted:
-
-- **Clarity latest** — data/clarity/latest.json: schema requires 'deviceSplit.other' (number); key absent. (Clarity latest)
+_Generated 2026-12-05T07:06:01.220Z. Deterministic, no model call. Everything below is joined from the pipeline's own data._
 
 ## Constraints on this session (read before proposing anything)
 
@@ -49,7 +43,25 @@ Nothing below draws on these. A source named here was NOT consulted:
 
 _The 2026-08-28 finding: the page with its first CTA at 16% took 49 of 96 site-wide affiliate clicks; every page past ~60% took 0–3._
 
-_Needs both GA4 and Clarity; one or both were unreadable this run._
+_`1st CTA at` is a MARKUP measure and overstates depth — nav is verbose in HTML but short on screen. Good for ranking pages against each other; measure the rendered position in a browser before acting on any single number._
+
+| page | sessions | aff clicks | avg scroll | 1st CTA at (markup) |
+|---|---:|---:|---:|---:|
+| /office-chairs-for-tall-people/ | 214 | 112 | 38% | 15% |
+| / | 85 | 0 | 16% | 26% |
+| /review/leap-plus/ | 48 | 7 | 7% | 32% |
+| /review/gesture/ | 45 | 1 | 9% | 22% |
+| /correct-chair-dimensions/ | 42 | 1 | 15% | 16% |
+| /review/aeron-size-c/ | 34 | 3 | 25% | 42% |
+| /chairs/herman-miller-aeron/size-guide/ | 30 | 0 | 51% | 26% |
+| /chairs/herman-miller-aeron/tall-people/ | 29 | 0 | 23% | 24% |
+| /review/sihoo-doro-s300/ | 29 | 3 | 26% | 28% |
+| /chairs/steelcase-leap-plus/ | 28 | 9 | 23% | 25% |
+| /best-office-chairs-under-500/ | 26 | 10 | — | 26% |
+| /chairs/steelcase-gesture/ | 26 | 3 | 18% | 34% |
+| /chair-headrest-tall-people/ | 25 | 0 | 75% | 61% |
+| /seat-cushion-height-tall-people/ | 25 | 3 | — | 72% |
+| /knee-pain-seat-depth/ | 22 | 0 | — | 20% |
 
 ## Money
 
@@ -59,11 +71,11 @@ _Needs both GA4 and Clarity; one or both were unreadable this run._
 
 ## Open work the pipeline is tracking
 
-- Ledger: {"open": 0, "closed": 64, "escalated": 1, "regressed": 4, "total": 69, "retractedSkipped": 0}
+- Ledger: {"open": 0, "closed": 65, "escalated": 1, "regressed": 3, "total": 69, "retractedSkipped": 0}
+  - **collector:clarity** — collector clarity healthy, 27 row(s) at 2026-12-05T07:04:46.798Z
   - **/best-office-chairs-under-500/** — position 10.6 does not satisfy < 9.1
-  - **collector:clarity** — collector clarity unhealthy — data/clarity/latest.json: schema requires 'deviceSplit.other' (number); key absent. (Clarity latest). data/clarity/latest.json is written by `npm run agent:clarity-history` (clarity-history.yml + the Monday workflow).
   - **/correct-chair-dimensions/** — missing Direct Answer block
-  - **collector:amazon** — collector amazon unhealthy — affiliate data is 78 days stale — newest export is raw/affiliate/2026-09-17-amazon-associates-report.md (2026-09-17, dated by filename), SLA is 7 days. Amazon Associates → Reports → Download Report (all four: Category, Linked Product, Top Sellers, Tracking ID). Drop the CSVs in raw/affiliate/YYYY-MM-DD-amazon-csv/ and RECORD THE SELECTED DATE RANGE — the CSV does not contain it, and a window that is guessed rather than recorded has already caused one export in this archive to be misread as a second positive month. Amazon Associates exposes no reporting API for individual associates (PRD §4, §10.2), and the 2026-08-09 session-replay workaround was retired 2026-08-26 — see wiki/synthesis/decisions-log.md. Affiliate data is hand-exported by Jackson. This collector reports export staleness only; it never pulls, estimates, or infers affiliate revenue.
+  - **collector:amazon** — collector amazon unhealthy — affiliate data is 79 days stale — newest export is raw/affiliate/2026-09-17-amazon-associates-report.md (2026-09-17, dated by filename), SLA is 7 days. Amazon Associates → Reports → Download Report (all four: Category, Linked Product, Top Sellers, Tracking ID). Drop the CSVs in raw/affiliate/YYYY-MM-DD-amazon-csv/ and RECORD THE SELECTED DATE RANGE — the CSV does not contain it, and a window that is guessed rather than recorded has already caused one export in this archive to be misread as a second positive month. Amazon Associates exposes no reporting API for individual associates (PRD §4, §10.2), and the 2026-08-09 session-replay workaround was retired 2026-08-26 — see wiki/synthesis/decisions-log.md. Affiliate data is hand-exported by Jackson. This collector reports export staleness only; it never pulls, estimates, or infers affiliate revenue.
   - **/chair-specs/** — meta description is 215 chars, outside [130, 165]
   - **/best-office-chairs-under-500/** — position 10.6 does not satisfy < 9.1
 
