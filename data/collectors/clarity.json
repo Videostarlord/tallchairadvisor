@@ -1,31 +1,31 @@
 {
   "data": {
     "source": "data/clarity/latest.json",
-    "pulledAt": "2026-12-04T07:04:54.262Z",
-    "ageHours": 24,
+    "pulledAt": "2026-12-05T18:40:45.329Z",
+    "ageHours": 12.2,
     "slaHours": 192,
     "numOfDays": 2,
-    "pageCount": 27,
+    "pageCount": 18,
     "deviceSplit": {
-      "mobile": 0.217,
-      "pc": 0.783,
+      "mobile": 0.407,
+      "pc": 0.593,
       "other": 0
     },
-    "alertCount": 18,
+    "alertCount": 12,
     "alertsByIssue": {
-      "low-scroll-depth": 18
+      "low-scroll-depth": 12
     },
     "credential": {
       "envVar": "CLARITY_TOKEN",
       "present": true,
       "live": true,
-      "checkedAt": "2026-12-05T07:04:45.852Z",
-      "detail": null
+      "checkedAt": "2026-12-05T18:40:45.329Z",
+      "detail": "not re-pinged — data/clarity/latest.json was pulled 12.2h ago, which is itself proof the credential was live. Conserves the 10/day quota (A3)."
     }
   },
   "meta": {
-    "collectedAt": "2026-12-05T07:04:46.798Z",
-    "rowCount": 27,
+    "collectedAt": "2026-12-06T06:54:30.668Z",
+    "rowCount": 18,
     "healthy": true,
     "reason": null
   }

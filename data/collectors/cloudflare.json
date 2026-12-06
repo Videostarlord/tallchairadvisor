@@ -12,30 +12,36 @@
     },
     "pages": {
       "project": "tallchairadvisor",
-      "deploymentId": "e7af7a24-a244-401c-a26c-73147b336694",
-      "shortId": "e7af7a24",
+      "deploymentId": "3440be25-5190-4f61-97af-bff4c74192b5",
+      "shortId": "3440be25",
       "environment": "production",
-      "url": "https://e7af7a24.tallchairadvisor.pages.dev",
-      "createdOn": "2026-12-04T07:04:58.176072Z",
+      "url": "https://3440be25.tallchairadvisor.pages.dev",
+      "createdOn": "2026-12-05T18:40:49.034183Z",
       "stage": "deploy",
       "status": "success",
       "branch": "main",
-      "commitHash": "7b620f3feebde79b198ec6e8d05f48040e5d8616",
-      "commitMessage": "[skip cd] data: Clarity history 2026-12-04"
+      "commitHash": "8ce51cac1fbd209cc3a3bcbb90eba875e89c3b8d",
+      "commitMessage": "[skip cd] data: Clarity history 2026-12-05"
     },
     "cache": {
       "windowDays": 7,
-      "requests": 22395,
-      "cachedRequests": 1487,
-      "hitRatePct": 6.6,
-      "bytes": 250594739,
-      "cachedBytes": 109206400,
+      "requests": 22737,
+      "cachedRequests": 2655,
+      "hitRatePct": 11.7,
+      "bytes": 259222127,
+      "cachedBytes": 133292767,
       "byDay": [
         {
+          "date": "2026-12-06",
+          "requests": 1189,
+          "cachedRequests": 410,
+          "hitRatePct": 34.5
+        },
+        {
           "date": "2026-12-05",
-          "requests": 1889,
-          "cachedRequests": 643,
-          "hitRatePct": 34
+          "requests": 5222,
+          "cachedRequests": 1745,
+          "hitRatePct": 33.4
         },
         {
           "date": "2026-12-04",
@@ -66,29 +72,23 @@
           "requests": 4505,
           "cachedRequests": 100,
           "hitRatePct": 2.2
-        },
-        {
-          "date": "2026-11-29",
-          "requests": 4180,
-          "cachedRequests": 344,
-          "hitRatePct": 8.2
         }
       ]
     },
     "waf": {
       "windowDays": 1,
-      "totalEvents": 11,
+      "totalEvents": 3,
       "byAction": {
-        "block": 11
+        "block": 3
       },
       "bySource": {
-        "firewallManaged": 11
+        "firewallManaged": 3
       }
     },
     "unavailable": []
   },
   "meta": {
-    "collectedAt": "2026-12-05T07:04:47.131Z",
+    "collectedAt": "2026-12-06T06:54:32.229Z",
     "rowCount": 3,
     "healthy": true,
     "reason": null
