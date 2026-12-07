@@ -2,6 +2,52 @@
 type: log
 ---
 
+## [2026-12-07] ga4-pull | GA4 Data Pull
+
+- Period: 2026-11-09 → 2026-12-07 (28 days)
+- Sessions: 902 | Users: 793 | Views: 997
+- Engagement rate: 32.6% | Avg duration: 91s
+- Affiliate clicks: 184 | ChatGPT sessions: 12
+- Pages: 54 | Channels: 5
+
+
+## [2026-12-07] clarity-history | Behavioral Data
+
+- Window: 2 days ending 2026-12-07
+- Pages recorded: 52
+- Device split: {"mobile":0.467,"tablet":0.022,"pc":0.511}
+- Behavioral alerts: 17
+  - [low-scroll-depth] https://tallchairadvisor.com/review/leap-plus/: 36% avg scroll depth — content below fold not seen
+  - [low-scroll-depth] https://tallchairadvisor.com/office-chairs-for-tall-people/: 35% avg scroll depth — content below fold not seen
+  - [low-scroll-depth] https://tallchairadvisor.com/standing-desk-height-tall-people/: 27% avg scroll depth — content below fold not seen
+  - [low-scroll-depth] https://tallchairadvisor.com/review/gesture/: 25% avg scroll depth — content below fold not seen
+  - [low-scroll-depth] https://tallchairadvisor.com/lumbar-support-tall-people/: 15% avg scroll depth — content below fold not seen
+- history.jsonl total dates: 102
+
+
+## [2026-12-07] gsc-analyze | GSC Intelligence Analysis
+
+- CTR leaks: 20 (top leak: /aeron-vs-leap-plus/ — "aeron plus")
+- Opportunities: 42 actionable
+- AIO suspects: 0
+- Affiliate alerts: 3 high-urgency
+- Site momentum: Impressions up 25.1% WoW (5103 vs 4078), clicks up 18% (59 vs 50), avg position declining (1 spots)
+- Query entropy: 2 fragmented pages
+- Hub candidates: 6
+- Transition opportunities: 0
+- AIO recommendations: 0
+- Page velocity: 47 pages
+- Link audit: 0 high-impression pages with < 3 inbound links
+
+
+## [2026-12-07] gsc-pull | GSC Data Pull
+
+- Period: 2026-09-08 → 2026-12-07 (90 days)
+- Pages: 54 | Queries: 200 | PageQuery pairs: 500
+- Device rows: 102 | Daily trend rows: 89
+- Clicks: 334 | Impressions: 36505 | Avg pos: 8.5
+
+
 ## [2026-12-05] clarity-history | Behavioral Data
 
 - Window: 2 days ending 2026-12-05
