@@ -2,6 +2,20 @@
 type: log
 ---
 
+## [2026-12-10] clarity-history | Behavioral Data
+
+- Window: 2 days ending 2026-12-10
+- Pages recorded: 14
+- Device split: {"mobile":0.35,"pc":0.65}
+- Behavioral alerts: 11
+  - [low-scroll-depth] https://tallchairadvisor.com/office-chairs-for-6-foot-6/: 34% avg scroll depth — content below fold not seen
+  - [low-scroll-depth] https://tallchairadvisor.com/chairs/herman-miller-aeron/: 31% avg scroll depth — content below fold not seen
+  - [low-scroll-depth] https://tallchairadvisor.com/best-office-chairs-under-500/: 30% avg scroll depth — content below fold not seen
+  - [low-scroll-depth] https://tallchairadvisor.com/office-chairs-for-tall-people/: 23% avg scroll depth — content below fold not seen
+  - [low-scroll-depth] https://tallchairadvisor.com/correct-chair-dimensions/: 11% avg scroll depth — content below fold not seen
+- history.jsonl total dates: 103
+
+
 ## [2026-12-07] ga4-pull | GA4 Data Pull
 
 - Period: 2026-11-09 → 2026-12-07 (28 days)
