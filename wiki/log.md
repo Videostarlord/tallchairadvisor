@@ -2,6 +2,20 @@
 type: log
 ---
 
+## [2026-12-12] clarity-history | Behavioral Data
+
+- Window: 2 days ending 2026-12-12
+- Pages recorded: 17
+- Device split: {"mobile":0.414,"tablet":0.034,"pc":0.552}
+- Behavioral alerts: 9
+  - [low-scroll-depth] https://tallchairadvisor.com/office-chairs-for-tall-people/: 38% avg scroll depth — content below fold not seen
+  - [low-scroll-depth] https://tallchairadvisor.com/correct-chair-dimensions/: 37% avg scroll depth — content below fold not seen
+  - [low-scroll-depth] https://tallchairadvisor.com/review/leap-plus/: 34% avg scroll depth — content below fold not seen
+  - [low-scroll-depth] https://tallchairadvisor.com/: 16% avg scroll depth — content below fold not seen
+  - [low-scroll-depth] https://tallchairadvisor.com/chairs/steelcase-leap-plus/tall-people/?hl=en-US: 16% avg scroll depth — content below fold not seen
+- history.jsonl total dates: 104
+
+
 ## [2026-12-10] clarity-history | Behavioral Data
 
 - Window: 2 days ending 2026-12-10
