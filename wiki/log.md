@@ -2,6 +2,52 @@
 type: log
 ---
 
+## [2026-12-15] ga4-pull | GA4 Data Pull
+
+- Period: 2026-11-17 → 2026-12-15 (28 days)
+- Sessions: 904 | Users: 797 | Views: 1004
+- Engagement rate: 33.3% | Avg duration: 88s
+- Affiliate clicks: 191 | ChatGPT sessions: 9
+- Pages: 54 | Channels: 5
+
+
+## [2026-12-15] clarity-history | Behavioral Data
+
+- Window: 2 days ending 2026-12-15
+- Pages recorded: 30
+- Device split: {"mobile":0.385,"tablet":0.077,"pc":0.538,"other":0}
+- Behavioral alerts: 12
+  - [low-scroll-depth] https://tallchairadvisor.pages.dev/best-office-chairs-under-500/: 30% avg scroll depth — content below fold not seen
+  - [low-scroll-depth] https://tallchairadvisor.com/office-chairs-for-6-foot-7/: 26% avg scroll depth — content below fold not seen
+  - [low-scroll-depth] https://tallchairadvisor.com/correct-chair-dimensions/: 17% avg scroll depth — content below fold not seen
+  - [low-scroll-depth] https://tallchairadvisor.com/review/aeron-size-c/: 17% avg scroll depth — content below fold not seen
+  - [low-scroll-depth] https://tallchairadvisor.com/chairs/steelcase-gesture/seat-depth/: 16% avg scroll depth — content below fold not seen
+- history.jsonl total dates: 106
+
+
+## [2026-12-15] gsc-analyze | GSC Intelligence Analysis
+
+- CTR leaks: 22 (top leak: /best-office-chairs-under-500/ — "best office chair under $500")
+- Opportunities: 43 actionable
+- AIO suspects: 0
+- Affiliate alerts: 3 high-urgency
+- Site momentum: Impressions down 35.2% WoW (3307 vs 5103), clicks down 49.2% (30 vs 59), avg position declining (1.8 spots)
+- Query entropy: 2 fragmented pages
+- Hub candidates: 7
+- Transition opportunities: 0
+- AIO recommendations: 0
+- Page velocity: 45 pages
+- Link audit: 0 high-impression pages with < 3 inbound links
+
+
+## [2026-12-15] gsc-pull | GSC Data Pull
+
+- Period: 2026-09-16 → 2026-12-15 (90 days)
+- Pages: 52 | Queries: 200 | PageQuery pairs: 500
+- Device rows: 104 | Daily trend rows: 88
+- Clicks: 341 | Impressions: 34971 | Avg pos: 8.8
+
+
 ## [2026-12-14] clarity-history | Behavioral Data
 
 - Window: 2 days ending 2026-12-14

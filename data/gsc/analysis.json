@@ -1,92 +1,118 @@
 {
-  "generatedAt": "2026-12-07T21:34:54.032Z",
+  "generatedAt": "2026-12-15T04:44:16.230Z",
   "dateRange": {
-    "start": "2026-09-08",
-    "end": "2026-12-07",
+    "start": "2026-09-16",
+    "end": "2026-12-15",
     "days": 90
   },
   "siteTrend": {
-    "currentWeekImpressions": 5103,
-    "previousWeekImpressions": 4078,
-    "impressionVelocity": 25.1,
-    "currentWeekClicks": 59,
-    "previousWeekClicks": 50,
-    "clickVelocity": 18,
+    "currentWeekImpressions": 3307,
+    "previousWeekImpressions": 5103,
+    "impressionVelocity": -35.2,
+    "currentWeekClicks": 30,
+    "previousWeekClicks": 59,
+    "clickVelocity": -49.2,
     "positionTrend": "declining",
-    "currentAvgPosition": 9.2,
-    "previousAvgPosition": 8.2,
-    "positionDelta": 1,
-    "summaryLine": "Impressions up 25.1% WoW (5103 vs 4078), clicks up 18% (59 vs 50), avg position declining (1 spots)"
+    "currentAvgPosition": 11,
+    "previousAvgPosition": 9.2,
+    "positionDelta": 1.8,
+    "summaryLine": "Impressions down 35.2% WoW (3307 vs 5103), clicks down 49.2% (30 vs 59), avg position declining (1.8 spots)"
   },
   "deviceIntelligence": {
-    "mobileImpressions": 1649,
-    "desktopImpressions": 6663,
+    "mobileImpressions": 1831,
+    "desktopImpressions": 7030,
     "tabletImpressions": 0,
-    "mobileShare": 19.8,
-    "mobileCTR": 0.55,
-    "desktopCTR": 0.2,
-    "ctrGap": -0.35,
+    "mobileShare": 20.7,
+    "mobileCTR": 0.38,
+    "desktopCTR": 0.24,
+    "ctrGap": -0.14,
     "mobileUnderperformingPages": [],
-    "summaryLine": "Mobile: 20% of impressions | Mobile CTR 0.55% vs Desktop 0.2% (gap: -0.35pp)"
+    "summaryLine": "Mobile: 21% of impressions | Mobile CTR 0.38% vs Desktop 0.24% (gap: -0.14pp)"
   },
   "ctrLeaks": [
     {
-      "page": "/aeron-vs-leap-plus/",
-      "query": "aeron plus",
-      "impressions": 188,
-      "position": 8.3,
+      "page": "/best-office-chairs-under-500/",
+      "query": "best office chair under $500",
+      "impressions": 31,
+      "position": 3.3,
+      "actualCTR": 0,
+      "expectedCTR": 12,
+      "ctrGap": 12,
+      "lostClicksPerWeek": 0.29,
+      "leakScore": 11.2,
+      "aioSuspect": false,
+      "intentType": "buyer"
+    },
+    {
+      "page": "/aeron-vs-gesture/",
+      "query": "steelcase gesture vs herman miller aeron",
+      "impressions": 139,
+      "position": 8.7,
       "actualCTR": 0,
       "expectedCTR": 2.5,
       "ctrGap": 2.5,
+      "lostClicksPerWeek": 0.27,
+      "leakScore": 10.4,
+      "aioSuspect": false,
+      "intentType": "buyer"
+    },
+    {
+      "page": "/review/leap-plus/",
+      "query": "steelcase leap plus",
+      "impressions": 286,
+      "position": 10.8,
+      "actualCTR": 0.35,
+      "expectedCTR": 2,
+      "ctrGap": 1.65,
       "lostClicksPerWeek": 0.37,
       "leakScore": 9.4,
       "aioSuspect": false,
       "intentType": "brand"
     },
     {
-      "page": "/aeron-vs-gesture/",
-      "query": "steelcase gesture vs herman miller aeron",
-      "impressions": 123,
-      "position": 8.6,
+      "page": "/aeron-vs-leap-plus/",
+      "query": "aeron plus",
+      "impressions": 175,
+      "position": 8.3,
       "actualCTR": 0,
       "expectedCTR": 2.5,
       "ctrGap": 2.5,
-      "lostClicksPerWeek": 0.24,
-      "leakScore": 9.2,
+      "lostClicksPerWeek": 0.34,
+      "leakScore": 8.8,
       "aioSuspect": false,
-      "intentType": "buyer"
+      "intentType": "brand"
     },
     {
       "page": "/gesture-vs-leap-plus/",
       "query": "steelcase leap vs gesture",
-      "impressions": 161,
+      "impressions": 156,
       "position": 9.5,
-      "actualCTR": 0.62,
+      "actualCTR": 0.64,
       "expectedCTR": 2.2,
-      "ctrGap": 1.58,
-      "lostClicksPerWeek": 0.2,
-      "leakScore": 7.6,
+      "ctrGap": 1.56,
+      "lostClicksPerWeek": 0.19,
+      "leakScore": 7.3,
       "aioSuspect": false,
       "intentType": "buyer"
     },
     {
-      "page": "/best-office-chairs-under-500/",
-      "query": "best office chair under $500",
-      "impressions": 21,
-      "position": 3.2,
+      "page": "/aeron-vs-gesture/",
+      "query": "can you compare the features of the aeron and gesture chairs?",
+      "impressions": 83,
+      "position": 6.8,
       "actualCTR": 0,
-      "expectedCTR": 12,
-      "ctrGap": 12,
-      "lostClicksPerWeek": 0.2,
-      "leakScore": 7.6,
+      "expectedCTR": 4,
+      "ctrGap": 4,
+      "lostClicksPerWeek": 0.26,
+      "leakScore": 6.6,
       "aioSuspect": false,
-      "intentType": "buyer"
+      "intentType": "brand"
     },
     {
       "page": "/aeron-vs-gesture/",
       "query": "aeron vs gesture",
       "impressions": 63,
-      "position": 7.3,
+      "position": 7.2,
       "actualCTR": 0,
       "expectedCTR": 3,
       "ctrGap": 3,
@@ -96,41 +122,54 @@
       "intentType": "buyer"
     },
     {
-      "page": "/review/leap-plus/",
-      "query": "steelcase leap plus",
-      "impressions": 286,
-      "position": 10.7,
-      "actualCTR": 1.05,
-      "expectedCTR": 2,
-      "ctrGap": 0.95,
-      "lostClicksPerWeek": 0.21,
-      "leakScore": 5.4,
+      "page": "/office-chairs-for-tall-people/",
+      "query": "steelcase leap v2 for tall people",
+      "impressions": 76,
+      "position": 6.9,
+      "actualCTR": 1.32,
+      "expectedCTR": 4,
+      "ctrGap": 2.68,
+      "lostClicksPerWeek": 0.16,
+      "leakScore": 4.1,
       "aioSuspect": false,
       "intentType": "brand"
     },
     {
-      "page": "/aeron-vs-gesture/",
-      "query": "can you compare the features of the aeron and gesture chairs?",
-      "impressions": 88,
-      "position": 7,
+      "page": "/best-office-chairs-under-500/",
+      "query": "best office chair under 50",
+      "impressions": 61,
+      "position": 9,
       "actualCTR": 0,
-      "expectedCTR": 3,
-      "ctrGap": 3,
-      "lostClicksPerWeek": 0.21,
-      "leakScore": 5.3,
+      "expectedCTR": 2.2,
+      "ctrGap": 2.2,
+      "lostClicksPerWeek": 0.1,
+      "leakScore": 4,
       "aioSuspect": false,
-      "intentType": "brand"
+      "intentType": "buyer"
     },
     {
       "page": "/aeron-vs-gesture/",
       "query": "gesture vs aeron",
-      "impressions": 39,
-      "position": 7.4,
+      "impressions": 41,
+      "position": 7.5,
       "actualCTR": 0,
       "expectedCTR": 3,
       "ctrGap": 3,
+      "lostClicksPerWeek": 0.1,
+      "leakScore": 3.7,
+      "aioSuspect": false,
+      "intentType": "buyer"
+    },
+    {
+      "page": "/aeron-vs-gesture/",
+      "query": "herman miller aeron vs steelcase gesture",
+      "impressions": 45,
+      "position": 8.1,
+      "actualCTR": 0,
+      "expectedCTR": 2.5,
+      "ctrGap": 2.5,
       "lostClicksPerWeek": 0.09,
-      "leakScore": 3.5,
+      "leakScore": 3.4,
       "aioSuspect": false,
       "intentType": "buyer"
     },
@@ -149,74 +188,22 @@
     },
     {
       "page": "/aeron-vs-gesture/",
-      "query": "herman miller aeron vs steelcase gesture",
-      "impressions": 37,
-      "position": 8.4,
-      "actualCTR": 0,
-      "expectedCTR": 2.5,
-      "ctrGap": 2.5,
-      "lostClicksPerWeek": 0.07,
-      "leakScore": 2.8,
-      "aioSuspect": false,
-      "intentType": "buyer"
-    },
-    {
-      "page": "/aeron-vs-gesture/",
       "query": "steelcase gesture vs aeron",
-      "impressions": 31,
+      "impressions": 33,
       "position": 7.4,
       "actualCTR": 0,
       "expectedCTR": 3,
       "ctrGap": 3,
-      "lostClicksPerWeek": 0.07,
-      "leakScore": 2.8,
-      "aioSuspect": false,
-      "intentType": "buyer"
-    },
-    {
-      "page": "/chairs/steelcase-gesture/",
-      "query": "steelcase gesture for tall people",
-      "impressions": 41,
-      "position": 7.9,
-      "actualCTR": 0,
-      "expectedCTR": 3,
-      "ctrGap": 3,
-      "lostClicksPerWeek": 0.1,
-      "leakScore": 2.5,
-      "aioSuspect": false,
-      "intentType": "brand"
-    },
-    {
-      "page": "/chairs/steelcase-gesture/weight-limit/",
-      "query": "steelcase gesture weight limit",
-      "impressions": 49,
-      "position": 8.4,
-      "actualCTR": 0,
-      "expectedCTR": 2.5,
-      "ctrGap": 2.5,
-      "lostClicksPerWeek": 0.1,
-      "leakScore": 2.5,
-      "aioSuspect": false,
-      "intentType": "brand"
-    },
-    {
-      "page": "/best-office-chairs-under-500/",
-      "query": "best office chair under 50",
-      "impressions": 36,
-      "position": 9.2,
-      "actualCTR": 0,
-      "expectedCTR": 2.2,
-      "ctrGap": 2.2,
-      "lostClicksPerWeek": 0.06,
-      "leakScore": 2.4,
+      "lostClicksPerWeek": 0.08,
+      "leakScore": 3,
       "aioSuspect": false,
       "intentType": "buyer"
     },
     {
       "page": "/chairs/steelcase-gesture/seat-depth/",
       "query": "steelcase gesture seat depth",
-      "impressions": 54,
-      "position": 9.1,
+      "impressions": 55,
+      "position": 9.3,
       "actualCTR": 0,
       "expectedCTR": 2.2,
       "ctrGap": 2.2,
@@ -226,111 +213,150 @@
       "intentType": "brand"
     },
     {
-      "page": "/office-chairs-for-tall-people/",
-      "query": "steelcase leap v2 for tall people",
-      "impressions": 75,
-      "position": 6.9,
-      "actualCTR": 2.67,
-      "expectedCTR": 4,
-      "ctrGap": 1.33,
+      "page": "/chairs/steelcase-gesture/weight-limit/",
+      "query": "steelcase gesture weight limit",
+      "impressions": 45,
+      "position": 9,
+      "actualCTR": 0,
+      "expectedCTR": 2.2,
+      "ctrGap": 2.2,
       "lostClicksPerWeek": 0.08,
       "leakScore": 2,
       "aioSuspect": false,
       "intentType": "brand"
     },
     {
+      "page": "/best-office-chairs-under-500/",
+      "query": "best office chair under $50",
+      "impressions": 17,
+      "position": 8.6,
+      "actualCTR": 0,
+      "expectedCTR": 2.5,
+      "ctrGap": 2.5,
+      "lostClicksPerWeek": 0.03,
+      "leakScore": 1.3,
+      "aioSuspect": false,
+      "intentType": "buyer"
+    },
+    {
       "page": "/aeron-vs-leap-plus/",
       "query": "aeron vs leap",
-      "impressions": 15,
-      "position": 15.5,
+      "impressions": 20,
+      "position": 16.1,
       "actualCTR": 0,
       "expectedCTR": 2,
       "ctrGap": 2,
-      "lostClicksPerWeek": 0.02,
-      "leakScore": 0.9,
+      "lostClicksPerWeek": 0.03,
+      "leakScore": 1.2,
       "aioSuspect": false,
       "intentType": "buyer"
+    },
+    {
+      "page": "/review/aeron-size-c/",
+      "query": "herman miller aeron size c",
+      "impressions": 67,
+      "position": 12.9,
+      "actualCTR": 1.49,
+      "expectedCTR": 2,
+      "ctrGap": 0.51,
+      "lostClicksPerWeek": 0.03,
+      "leakScore": 0.7,
+      "aioSuspect": false,
+      "intentType": "brand"
     },
     {
       "page": "/",
       "query": "consulting equipment for tall people",
-      "impressions": 25,
-      "position": 8.4,
+      "impressions": 28,
+      "position": 8.5,
       "actualCTR": 0,
       "expectedCTR": 2.5,
       "ctrGap": 2.5,
       "lostClicksPerWeek": 0.05,
-      "leakScore": 0.6,
+      "leakScore": 0.7,
       "aioSuspect": false,
       "intentType": "informational"
     },
     {
-      "page": "/best-office-chairs-under-500/",
-      "query": "mesh office chair for tall people",
+      "page": "/chairs/steelcase-leap-plus/tall-people/",
+      "query": "steelcase leap v2 for tall people",
       "impressions": 15,
-      "position": 7.7,
+      "position": 12.5,
       "actualCTR": 0,
-      "expectedCTR": 3,
-      "ctrGap": 3,
-      "lostClicksPerWeek": 0.03,
-      "leakScore": 0.4,
+      "expectedCTR": 2,
+      "ctrGap": 2,
+      "lostClicksPerWeek": 0.02,
+      "leakScore": 0.6,
       "aioSuspect": false,
-      "intentType": "informational"
+      "intentType": "brand"
     },
     {
       "page": "/gesture-vs-leap-plus/",
       "query": "gesture vs leap v2",
-      "impressions": 55,
-      "position": 14.5,
-      "actualCTR": 1.82,
+      "impressions": 56,
+      "position": 14.4,
+      "actualCTR": 1.79,
       "expectedCTR": 2,
-      "ctrGap": 0.18,
+      "ctrGap": 0.21,
       "lostClicksPerWeek": 0.01,
-      "leakScore": 0.3,
+      "leakScore": 0.4,
       "aioSuspect": false,
       "intentType": "buyer"
+    },
+    {
+      "page": "/chairs/steelcase-gesture/",
+      "query": "steelcase gesture for tall people",
+      "impressions": 37,
+      "position": 7.8,
+      "actualCTR": 2.7,
+      "expectedCTR": 3,
+      "ctrGap": 0.3,
+      "lostClicksPerWeek": 0.01,
+      "leakScore": 0.2,
+      "aioSuspect": false,
+      "intentType": "brand"
     }
   ],
   "opportunities": [
     {
       "page": "/chairs/herman-miller-aeron/size-guide/",
-      "impressions": 1668,
-      "position": 17.6,
+      "impressions": 1876,
+      "position": 17.4,
       "clicks": 11,
-      "ctr": 0.66,
-      "opportunityScore": 834,
+      "ctr": 0.59,
+      "opportunityScore": 938,
       "opportunityType": "content-depth",
       "topQueries": [
         "herman miller aeron sizes",
         "what size aeron chair",
         "aeron sizes"
       ],
-      "buyerIntentImpressions": 48,
-      "recommendation": "pos 17.6 with 1668 impr — content too thin or lacks E-E-A-T signals, needs depth upgrade",
-      "attributionRatio": 0.3603,
-      "addressableImpressions": 601
+      "buyerIntentImpressions": 52,
+      "recommendation": "pos 17.4 with 1876 impr — content too thin or lacks E-E-A-T signals, needs depth upgrade",
+      "attributionRatio": 0.3518,
+      "addressableImpressions": 660
     },
     {
       "page": "/monitor-arm-tall-people/",
-      "impressions": 3236,
+      "impressions": 3245,
       "position": 6,
-      "clicks": 6,
-      "ctr": 0.19,
-      "opportunityScore": 732,
+      "clicks": 5,
+      "ctr": 0.15,
+      "opportunityScore": 743,
       "opportunityType": "near-p1",
       "topQueries": [],
       "buyerIntentImpressions": 0,
-      "recommendation": "pos 6.0 with 2196 addressable impr — expand content depth + internal links to push into top 5",
-      "attributionRatio": 0.6786,
-      "addressableImpressions": 2196
+      "recommendation": "pos 6.0 with 2229 addressable impr — expand content depth + internal links to push into top 5",
+      "attributionRatio": 0.6869,
+      "addressableImpressions": 2229
     },
     {
       "page": "/chairs/herman-miller-aeron/",
-      "impressions": 704,
-      "position": 25.4,
+      "impressions": 752,
+      "position": 26.3,
       "clicks": 0,
       "ctr": 0,
-      "opportunityScore": 352,
+      "opportunityScore": 376,
       "opportunityType": "content-depth",
       "topQueries": [
         "herman miller aeron size c",
@@ -338,578 +364,69 @@
         "herman miller aeron sizes"
       ],
       "buyerIntentImpressions": 0,
-      "recommendation": "pos 25.4 with 704 impr — content too thin or lacks E-E-A-T signals, needs depth upgrade",
-      "attributionRatio": 0.5085,
-      "addressableImpressions": 358
+      "recommendation": "pos 26.3 with 752 impr — content too thin or lacks E-E-A-T signals, needs depth upgrade",
+      "attributionRatio": 0.5213,
+      "addressableImpressions": 392
     },
     {
       "page": "/office-chairs-for-tall-people/",
-      "impressions": 4831,
-      "position": 7.5,
-      "clicks": 115,
-      "ctr": 2.38,
-      "opportunityScore": 218.7,
+      "impressions": 5394,
+      "position": 7.4,
+      "clicks": 123,
+      "ctr": 2.28,
+      "opportunityScore": 271.6,
       "opportunityType": "near-p1",
       "topQueries": [
         "steelcase leap v2 for tall people",
-        "best office chairs for tall people",
-        "best budget office chair for tall person"
+        "best office chair for tall person",
+        "best office chairs for tall people"
       ],
-      "buyerIntentImpressions": 36,
-      "recommendation": "pos 7.5 with 820 addressable impr (of 4831 total — 17% named) — expand content depth + internal links to push into top 5",
-      "attributionRatio": 0.1697,
-      "addressableImpressions": 820
+      "buyerIntentImpressions": 92,
+      "recommendation": "pos 7.4 with 1005 addressable impr (of 5394 total — 19% named) — expand content depth + internal links to push into top 5",
+      "attributionRatio": 0.1863,
+      "addressableImpressions": 1005
     },
     {
       "page": "/review/gesture/",
-      "impressions": 2621,
+      "impressions": 2339,
       "position": 6.3,
       "clicks": 9,
-      "ctr": 0.34,
-      "opportunityScore": 205.7,
+      "ctr": 0.38,
+      "opportunityScore": 217.1,
       "opportunityType": "near-p1",
       "topQueries": [
         "steelcase gesture review"
       ],
-      "buyerIntentImpressions": 47,
-      "recommendation": "pos 6.3 with 648 addressable impr (of 2621 total — 25% named) — expand content depth + internal links to push into top 5",
-      "attributionRatio": 0.2472,
-      "addressableImpressions": 648
-    },
-    {
-      "page": "/office-chairs-for-6-foot-4/",
-      "impressions": 460,
-      "position": 6.1,
-      "clicks": 7,
-      "ctr": 1.52,
-      "opportunityScore": 150.8,
-      "opportunityType": "near-p1",
-      "topQueries": [],
-      "buyerIntentImpressions": 0,
-      "recommendation": "pos 6.1 with 460 addressable impr — expand content depth + internal links to push into top 5",
-      "attributionRatio": null,
-      "addressableImpressions": 460
-    },
-    {
-      "page": "/chairs/steelcase-gesture/weight-limit/",
-      "impressions": 498,
-      "position": 7.6,
-      "clicks": 1,
-      "ctr": 0.2,
-      "opportunityScore": 131.1,
-      "opportunityType": "near-p1",
-      "topQueries": [
-        "steelcase gesture weight limit",
-        "steelcase gesture weight capacity",
-        "what is the weight capacity of the steelcase gesture chair?"
-      ],
-      "buyerIntentImpressions": 1,
-      "recommendation": "pos 7.6 with 498 addressable impr — expand content depth + internal links to push into top 5",
-      "attributionRatio": null,
-      "addressableImpressions": 498
-    },
-    {
-      "page": "/gesture-vs-leap-plus/",
-      "impressions": 1277,
-      "position": 9.8,
-      "clicks": 7,
-      "ctr": 0.55,
-      "opportunityScore": 131,
-      "opportunityType": "near-p1",
-      "topQueries": [
-        "steelcase leap vs gesture",
-        "gesture vs leap v2",
-        "steelcase gesture vs leap v2"
-      ],
-      "buyerIntentImpressions": 297,
-      "recommendation": "pos 9.8 with 642 addressable impr — expand content depth + internal links to push into top 5",
-      "attributionRatio": 0.5027,
-      "addressableImpressions": 642
-    },
-    {
-      "page": "/chairs/steelcase-gesture/seat-depth/",
-      "impressions": 506,
-      "position": 7.9,
-      "clicks": 4,
-      "ctr": 0.79,
-      "opportunityScore": 128.1,
-      "opportunityType": "near-p1",
-      "topQueries": [
-        "steelcase gesture seat depth",
-        "what size range do steelcase quiet spaces come in?",
-        "\"steelcase leap\" \"15.75\" \"18.75\""
-      ],
-      "buyerIntentImpressions": 0,
-      "recommendation": "pos 7.9 with 506 addressable impr — expand content depth + internal links to push into top 5",
-      "attributionRatio": null,
-      "addressableImpressions": 506
-    },
-    {
-      "page": "/chairs/steelcase-leap-plus/tall-people/",
-      "impressions": 491,
-      "position": 7.7,
-      "clicks": 3,
-      "ctr": 0.61,
-      "opportunityScore": 127.5,
-      "opportunityType": "near-p1",
-      "topQueries": [
-        "steelcase leap v2 for tall people",
-        "steelcase gesture vs steelcase leap for a tall person: which one fits better?",
-        "what is the standard seat height range of the steelcase leap chair?"
-      ],
-      "buyerIntentImpressions": 8,
-      "recommendation": "pos 7.7 with 491 addressable impr — expand content depth + internal links to push into top 5",
-      "attributionRatio": null,
-      "addressableImpressions": 491
+      "buyerIntentImpressions": 46,
+      "recommendation": "pos 6.3 with 684 addressable impr (of 2339 total — 29% named) — expand content depth + internal links to push into top 5",
+      "attributionRatio": 0.2924,
+      "addressableImpressions": 684
     },
     {
       "page": "/",
-      "impressions": 357,
-      "position": 6.1,
+      "impressions": 436,
+      "position": 6.4,
       "clicks": 7,
-      "ctr": 1.96,
-      "opportunityScore": 117,
+      "ctr": 1.61,
+      "opportunityScore": 136.3,
       "opportunityType": "near-p1",
       "topQueries": [
         "consulting equipment for tall people",
         "best chair for tall people",
         "seat height for tall person"
       ],
-      "buyerIntentImpressions": 11,
-      "recommendation": "pos 6.1 with 357 addressable impr — expand content depth + internal links to push into top 5",
+      "buyerIntentImpressions": 16,
+      "recommendation": "pos 6.4 with 436 addressable impr — expand content depth + internal links to push into top 5",
       "attributionRatio": null,
-      "addressableImpressions": 357
-    },
-    {
-      "page": "/review/leap-plus/",
-      "impressions": 2582,
-      "position": 7.8,
-      "clicks": 13,
-      "ctr": 0.5,
-      "opportunityScore": 112.3,
-      "opportunityType": "near-p1",
-      "topQueries": [
-        "steelcase leap plus",
-        "steelcase leap plus office chair",
-        "yes"
-      ],
-      "buyerIntentImpressions": 0,
-      "recommendation": "pos 7.8 with 438 addressable impr (of 2582 total — 17% named) — expand content depth + internal links to push into top 5",
-      "attributionRatio": 0.1696,
-      "addressableImpressions": 438
-    },
-    {
-      "page": "/aeron-vs-gesture/",
-      "impressions": 1022,
-      "position": 7.4,
-      "clicks": 4,
-      "ctr": 0.39,
-      "opportunityScore": 111.1,
-      "opportunityType": "near-p1",
-      "topQueries": [
-        "steelcase gesture vs herman miller aeron",
-        "can you compare the features of the aeron and gesture chairs?",
-        "aeron vs gesture"
-      ],
-      "buyerIntentImpressions": 303,
-      "recommendation": "pos 7.4 with 411 addressable impr (of 1022 total — 40% named) — expand content depth + internal links to push into top 5",
-      "attributionRatio": 0.4022,
-      "addressableImpressions": 411
-    },
-    {
-      "page": "/office-chairs-for-6-foot-6/",
-      "impressions": 361,
-      "position": 7.2,
-      "clicks": 10,
-      "ctr": 2.77,
-      "opportunityScore": 100.3,
-      "opportunityType": "near-p1",
-      "topQueries": [],
-      "buyerIntentImpressions": 0,
-      "recommendation": "pos 7.2 with 361 addressable impr — expand content depth + internal links to push into top 5",
-      "attributionRatio": null,
-      "addressableImpressions": 361
-    },
-    {
-      "page": "/why-standard-chairs-dont-fit/",
-      "impressions": 300,
-      "position": 6,
-      "clicks": 4,
-      "ctr": 1.33,
-      "opportunityScore": 100,
-      "opportunityType": "near-p1",
-      "topQueries": [],
-      "buyerIntentImpressions": 0,
-      "recommendation": "pos 6.0 with 300 addressable impr — expand content depth + internal links to push into top 5",
-      "attributionRatio": null,
-      "addressableImpressions": 300
-    },
-    {
-      "page": "/office-chair-lower-back-pain-tall-people/",
-      "impressions": 321,
-      "position": 6.7,
-      "clicks": 2,
-      "ctr": 0.62,
-      "opportunityScore": 95.8,
-      "opportunityType": "near-p1",
-      "topQueries": [],
-      "buyerIntentImpressions": 0,
-      "recommendation": "pos 6.7 with 321 addressable impr — expand content depth + internal links to push into top 5",
-      "attributionRatio": null,
-      "addressableImpressions": 321
-    },
-    {
-      "page": "/lumbar-support-tall-people/",
-      "impressions": 262,
-      "position": 6.3,
-      "clicks": 8,
-      "ctr": 3.05,
-      "opportunityScore": 83.2,
-      "opportunityType": "near-p1",
-      "topQueries": [],
-      "buyerIntentImpressions": 0,
-      "recommendation": "pos 6.3 with 262 addressable impr — expand content depth + internal links to push into top 5",
-      "attributionRatio": null,
-      "addressableImpressions": 262
-    },
-    {
-      "page": "/review/aeron-size-c/",
-      "impressions": 1159,
-      "position": 11.3,
-      "clicks": 10,
-      "ctr": 0.86,
-      "opportunityScore": 80.9,
-      "opportunityType": "near-p1",
-      "topQueries": [
-        "herman miller aeron size c"
-      ],
-      "buyerIntentImpressions": 0,
-      "recommendation": "pos 11.3 with 457 addressable impr (of 1159 total — 39% named) — expand content depth + internal links to push into top 5",
-      "attributionRatio": 0.3943,
-      "addressableImpressions": 457
-    },
-    {
-      "page": "/aeron-vs-leap-plus/",
-      "impressions": 333,
-      "position": 8.5,
-      "clicks": 1,
-      "ctr": 0.3,
-      "opportunityScore": 78.4,
-      "opportunityType": "near-p1",
-      "topQueries": [
-        "aeron plus",
-        "aeron vs leap",
-        "aeron leap"
-      ],
-      "buyerIntentImpressions": 21,
-      "recommendation": "pos 8.5 with 333 addressable impr — expand content depth + internal links to push into top 5",
-      "attributionRatio": null,
-      "addressableImpressions": 333
-    },
-    {
-      "page": "/heavy-duty-ergonomic-chairs-tall-people/",
-      "impressions": 337,
-      "position": 10.1,
-      "clicks": 1,
-      "ctr": 0.3,
-      "opportunityScore": 66.7,
-      "opportunityType": "near-p1",
-      "topQueries": [],
-      "buyerIntentImpressions": 0,
-      "recommendation": "pos 10.1 with 337 addressable impr — expand content depth + internal links to push into top 5",
-      "attributionRatio": null,
-      "addressableImpressions": 337
-    },
-    {
-      "page": "/back-pain-spine-height/",
-      "impressions": 302,
-      "position": 9.1,
-      "clicks": 2,
-      "ctr": 0.66,
-      "opportunityScore": 66.4,
-      "opportunityType": "near-p1",
-      "topQueries": [
-        "correct lumbar support height",
-        "lumbar support height",
-        "back height"
-      ],
-      "buyerIntentImpressions": 0,
-      "recommendation": "pos 9.1 with 302 addressable impr — expand content depth + internal links to push into top 5",
-      "attributionRatio": null,
-      "addressableImpressions": 302
-    },
-    {
-      "page": "/fit-guides/",
-      "impressions": 275,
-      "position": 8.3,
-      "clicks": 2,
-      "ctr": 0.73,
-      "opportunityScore": 66.3,
-      "opportunityType": "near-p1",
-      "topQueries": [],
-      "buyerIntentImpressions": 0,
-      "recommendation": "pos 8.3 with 275 addressable impr — expand content depth + internal links to push into top 5",
-      "attributionRatio": null,
-      "addressableImpressions": 275
-    },
-    {
-      "page": "/aeron-size-c-vs-leap-plus/",
-      "impressions": 217,
-      "position": 6.7,
-      "clicks": 1,
-      "ctr": 0.46,
-      "opportunityScore": 64.8,
-      "opportunityType": "near-p1",
-      "topQueries": [
-        "steelcase knee pads",
-        "kia vs steelcase",
-        "leap plus"
-      ],
-      "buyerIntentImpressions": 3,
-      "recommendation": "pos 6.7 with 217 addressable impr — expand content depth + internal links to push into top 5",
-      "attributionRatio": null,
-      "addressableImpressions": 217
-    },
-    {
-      "page": "/best-office-chairs-under-500/",
-      "impressions": 1257,
-      "position": 10,
-      "clicks": 14,
-      "ctr": 1.11,
-      "opportunityScore": 61.8,
-      "opportunityType": "near-p1",
-      "topQueries": [
-        "best office chair under 500",
-        "best office chair under 50",
-        "best office chair under $500"
-      ],
-      "buyerIntentImpressions": 214,
-      "recommendation": "pos 10.0 with 309 addressable impr (of 1257 total — 25% named) — expand content depth + internal links to push into top 5",
-      "attributionRatio": 0.2458,
-      "addressableImpressions": 309
-    },
-    {
-      "page": "/office-chairs-for-6-foot-5/",
-      "impressions": 206,
-      "position": 7,
-      "clicks": 4,
-      "ctr": 1.94,
-      "opportunityScore": 58.9,
-      "opportunityType": "near-p1",
-      "topQueries": [],
-      "buyerIntentImpressions": 0,
-      "recommendation": "pos 7.0 with 206 addressable impr — expand content depth + internal links to push into top 5",
-      "attributionRatio": null,
-      "addressableImpressions": 206
-    },
-    {
-      "page": "/pain-ergonomics/",
-      "impressions": 297,
-      "position": 10.8,
-      "clicks": 0,
-      "ctr": 0,
-      "opportunityScore": 55,
-      "opportunityType": "near-p1",
-      "topQueries": [],
-      "buyerIntentImpressions": 0,
-      "recommendation": "pos 10.8 with 297 addressable impr — expand content depth + internal links to push into top 5",
-      "attributionRatio": null,
-      "addressableImpressions": 297
-    },
-    {
-      "page": "/refurbished-steelcase-leap-tall-people/",
-      "impressions": 198,
-      "position": 7.2,
-      "clicks": 0,
-      "ctr": 0,
-      "opportunityScore": 55,
-      "opportunityType": "near-p1",
-      "topQueries": [],
-      "buyerIntentImpressions": 0,
-      "recommendation": "pos 7.2 with 198 addressable impr — expand content depth + internal links to push into top 5",
-      "attributionRatio": null,
-      "addressableImpressions": 198
-    },
-    {
-      "page": "/chairs/steelcase-leap-plus/",
-      "impressions": 298,
-      "position": 10.9,
-      "clicks": 2,
-      "ctr": 0.67,
-      "opportunityScore": 54.7,
-      "opportunityType": "near-p1",
-      "topQueries": [
-        "steelcase leap plus",
-        "tcanotes.com",
-        "steelcase leap v2 for tall people"
-      ],
-      "buyerIntentImpressions": 1,
-      "recommendation": "pos 10.9 with 298 addressable impr — expand content depth + internal links to push into top 5",
-      "attributionRatio": null,
-      "addressableImpressions": 298
-    },
-    {
-      "page": "/chairs/steelcase-leap-plus/weight-limit/",
-      "impressions": 182,
-      "position": 7.7,
-      "clicks": 1,
-      "ctr": 0.55,
-      "opportunityScore": 47.3,
-      "opportunityType": "near-p1",
-      "topQueries": [
-        "steelcase leap weight limit",
-        "\"steelcase leap plus\" \"500 lb\"",
-        "steelcase leap v2 weight"
-      ],
-      "buyerIntentImpressions": 0,
-      "recommendation": "pos 7.7 with 182 addressable impr — expand content depth + internal links to push into top 5",
-      "attributionRatio": null,
-      "addressableImpressions": 182
-    },
-    {
-      "page": "/office-chairs-for-6-foot-7/",
-      "impressions": 134,
-      "position": 6.9,
-      "clicks": 2,
-      "ctr": 1.49,
-      "opportunityScore": 38.8,
-      "opportunityType": "near-p1",
-      "topQueries": [],
-      "buyerIntentImpressions": 0,
-      "recommendation": "pos 6.9 with 134 addressable impr — expand content depth + internal links to push into top 5",
-      "attributionRatio": null,
-      "addressableImpressions": 134
-    },
-    {
-      "page": "/office-chair-return-policy/",
-      "impressions": 131,
-      "position": 7.9,
-      "clicks": 0,
-      "ctr": 0,
-      "opportunityScore": 33.2,
-      "opportunityType": "near-p1",
-      "topQueries": [],
-      "buyerIntentImpressions": 0,
-      "recommendation": "pos 7.9 with 131 addressable impr — expand content depth + internal links to push into top 5",
-      "attributionRatio": null,
-      "addressableImpressions": 131
-    },
-    {
-      "page": "/how-to-adjust-chair/",
-      "impressions": 151,
-      "position": 9.9,
-      "clicks": 1,
-      "ctr": 0.66,
-      "opportunityScore": 30.5,
-      "opportunityType": "near-p1",
-      "topQueries": [],
-      "buyerIntentImpressions": 0,
-      "recommendation": "pos 9.9 with 151 addressable impr — expand content depth + internal links to push into top 5",
-      "attributionRatio": null,
-      "addressableImpressions": 151
-    },
-    {
-      "page": "/chairs/steelcase-gesture/",
-      "impressions": 929,
-      "position": 7.6,
-      "clicks": 11,
-      "ctr": 1.18,
-      "opportunityScore": 27.9,
-      "opportunityType": "near-p1",
-      "topQueries": [
-        "steelcase gesture for tall people",
-        "steelcase gesture dimensions",
-        "steelcase gesture vs steelcase leap for a tall person: which one fits better?"
-      ],
-      "buyerIntentImpressions": 11,
-      "recommendation": "pos 7.6 with 106 addressable impr (of 929 total — 11% named) — expand content depth + internal links to push into top 5",
-      "attributionRatio": 0.1141,
-      "addressableImpressions": 106
-    },
-    {
-      "page": "/wide-seat-office-chairs-tall-people/",
-      "impressions": 766,
-      "position": 8.1,
-      "clicks": 7,
-      "ctr": 0.91,
-      "opportunityScore": 26.2,
-      "opportunityType": "near-p1",
-      "topQueries": [
-        "widest office chair",
-        "tallest office chair"
-      ],
-      "buyerIntentImpressions": 0,
-      "recommendation": "pos 8.1 with 106 addressable impr (of 766 total — 14% named) — expand content depth + internal links to push into top 5",
-      "attributionRatio": 0.1384,
-      "addressableImpressions": 106
-    },
-    {
-      "page": "/leg-pain-circulation/",
-      "impressions": 580,
-      "position": 10.9,
-      "clicks": 3,
-      "ctr": 0.52,
-      "opportunityScore": 8.4,
-      "opportunityType": "near-p1",
-      "topQueries": [],
-      "buyerIntentImpressions": 0,
-      "recommendation": "pos 10.9 with 46 addressable impr (of 580 total — 8% named) — expand content depth + internal links to push into top 5",
-      "attributionRatio": 0.0793,
-      "addressableImpressions": 46
-    },
-    {
-      "page": "/seat-cushion-height-tall-people/",
-      "impressions": 748,
-      "position": 7.2,
-      "clicks": 6,
-      "ctr": 0.8,
-      "opportunityScore": 7.5,
-      "opportunityType": "near-p1",
-      "topQueries": [],
-      "buyerIntentImpressions": 0,
-      "recommendation": "pos 7.2 with 27 addressable impr (of 748 total — 4% named) — expand content depth + internal links to push into top 5",
-      "attributionRatio": 0.0361,
-      "addressableImpressions": 27
-    },
-    {
-      "page": "/chair-headrest-tall-people/",
-      "impressions": 612,
-      "position": 7.9,
-      "clicks": 4,
-      "ctr": 0.65,
-      "opportunityScore": 5.1,
-      "opportunityType": "near-p1",
-      "topQueries": [
-        "best headrest for leap v2",
-        "steelcase gesture for tall people",
-        "steelcase gesture atlas headrest"
-      ],
-      "buyerIntentImpressions": 4,
-      "recommendation": "pos 7.9 with 20 addressable impr (of 612 total — 3% named) — expand content depth + internal links to push into top 5",
-      "attributionRatio": 0.0327,
-      "addressableImpressions": 20
-    },
-    {
-      "page": "/office-chairs-for-6-foot-3/",
-      "impressions": 553,
-      "position": 7.1,
-      "clicks": 7,
-      "ctr": 1.27,
-      "opportunityScore": 2.3,
-      "opportunityType": "near-p1",
-      "topQueries": [],
-      "buyerIntentImpressions": 0,
-      "recommendation": "pos 7.1 with 8 addressable impr (of 553 total — 1% named) — expand content depth + internal links to push into top 5",
-      "attributionRatio": 0.0145,
-      "addressableImpressions": 8
+      "addressableImpressions": 436
     },
     {
       "page": "/chairs/steelcase-leap-plus/seat-height/",
-      "impressions": 563,
-      "position": 7.1,
+      "impressions": 516,
+      "position": 7.6,
       "clicks": 1,
-      "ctr": 0.18,
-      "opportunityScore": 2,
+      "ctr": 0.19,
+      "opportunityScore": 135.8,
       "opportunityType": "near-p1",
       "topQueries": [
         "what is the standard seat height range of the steelcase leap chair?",
@@ -917,78 +434,587 @@
         "steelcase leap dimensions"
       ],
       "buyerIntentImpressions": 0,
-      "recommendation": "pos 7.1 with 7 addressable impr (of 563 total — 1% named) — expand content depth + internal links to push into top 5",
-      "attributionRatio": 0.0124,
-      "addressableImpressions": 7
+      "recommendation": "pos 7.6 with 516 addressable impr — expand content depth + internal links to push into top 5",
+      "attributionRatio": null,
+      "addressableImpressions": 516
+    },
+    {
+      "page": "/chairs/steelcase-gesture/seat-depth/",
+      "impressions": 507,
+      "position": 8.1,
+      "clicks": 4,
+      "ctr": 0.79,
+      "opportunityScore": 125.2,
+      "opportunityType": "near-p1",
+      "topQueries": [
+        "steelcase gesture seat depth",
+        "what size range do steelcase quiet spaces come in?",
+        "\"steelcase leap\" \"15.75\" \"18.75\""
+      ],
+      "buyerIntentImpressions": 0,
+      "recommendation": "pos 8.1 with 507 addressable impr — expand content depth + internal links to push into top 5",
+      "attributionRatio": null,
+      "addressableImpressions": 507
+    },
+    {
+      "page": "/gesture-vs-leap-plus/",
+      "impressions": 1196,
+      "position": 10,
+      "clicks": 6,
+      "ctr": 0.5,
+      "opportunityScore": 124.4,
+      "opportunityType": "near-p1",
+      "topQueries": [
+        "steelcase leap vs gesture",
+        "gesture vs leap v2",
+        "steelcase gesture vs leap v2"
+      ],
+      "buyerIntentImpressions": 271,
+      "recommendation": "pos 10.0 with 622 addressable impr — expand content depth + internal links to push into top 5",
+      "attributionRatio": 0.5201,
+      "addressableImpressions": 622
+    },
+    {
+      "page": "/office-chairs-for-6-foot-4/",
+      "impressions": 406,
+      "position": 6.6,
+      "clicks": 7,
+      "ctr": 1.72,
+      "opportunityScore": 123,
+      "opportunityType": "near-p1",
+      "topQueries": [],
+      "buyerIntentImpressions": 0,
+      "recommendation": "pos 6.6 with 406 addressable impr — expand content depth + internal links to push into top 5",
+      "attributionRatio": null,
+      "addressableImpressions": 406
+    },
+    {
+      "page": "/aeron-vs-gesture/",
+      "impressions": 1069,
+      "position": 7.6,
+      "clicks": 4,
+      "ctr": 0.37,
+      "opportunityScore": 114.5,
+      "opportunityType": "near-p1",
+      "topQueries": [
+        "steelcase gesture vs herman miller aeron",
+        "can you compare the features of the aeron and gesture chairs?",
+        "aeron vs gesture"
+      ],
+      "buyerIntentImpressions": 333,
+      "recommendation": "pos 7.6 with 435 addressable impr (of 1069 total — 41% named) — expand content depth + internal links to push into top 5",
+      "attributionRatio": 0.4069,
+      "addressableImpressions": 435
+    },
+    {
+      "page": "/chairs/steelcase-gesture/weight-limit/",
+      "impressions": 469,
+      "position": 8.2,
+      "clicks": 2,
+      "ctr": 0.43,
+      "opportunityScore": 114.4,
+      "opportunityType": "near-p1",
+      "topQueries": [
+        "steelcase gesture weight limit",
+        "what is the weight capacity of the steelcase gesture chair?",
+        "steelcase gesture weight capacity"
+      ],
+      "buyerIntentImpressions": 1,
+      "recommendation": "pos 8.2 with 469 addressable impr — expand content depth + internal links to push into top 5",
+      "attributionRatio": null,
+      "addressableImpressions": 469
+    },
+    {
+      "page": "/office-chairs-for-6-foot-6/",
+      "impressions": 380,
+      "position": 6.9,
+      "clicks": 12,
+      "ctr": 3.16,
+      "opportunityScore": 110.1,
+      "opportunityType": "near-p1",
+      "topQueries": [],
+      "buyerIntentImpressions": 0,
+      "recommendation": "pos 6.9 with 380 addressable impr — expand content depth + internal links to push into top 5",
+      "attributionRatio": null,
+      "addressableImpressions": 380
+    },
+    {
+      "page": "/review/leap-plus/",
+      "impressions": 2080,
+      "position": 8.4,
+      "clicks": 11,
+      "ctr": 0.53,
+      "opportunityScore": 109.8,
+      "opportunityType": "near-p1",
+      "topQueries": [
+        "steelcase leap plus",
+        "steelcase leap plus office chair",
+        "yes"
+      ],
+      "buyerIntentImpressions": 0,
+      "recommendation": "pos 8.4 with 461 addressable impr (of 2080 total — 22% named) — expand content depth + internal links to push into top 5",
+      "attributionRatio": 0.2216,
+      "addressableImpressions": 461
+    },
+    {
+      "page": "/why-standard-chairs-dont-fit/",
+      "impressions": 272,
+      "position": 5.7,
+      "clicks": 4,
+      "ctr": 1.47,
+      "opportunityScore": 95.4,
+      "opportunityType": "near-p1",
+      "topQueries": [],
+      "buyerIntentImpressions": 0,
+      "recommendation": "pos 5.7 with 272 addressable impr — expand content depth + internal links to push into top 5",
+      "attributionRatio": null,
+      "addressableImpressions": 272
+    },
+    {
+      "page": "/review/aeron-size-c/",
+      "impressions": 1231,
+      "position": 11.9,
+      "clicks": 10,
+      "ctr": 0.81,
+      "opportunityScore": 94.6,
+      "opportunityType": "near-p1",
+      "topQueries": [
+        "herman miller aeron size c"
+      ],
+      "buyerIntentImpressions": 0,
+      "recommendation": "pos 11.9 with 563 addressable impr (of 1231 total — 46% named) — expand content depth + internal links to push into top 5",
+      "attributionRatio": 0.4574,
+      "addressableImpressions": 563
+    },
+    {
+      "page": "/office-chair-lower-back-pain-tall-people/",
+      "impressions": 304,
+      "position": 6.7,
+      "clicks": 1,
+      "ctr": 0.33,
+      "opportunityScore": 90.7,
+      "opportunityType": "near-p1",
+      "topQueries": [],
+      "buyerIntentImpressions": 0,
+      "recommendation": "pos 6.7 with 304 addressable impr — expand content depth + internal links to push into top 5",
+      "attributionRatio": null,
+      "addressableImpressions": 304
+    },
+    {
+      "page": "/lumbar-support-tall-people/",
+      "impressions": 293,
+      "position": 6.8,
+      "clicks": 10,
+      "ctr": 3.41,
+      "opportunityScore": 86.2,
+      "opportunityType": "near-p1",
+      "topQueries": [],
+      "buyerIntentImpressions": 0,
+      "recommendation": "pos 6.8 with 293 addressable impr — expand content depth + internal links to push into top 5",
+      "attributionRatio": null,
+      "addressableImpressions": 293
+    },
+    {
+      "page": "/aeron-vs-leap-plus/",
+      "impressions": 324,
+      "position": 8.9,
+      "clicks": 0,
+      "ctr": 0,
+      "opportunityScore": 72.8,
+      "opportunityType": "near-p1",
+      "topQueries": [
+        "aeron plus",
+        "aeron vs leap",
+        "leap vs aeron"
+      ],
+      "buyerIntentImpressions": 28,
+      "recommendation": "pos 8.9 with 324 addressable impr — expand content depth + internal links to push into top 5",
+      "attributionRatio": null,
+      "addressableImpressions": 324
+    },
+    {
+      "page": "/best-office-chairs-under-500/",
+      "impressions": 1261,
+      "position": 9.8,
+      "clicks": 15,
+      "ctr": 1.19,
+      "opportunityScore": 70,
+      "opportunityType": "near-p1",
+      "topQueries": [
+        "best office chair under 50",
+        "best office chair under 500",
+        "best office chair under $500"
+      ],
+      "buyerIntentImpressions": 246,
+      "recommendation": "pos 9.8 with 343 addressable impr (of 1261 total — 27% named) — expand content depth + internal links to push into top 5",
+      "attributionRatio": 0.272,
+      "addressableImpressions": 343
+    },
+    {
+      "page": "/heavy-duty-ergonomic-chairs-tall-people/",
+      "impressions": 370,
+      "position": 11,
+      "clicks": 1,
+      "ctr": 0.27,
+      "opportunityScore": 67.3,
+      "opportunityType": "near-p1",
+      "topQueries": [],
+      "buyerIntentImpressions": 0,
+      "recommendation": "pos 11.0 with 370 addressable impr — expand content depth + internal links to push into top 5",
+      "attributionRatio": null,
+      "addressableImpressions": 370
+    },
+    {
+      "page": "/aeron-size-c-vs-leap-plus/",
+      "impressions": 215,
+      "position": 6.9,
+      "clicks": 1,
+      "ctr": 0.47,
+      "opportunityScore": 62.3,
+      "opportunityType": "near-p1",
+      "topQueries": [
+        "steelcase knee pads",
+        "kia vs steelcase",
+        "leap plus"
+      ],
+      "buyerIntentImpressions": 3,
+      "recommendation": "pos 6.9 with 215 addressable impr — expand content depth + internal links to push into top 5",
+      "attributionRatio": null,
+      "addressableImpressions": 215
+    },
+    {
+      "page": "/fit-guides/",
+      "impressions": 263,
+      "position": 8.7,
+      "clicks": 2,
+      "ctr": 0.76,
+      "opportunityScore": 60.5,
+      "opportunityType": "near-p1",
+      "topQueries": [],
+      "buyerIntentImpressions": 0,
+      "recommendation": "pos 8.7 with 263 addressable impr — expand content depth + internal links to push into top 5",
+      "attributionRatio": null,
+      "addressableImpressions": 263
+    },
+    {
+      "page": "/back-pain-spine-height/",
+      "impressions": 274,
+      "position": 9.1,
+      "clicks": 2,
+      "ctr": 0.73,
+      "opportunityScore": 60.2,
+      "opportunityType": "near-p1",
+      "topQueries": [
+        "correct lumbar support height",
+        "lumbar support height",
+        "back height"
+      ],
+      "buyerIntentImpressions": 0,
+      "recommendation": "pos 9.1 with 274 addressable impr — expand content depth + internal links to push into top 5",
+      "attributionRatio": null,
+      "addressableImpressions": 274
+    },
+    {
+      "page": "/office-chairs-for-6-foot-5/",
+      "impressions": 185,
+      "position": 7.1,
+      "clicks": 4,
+      "ctr": 2.16,
+      "opportunityScore": 52.1,
+      "opportunityType": "near-p1",
+      "topQueries": [],
+      "buyerIntentImpressions": 0,
+      "recommendation": "pos 7.1 with 185 addressable impr — expand content depth + internal links to push into top 5",
+      "attributionRatio": null,
+      "addressableImpressions": 185
+    },
+    {
+      "page": "/pain-ergonomics/",
+      "impressions": 280,
+      "position": 10.8,
+      "clicks": 0,
+      "ctr": 0,
+      "opportunityScore": 51.9,
+      "opportunityType": "near-p1",
+      "topQueries": [],
+      "buyerIntentImpressions": 0,
+      "recommendation": "pos 10.8 with 280 addressable impr — expand content depth + internal links to push into top 5",
+      "attributionRatio": null,
+      "addressableImpressions": 280
+    },
+    {
+      "page": "/refurbished-steelcase-leap-tall-people/",
+      "impressions": 175,
+      "position": 7.3,
+      "clicks": 0,
+      "ctr": 0,
+      "opportunityScore": 47.9,
+      "opportunityType": "near-p1",
+      "topQueries": [],
+      "buyerIntentImpressions": 0,
+      "recommendation": "pos 7.3 with 175 addressable impr — expand content depth + internal links to push into top 5",
+      "attributionRatio": null,
+      "addressableImpressions": 175
+    },
+    {
+      "page": "/chairs/steelcase-leap-plus/",
+      "impressions": 286,
+      "position": 12.4,
+      "clicks": 1,
+      "ctr": 0.35,
+      "opportunityScore": 46.1,
+      "opportunityType": "near-p1",
+      "topQueries": [
+        "steelcase leap plus",
+        "tcanotes.com",
+        "steelcase leap v2 for tall people"
+      ],
+      "buyerIntentImpressions": 1,
+      "recommendation": "pos 12.4 with 286 addressable impr — expand content depth + internal links to push into top 5",
+      "attributionRatio": null,
+      "addressableImpressions": 286
+    },
+    {
+      "page": "/chairs/steelcase-leap-plus/weight-limit/",
+      "impressions": 142,
+      "position": 7.6,
+      "clicks": 1,
+      "ctr": 0.7,
+      "opportunityScore": 37.4,
+      "opportunityType": "near-p1",
+      "topQueries": [
+        "\"steelcase leap plus\" \"500 lb\"",
+        "steelcase leap v2 weight",
+        "steelcase leap weight capacity"
+      ],
+      "buyerIntentImpressions": 0,
+      "recommendation": "pos 7.6 with 142 addressable impr — expand content depth + internal links to push into top 5",
+      "attributionRatio": null,
+      "addressableImpressions": 142
+    },
+    {
+      "page": "/office-chairs-for-6-foot-7/",
+      "impressions": 128,
+      "position": 7.2,
+      "clicks": 2,
+      "ctr": 1.56,
+      "opportunityScore": 35.6,
+      "opportunityType": "near-p1",
+      "topQueries": [],
+      "buyerIntentImpressions": 0,
+      "recommendation": "pos 7.2 with 128 addressable impr — expand content depth + internal links to push into top 5",
+      "attributionRatio": null,
+      "addressableImpressions": 128
+    },
+    {
+      "page": "/standing-desk-converter-tall-people/",
+      "impressions": 100,
+      "position": 5.8,
+      "clicks": 3,
+      "ctr": 3,
+      "opportunityScore": 34.5,
+      "opportunityType": "near-p1",
+      "topQueries": [],
+      "buyerIntentImpressions": 0,
+      "recommendation": "pos 5.8 with 100 addressable impr — expand content depth + internal links to push into top 5",
+      "attributionRatio": null,
+      "addressableImpressions": 100
+    },
+    {
+      "page": "/office-chair-return-policy/",
+      "impressions": 122,
+      "position": 8.1,
+      "clicks": 0,
+      "ctr": 0,
+      "opportunityScore": 30.1,
+      "opportunityType": "near-p1",
+      "topQueries": [],
+      "buyerIntentImpressions": 0,
+      "recommendation": "pos 8.1 with 122 addressable impr — expand content depth + internal links to push into top 5",
+      "attributionRatio": null,
+      "addressableImpressions": 122
+    },
+    {
+      "page": "/chairs/steelcase-gesture/",
+      "impressions": 838,
+      "position": 7.8,
+      "clicks": 12,
+      "ctr": 1.43,
+      "opportunityScore": 30,
+      "opportunityType": "near-p1",
+      "topQueries": [
+        "steelcase gesture for tall people",
+        "steelcase gesture dimensions",
+        "steelcase gesture vs steelcase leap for a tall person: which one fits better?"
+      ],
+      "buyerIntentImpressions": 14,
+      "recommendation": "pos 7.8 with 117 addressable impr (of 838 total — 14% named) — expand content depth + internal links to push into top 5",
+      "attributionRatio": 0.1396,
+      "addressableImpressions": 117
+    },
+    {
+      "page": "/wide-seat-office-chairs-tall-people/",
+      "impressions": 796,
+      "position": 8.3,
+      "clicks": 7,
+      "ctr": 0.88,
+      "opportunityScore": 29.6,
+      "opportunityType": "near-p1",
+      "topQueries": [
+        "widest office chair",
+        "tallest office chair"
+      ],
+      "buyerIntentImpressions": 0,
+      "recommendation": "pos 8.3 with 123 addressable impr (of 796 total — 15% named) — expand content depth + internal links to push into top 5",
+      "attributionRatio": 0.1545,
+      "addressableImpressions": 123
+    },
+    {
+      "page": "/how-to-adjust-chair/",
+      "impressions": 150,
+      "position": 10.6,
+      "clicks": 1,
+      "ctr": 0.67,
+      "opportunityScore": 28.3,
+      "opportunityType": "near-p1",
+      "topQueries": [],
+      "buyerIntentImpressions": 0,
+      "recommendation": "pos 10.6 with 150 addressable impr — expand content depth + internal links to push into top 5",
+      "attributionRatio": null,
+      "addressableImpressions": 150
+    },
+    {
+      "page": "/seat-cushion-height-tall-people/",
+      "impressions": 809,
+      "position": 7.1,
+      "clicks": 6,
+      "ctr": 0.74,
+      "opportunityScore": 10.1,
+      "opportunityType": "near-p1",
+      "topQueries": [],
+      "buyerIntentImpressions": 0,
+      "recommendation": "pos 7.1 with 36 addressable impr (of 809 total — 4% named) — expand content depth + internal links to push into top 5",
+      "attributionRatio": 0.0445,
+      "addressableImpressions": 36
+    },
+    {
+      "page": "/chairs/steelcase-leap-plus/tall-people/",
+      "impressions": 520,
+      "position": 7.9,
+      "clicks": 3,
+      "ctr": 0.58,
+      "opportunityScore": 8.9,
+      "opportunityType": "near-p1",
+      "topQueries": [
+        "steelcase leap v2 for tall people",
+        "steelcase gesture vs steelcase leap for a tall person: which one fits better?",
+        "what is the standard seat height range of the steelcase leap chair?"
+      ],
+      "buyerIntentImpressions": 11,
+      "recommendation": "pos 7.9 with 35 addressable impr (of 520 total — 7% named) — expand content depth + internal links to push into top 5",
+      "attributionRatio": 0.0673,
+      "addressableImpressions": 35
+    },
+    {
+      "page": "/leg-pain-circulation/",
+      "impressions": 551,
+      "position": 11.4,
+      "clicks": 3,
+      "ctr": 0.54,
+      "opportunityScore": 8.2,
+      "opportunityType": "near-p1",
+      "topQueries": [],
+      "buyerIntentImpressions": 0,
+      "recommendation": "pos 11.4 with 47 addressable impr (of 551 total — 9% named) — expand content depth + internal links to push into top 5",
+      "attributionRatio": 0.0853,
+      "addressableImpressions": 47
+    },
+    {
+      "page": "/chairs/herman-miller-aeron/tall-people/",
+      "impressions": 996,
+      "position": 7.4,
+      "clicks": 11,
+      "ctr": 1.1,
+      "opportunityScore": 5.7,
+      "opportunityType": "near-p1",
+      "topQueries": [
+        "herman miller aeron tall",
+        "herman miller aeron c",
+        "herman miller aeron seat height"
+      ],
+      "buyerIntentImpressions": 0,
+      "recommendation": "pos 7.4 with 21 addressable impr (of 996 total — 2% named) — expand content depth + internal links to push into top 5",
+      "attributionRatio": 0.0211,
+      "addressableImpressions": 21
+    },
+    {
+      "page": "/chair-headrest-tall-people/",
+      "impressions": 591,
+      "position": 8,
+      "clicks": 5,
+      "ctr": 0.85,
+      "opportunityScore": 5.3,
+      "opportunityType": "near-p1",
+      "topQueries": [
+        "steelcase gesture for tall people",
+        "best headrest for leap v2",
+        "steelcase gesture atlas headrest"
+      ],
+      "buyerIntentImpressions": 3,
+      "recommendation": "pos 8.0 with 21 addressable impr (of 591 total — 4% named) — expand content depth + internal links to push into top 5",
+      "attributionRatio": 0.0355,
+      "addressableImpressions": 21
+    },
+    {
+      "page": "/office-chairs-for-6-foot-3/",
+      "impressions": 527,
+      "position": 7.1,
+      "clicks": 7,
+      "ctr": 1.33,
+      "opportunityScore": 3.7,
+      "opportunityType": "near-p1",
+      "topQueries": [],
+      "buyerIntentImpressions": 0,
+      "recommendation": "pos 7.1 with 13 addressable impr (of 527 total — 2% named) — expand content depth + internal links to push into top 5",
+      "attributionRatio": 0.0247,
+      "addressableImpressions": 13
     },
     {
       "page": "/correct-chair-dimensions/",
-      "impressions": 3847,
+      "impressions": 3405,
       "position": 9.2,
-      "clicks": 20,
-      "ctr": 0.52,
+      "clicks": 18,
+      "ctr": 0.53,
       "opportunityScore": 0,
       "opportunityType": "machine-retrieval",
       "topQueries": [
         "desk chair dimensions ergonomics",
-        "study chair size in feet",
-        "height of chair"
+        "height of chair",
+        "seat height for tall person"
       ],
       "buyerIntentImpressions": 1,
-      "recommendation": "3847 impressions but only 7.3% carry a named query (280 addressable) — this is AI/agent retrieval, not human demand. NOT a CTR problem and no title/meta/content change will convert it. Treat as a GEO asset: the page owns a fact cluster assistants cite. Judge it on AI-assistant referral sessions in GA4, never on CTR.",
-      "attributionRatio": 0.0728,
-      "addressableImpressions": 280
-    },
-    {
-      "page": "/chairs/herman-miller-aeron/tall-people/",
-      "impressions": 1083,
-      "position": 7.5,
-      "clicks": 13,
-      "ctr": 1.2,
-      "opportunityScore": 0,
-      "opportunityType": "machine-retrieval",
-      "topQueries": [
-        "herman miller aeron c",
-        "herman miller aeron seat height",
-        "herman miller aeron tall"
-      ],
-      "buyerIntentImpressions": 0,
-      "recommendation": "1083 impressions but only 2.0% carry a named query (22 addressable) — this is AI/agent retrieval, not human demand. NOT a CTR problem and no title/meta/content change will convert it. Treat as a GEO asset: the page owns a fact cluster assistants cite. Judge it on AI-assistant referral sessions in GA4, never on CTR.",
-      "attributionRatio": 0.0203,
-      "addressableImpressions": 22
+      "recommendation": "3405 impressions but only 6.6% carry a named query (224 addressable) — this is AI/agent retrieval, not human demand. NOT a CTR problem and no title/meta/content change will convert it. Treat as a GEO asset: the page owns a fact cluster assistants cite. Judge it on AI-assistant referral sessions in GA4, never on CTR.",
+      "attributionRatio": 0.0658,
+      "addressableImpressions": 224
     },
     {
       "page": "/knee-pain-seat-depth/",
-      "impressions": 2955,
-      "position": 6.2,
+      "impressions": 1627,
+      "position": 6.8,
       "clicks": 9,
-      "ctr": 0.3,
+      "ctr": 0.55,
       "opportunityScore": 0,
       "opportunityType": "machine-retrieval",
       "topQueries": [],
       "buyerIntentImpressions": 0,
-      "recommendation": "2955 impressions but only 3.6% carry a named query (106 addressable) — this is AI/agent retrieval, not human demand. NOT a CTR problem and no title/meta/content change will convert it. Treat as a GEO asset: the page owns a fact cluster assistants cite. Judge it on AI-assistant referral sessions in GA4, never on CTR.",
-      "attributionRatio": 0.0359,
-      "addressableImpressions": 106
-    },
-    {
-      "page": "/standing-desk-converter-tall-people/",
-      "impressions": 97,
-      "position": 5.8,
-      "clicks": 1,
-      "ctr": 1.03,
-      "opportunityScore": 0,
-      "opportunityType": "low-signal",
-      "topQueries": [],
-      "buyerIntentImpressions": 0,
-      "recommendation": "insufficient signal — monitor for 2+ weeks before acting",
-      "attributionRatio": null,
-      "addressableImpressions": 97
+      "recommendation": "1627 impressions but only 5.8% carry a named query (94 addressable) — this is AI/agent retrieval, not human demand. NOT a CTR problem and no title/meta/content change will convert it. Treat as a GEO asset: the page owns a fact cluster assistants cite. Judge it on AI-assistant referral sessions in GA4, never on CTR.",
+      "attributionRatio": 0.0578,
+      "addressableImpressions": 94
     },
     {
       "page": "/about/",
-      "impressions": 63,
-      "position": 3.1,
+      "impressions": 59,
+      "position": 3.2,
       "clicks": 0,
       "ctr": 0,
       "opportunityScore": 0,
@@ -997,12 +1023,30 @@
       "buyerIntentImpressions": 0,
       "recommendation": "insufficient signal — monitor for 2+ weeks before acting",
       "attributionRatio": null,
-      "addressableImpressions": 63
+      "addressableImpressions": 59
+    },
+    {
+      "page": "/chair-specs/",
+      "impressions": 49,
+      "position": 26.9,
+      "clicks": 0,
+      "ctr": 0,
+      "opportunityScore": 0,
+      "opportunityType": "low-signal",
+      "topQueries": [
+        "office chair dimensions",
+        "chair specs",
+        "office chair specs"
+      ],
+      "buyerIntentImpressions": 0,
+      "recommendation": "insufficient signal — monitor for 2+ weeks before acting",
+      "attributionRatio": null,
+      "addressableImpressions": 49
     },
     {
       "page": "/review/sihoo-doro-s300/",
       "impressions": 55,
-      "position": 15.2,
+      "position": 16.6,
       "clicks": 0,
       "ctr": 0,
       "opportunityScore": 0,
@@ -1026,13 +1070,13 @@
       "pages": [
         "/gesture-vs-leap-plus/"
       ],
-      "totalImpressions": 242,
+      "totalImpressions": 215,
       "totalClicks": 3,
-      "avgPosition": 11.7,
-      "clusterCTR": 1.24,
+      "avgPosition": 12.1,
+      "clusterCTR": 1.4,
       "intentType": "buyer",
       "cannibalized": false,
-      "opportunityScore": 61.9
+      "opportunityScore": 53.2
     },
     {
       "fingerprint": "gesture-herman-steelcase",
@@ -1046,30 +1090,13 @@
         "/aeron-vs-gesture/",
         "/chairs/steelcase-gesture/"
       ],
-      "totalImpressions": 133,
+      "totalImpressions": 149,
       "totalClicks": 0,
-      "avgPosition": 8.6,
+      "avgPosition": 8.7,
       "clusterCTR": 0,
       "intentType": "buyer",
       "cannibalized": true,
-      "opportunityScore": 46.2
-    },
-    {
-      "fingerprint": "aeron-plus",
-      "representativeQuery": "aeron plus",
-      "queries": [
-        "aeron plus"
-      ],
-      "pages": [
-        "/aeron-vs-leap-plus/"
-      ],
-      "totalImpressions": 188,
-      "totalClicks": 0,
-      "avgPosition": 8.3,
-      "clusterCTR": 0,
-      "intentType": "brand",
-      "cannibalized": false,
-      "opportunityScore": 45.3
+      "opportunityScore": 51.6
     },
     {
       "fingerprint": "aeron-herman-miller",
@@ -1080,6 +1107,7 @@
         "herman miller aeron vs steelcase leap",
         "aeron herman miller size c",
         "herman miller aeron (size c)",
+        "herman miller aeron c",
         "herman miller aeron c dimensions",
         "herman miller aeron c size",
         "herman miller aeron c weight limit",
@@ -1093,14 +1121,15 @@
         "herman miller aeron size c dimensions",
         "herman miller aeron size c office chair",
         "herman miller aeron size c seat width",
-        "herman miller aeron size c.",
         "herman miller aeron sizes",
         "herman miller aeron tall",
         "herman miller aeron (size b)",
         "herman miller aeron b vs c",
         "herman miller aeron chair reviews",
         "herman miller aeron chair size",
+        "herman miller aeron chair size a vs b",
         "herman miller aeron chair size b vs c",
+        "herman miller aeron chair sizes explained",
         "herman miller aeron chair sizing",
         "herman miller aeron how to tell size",
         "herman miller aeron max height",
@@ -1118,8 +1147,6 @@
         "herman miller aeron sizing",
         "herman miller aeron sizing guide",
         "herman miller aeron which size",
-        "herman miller aeron c",
-        "herman miller aeron for tall person",
         "herman miller aeron tall person",
         "herman miller aeron weight limit"
       ],
@@ -1131,13 +1158,47 @@
         "/chairs/herman-miller-aeron/size-guide/",
         "/chairs/herman-miller-aeron/tall-people/"
       ],
-      "totalImpressions": 517,
+      "totalImpressions": 584,
       "totalClicks": 1,
-      "avgPosition": 23.6,
-      "clusterCTR": 0.19,
+      "avgPosition": 25,
+      "clusterCTR": 0.17,
       "intentType": "brand",
       "cannibalized": true,
-      "opportunityScore": 43.8
+      "opportunityScore": 46.7
+    },
+    {
+      "fingerprint": "best-chair-office",
+      "representativeQuery": "best office chair under 50",
+      "queries": [
+        "best office chair for tall person",
+        "what's the best office chair for a big and tall person",
+        "best office chair for bodybuilders",
+        "what is the best office chair for a tall person?",
+        "best office chair 400 lb weight capacity",
+        "best office chair alternatives",
+        "best office chair for 500",
+        "best office chair for tall people",
+        "best office chair under $50",
+        "best office chair under $500",
+        "best office chair under 50",
+        "best office chair under 500",
+        "what's the best office chair for someone who's 6'4\""
+      ],
+      "pages": [
+        "/office-chairs-for-tall-people/",
+        "/aeron-size-c-vs-leap-plus/",
+        "/aeron-vs-gesture/",
+        "/aeron-vs-leap-plus/",
+        "/best-office-chairs-under-500/",
+        "/chairs/steelcase-gesture/weight-limit/"
+      ],
+      "totalImpressions": 211,
+      "totalClicks": 2,
+      "avgPosition": 14.5,
+      "clusterCTR": 0.95,
+      "intentType": "buyer",
+      "cannibalized": true,
+      "opportunityScore": 43.7
     },
     {
       "fingerprint": "aeron-gesture",
@@ -1149,13 +1210,30 @@
       "pages": [
         "/aeron-vs-gesture/"
       ],
-      "totalImpressions": 102,
+      "totalImpressions": 104,
       "totalClicks": 0,
       "avgPosition": 7.3,
       "clusterCTR": 0,
       "intentType": "buyer",
       "cannibalized": false,
-      "opportunityScore": 41.6
+      "opportunityScore": 42.4
+    },
+    {
+      "fingerprint": "aeron-plus",
+      "representativeQuery": "aeron plus",
+      "queries": [
+        "aeron plus"
+      ],
+      "pages": [
+        "/aeron-vs-leap-plus/"
+      ],
+      "totalImpressions": 175,
+      "totalClicks": 0,
+      "avgPosition": 8.3,
+      "clusterCTR": 0,
+      "intentType": "brand",
+      "cannibalized": false,
+      "opportunityScore": 42.2
     },
     {
       "fingerprint": "leap-plus-steelcase",
@@ -1165,7 +1243,6 @@
         "steelcase leap plus office chair",
         "\"steelcase leap plus\"",
         "leap plus steelcase",
-        "steelcase leap plus () reviews",
         "\"steelcase leap plus\" \"adjustable seat depth\"",
         "\"steelcase leap plus\" \"500 lb\""
       ],
@@ -1175,45 +1252,13 @@
         "/chairs/steelcase-leap-plus/tall-people/",
         "/chairs/steelcase-leap-plus/weight-limit/"
       ],
-      "totalImpressions": 310,
-      "totalClicks": 4,
-      "avgPosition": 16.6,
-      "clusterCTR": 1.29,
+      "totalImpressions": 313,
+      "totalClicks": 2,
+      "avgPosition": 18.1,
+      "clusterCTR": 0.64,
       "intentType": "brand",
       "cannibalized": true,
-      "opportunityScore": 37.3
-    },
-    {
-      "fingerprint": "best-chair-office",
-      "representativeQuery": "best office chair under 500",
-      "queries": [
-        "what's the best office chair for a big and tall person",
-        "best office chair for bodybuilders",
-        "what is the best office chair for a tall person?",
-        "best office chair 400 lb weight capacity",
-        "best office chair alternatives",
-        "best office chair for 500",
-        "best office chair for tall people",
-        "best office chair for tall person",
-        "best office chair under $50",
-        "best office chair under $500",
-        "best office chair under 50",
-        "best office chair under 500"
-      ],
-      "pages": [
-        "/aeron-size-c-vs-leap-plus/",
-        "/aeron-vs-gesture/",
-        "/aeron-vs-leap-plus/",
-        "/best-office-chairs-under-500/",
-        "/chairs/steelcase-gesture/weight-limit/"
-      ],
-      "totalImpressions": 133,
-      "totalClicks": 0,
-      "avgPosition": 15,
-      "clusterCTR": 0,
-      "intentType": "buyer",
-      "cannibalized": true,
-      "opportunityScore": 26.6
+      "opportunityScore": 34.7
     },
     {
       "fingerprint": "compare-features-you",
@@ -1224,13 +1269,13 @@
       "pages": [
         "/aeron-vs-gesture/"
       ],
-      "totalImpressions": 88,
+      "totalImpressions": 83,
       "totalClicks": 0,
-      "avgPosition": 7,
+      "avgPosition": 6.8,
       "clusterCTR": 0,
       "intentType": "brand",
       "cannibalized": false,
-      "opportunityScore": 25.1
+      "opportunityScore": 24.4
     },
     {
       "fingerprint": "leap-steelcase-tall",
@@ -1246,13 +1291,13 @@
         "/chairs/steelcase-leap-plus/",
         "/chairs/steelcase-leap-plus/tall-people/"
       ],
-      "totalImpressions": 100,
-      "totalClicks": 2,
-      "avgPosition": 8.9,
-      "clusterCTR": 2,
+      "totalImpressions": 101,
+      "totalClicks": 1,
+      "avgPosition": 8.7,
+      "clusterCTR": 0.99,
       "intentType": "brand",
       "cannibalized": true,
-      "opportunityScore": 22.5
+      "opportunityScore": 23.1
     },
     {
       "fingerprint": "aeron-gesture-steelcase",
@@ -1263,20 +1308,22 @@
       "pages": [
         "/aeron-vs-gesture/"
       ],
-      "totalImpressions": 31,
+      "totalImpressions": 33,
       "totalClicks": 0,
       "avgPosition": 7.4,
       "clusterCTR": 0,
       "intentType": "buyer",
       "cannibalized": false,
-      "opportunityScore": 12.6
+      "opportunityScore": 13.4
     },
     {
       "fingerprint": "aeron-chair-size",
       "representativeQuery": "what size aeron chair",
       "queries": [
         "aeron chair size c",
+        "aeron chair size chart",
         "size a aeron chair",
+        "size c aeron chair",
         "what size aeron chair",
         "aeron chair b size",
         "aeron chair size",
@@ -1288,13 +1335,13 @@
         "/chairs/herman-miller-aeron/",
         "/chairs/herman-miller-aeron/size-guide/"
       ],
-      "totalImpressions": 205,
+      "totalImpressions": 221,
       "totalClicks": 0,
-      "avgPosition": 32.6,
+      "avgPosition": 33.8,
       "clusterCTR": 0,
       "intentType": "brand",
       "cannibalized": true,
-      "opportunityScore": 12.6
+      "opportunityScore": 13.1
     },
     {
       "fingerprint": "gesture-leap",
@@ -1305,13 +1352,34 @@
       "pages": [
         "/gesture-vs-leap-plus/"
       ],
-      "totalImpressions": 55,
+      "totalImpressions": 56,
       "totalClicks": 1,
-      "avgPosition": 14.5,
-      "clusterCTR": 1.82,
+      "avgPosition": 14.4,
+      "clusterCTR": 1.79,
       "intentType": "buyer",
       "cannibalized": false,
-      "opportunityScore": 11.4
+      "opportunityScore": 11.7
+    },
+    {
+      "fingerprint": "gesture-seat-steelcase",
+      "representativeQuery": "steelcase gesture seat depth",
+      "queries": [
+        "steelcase gesture seat depth",
+        "steelcase gesture seat height",
+        "steelcase gesture seat width"
+      ],
+      "pages": [
+        "/chairs/steelcase-gesture/",
+        "/chairs/steelcase-gesture/seat-depth/",
+        "/chairs/steelcase-gesture/weight-limit/"
+      ],
+      "totalImpressions": 66,
+      "totalClicks": 0,
+      "avgPosition": 11.7,
+      "clusterCTR": 0,
+      "intentType": "brand",
+      "cannibalized": true,
+      "opportunityScore": 11.3
     },
     {
       "fingerprint": "best-chairs-office",
@@ -1327,34 +1395,13 @@
         "/office-chairs-for-tall-people/",
         "/best-office-chairs-under-500/"
       ],
-      "totalImpressions": 45,
+      "totalImpressions": 43,
       "totalClicks": 2,
-      "avgPosition": 12.7,
-      "clusterCTR": 4.44,
+      "avgPosition": 11.7,
+      "clusterCTR": 4.65,
       "intentType": "buyer",
       "cannibalized": true,
-      "opportunityScore": 10.6
-    },
-    {
-      "fingerprint": "gesture-seat-steelcase",
-      "representativeQuery": "steelcase gesture seat depth",
-      "queries": [
-        "steelcase gesture seat depth",
-        "steelcase gesture seat height",
-        "steelcase gesture seat width"
-      ],
-      "pages": [
-        "/chairs/steelcase-gesture/",
-        "/chairs/steelcase-gesture/seat-depth/",
-        "/chairs/steelcase-gesture/weight-limit/"
-      ],
-      "totalImpressions": 65,
-      "totalClicks": 0,
-      "avgPosition": 12.4,
-      "clusterCTR": 0,
-      "intentType": "brand",
-      "cannibalized": true,
-      "opportunityScore": 10.5
+      "opportunityScore": 11
     },
     {
       "fingerprint": "gesture-steelcase-tall",
@@ -1365,17 +1412,35 @@
         "steelcase gesture tall person"
       ],
       "pages": [
+        "/chairs/steelcase-gesture/",
         "/aeron-vs-gesture/",
         "/chair-headrest-tall-people/",
-        "/chairs/steelcase-gesture/"
+        "/chairs/steelcase-gesture/seat-depth/"
       ],
-      "totalImpressions": 52,
-      "totalClicks": 0,
+      "totalImpressions": 49,
+      "totalClicks": 1,
       "avgPosition": 11.2,
-      "clusterCTR": 0,
+      "clusterCTR": 2.04,
       "intentType": "brand",
       "cannibalized": true,
-      "opportunityScore": 9.3
+      "opportunityScore": 8.8
+    },
+    {
+      "fingerprint": "gesture-review-steelcase",
+      "representativeQuery": "steelcase gesture review",
+      "queries": [
+        "steelcase gesture review"
+      ],
+      "pages": [
+        "/review/gesture/"
+      ],
+      "totalImpressions": 46,
+      "totalClicks": 1,
+      "avgPosition": 15.7,
+      "clusterCTR": 2.17,
+      "intentType": "buyer",
+      "cannibalized": false,
+      "opportunityScore": 8.8
     },
     {
       "fingerprint": "giant-herman-miller",
@@ -1396,21 +1461,41 @@
       "opportunityScore": 8.8
     },
     {
-      "fingerprint": "gesture-review-steelcase",
-      "representativeQuery": "steelcase gesture review",
+      "fingerprint": "gesture-steelcase-steelcase",
+      "representativeQuery": "steelcase gesture vs steelcase leap for a tall person: which one fits better?",
       "queries": [
-        "steelcase gesture review"
+        "steelcase gesture vs steelcase leap for a tall person: which one fits better?"
       ],
       "pages": [
-        "/review/gesture/"
+        "/chairs/steelcase-gesture/",
+        "/chairs/steelcase-leap-plus/tall-people/"
       ],
-      "totalImpressions": 47,
-      "totalClicks": 1,
-      "avgPosition": 18.1,
-      "clusterCTR": 2.13,
+      "totalImpressions": 20,
+      "totalClicks": 0,
+      "avgPosition": 8.4,
+      "clusterCTR": 0,
       "intentType": "buyer",
-      "cannibalized": false,
-      "opportunityScore": 7.8
+      "cannibalized": true,
+      "opportunityScore": 7.1
+    },
+    {
+      "fingerprint": "aeron-chair-sizes",
+      "representativeQuery": "aeron chair sizes",
+      "queries": [
+        "aeron chair sizes",
+        "aeron chair sizes how to tell"
+      ],
+      "pages": [
+        "/chairs/herman-miller-aeron/",
+        "/chairs/herman-miller-aeron/size-guide/"
+      ],
+      "totalImpressions": 67,
+      "totalClicks": 0,
+      "avgPosition": 24.5,
+      "clusterCTR": 0,
+      "intentType": "brand",
+      "cannibalized": true,
+      "opportunityScore": 5.5
     },
     {
       "fingerprint": "gesture-steelcase-weight",
@@ -1424,32 +1509,13 @@
         "/chairs/steelcase-gesture/",
         "/chairs/steelcase-gesture/weight-limit/"
       ],
-      "totalImpressions": 67,
+      "totalImpressions": 63,
       "totalClicks": 0,
-      "avgPosition": 23.7,
+      "avgPosition": 23.6,
       "clusterCTR": 0,
       "intentType": "brand",
       "cannibalized": true,
-      "opportunityScore": 5.7
-    },
-    {
-      "fingerprint": "aeron-chair-sizes",
-      "representativeQuery": "aeron chair sizes",
-      "queries": [
-        "aeron chair sizes",
-        "aeron chair sizes how to tell"
-      ],
-      "pages": [
-        "/chairs/herman-miller-aeron/",
-        "/chairs/herman-miller-aeron/size-guide/"
-      ],
-      "totalImpressions": 65,
-      "totalClicks": 0,
-      "avgPosition": 25,
-      "clusterCTR": 0,
-      "intentType": "brand",
-      "cannibalized": true,
-      "opportunityScore": 5.2
+      "opportunityScore": 5.3
     },
     {
       "fingerprint": "aeron-size",
@@ -1460,57 +1526,37 @@
         "aeron size",
         "aeron size b",
         "aeron size b or c",
-        "aeron size b vs c",
-        "size c aeron"
+        "aeron size b vs c"
       ],
       "pages": [
         "/chairs/herman-miller-aeron/",
-        "/chairs/herman-miller-aeron/size-guide/",
-        "/chairs/herman-miller-aeron/tall-people/"
+        "/chairs/herman-miller-aeron/size-guide/"
       ],
-      "totalImpressions": 46,
+      "totalImpressions": 51,
       "totalClicks": 0,
-      "avgPosition": 18.6,
+      "avgPosition": 20.6,
       "clusterCTR": 0,
       "intentType": "brand",
       "cannibalized": true,
-      "opportunityScore": 4.9
+      "opportunityScore": 5
     },
     {
-      "fingerprint": "height-seat-tall",
-      "representativeQuery": "seat height for tall person",
+      "fingerprint": "aeron-sizes",
+      "representativeQuery": "aeron sizes",
       "queries": [
-        "seat height for tall person"
+        "aeron sizes"
       ],
       "pages": [
-        "/",
-        "/correct-chair-dimensions/"
+        "/chairs/herman-miller-aeron/",
+        "/chairs/herman-miller-aeron/size-guide/"
       ],
-      "totalImpressions": 18,
+      "totalImpressions": 78,
       "totalClicks": 0,
-      "avgPosition": 5.7,
+      "avgPosition": 31.1,
       "clusterCTR": 0,
-      "intentType": "spec",
+      "intentType": "brand",
       "cannibalized": true,
-      "opportunityScore": 4.7
-    },
-    {
-      "fingerprint": "gesture-steelcase-steelcase",
-      "representativeQuery": "steelcase gesture vs steelcase leap for a tall person: which one fits better?",
-      "queries": [
-        "steelcase gesture vs steelcase leap for a tall person: which one fits better?"
-      ],
-      "pages": [
-        "/chairs/steelcase-gesture/",
-        "/chairs/steelcase-leap-plus/tall-people/"
-      ],
-      "totalImpressions": 14,
-      "totalClicks": 0,
-      "avgPosition": 8.9,
-      "clusterCTR": 0,
-      "intentType": "buyer",
-      "cannibalized": true,
-      "opportunityScore": 4.7
+      "opportunityScore": 5
     },
     {
       "fingerprint": "duty-heavy-trusted",
@@ -1532,24 +1578,6 @@
       "opportunityScore": 4.5
     },
     {
-      "fingerprint": "aeron-sizes",
-      "representativeQuery": "aeron sizes",
-      "queries": [
-        "aeron sizes"
-      ],
-      "pages": [
-        "/chairs/herman-miller-aeron/",
-        "/chairs/herman-miller-aeron/size-guide/"
-      ],
-      "totalImpressions": 72,
-      "totalClicks": 0,
-      "avgPosition": 32.6,
-      "clusterCTR": 0,
-      "intentType": "brand",
-      "cannibalized": true,
-      "opportunityScore": 4.4
-    },
-    {
       "fingerprint": "chair-office-widest",
       "representativeQuery": "widest office chair",
       "queries": [
@@ -1567,12 +1595,48 @@
       "opportunityScore": 4.3
     },
     {
+      "fingerprint": "height-seat-tall",
+      "representativeQuery": "seat height for tall person",
+      "queries": [
+        "seat height for tall person"
+      ],
+      "pages": [
+        "/",
+        "/correct-chair-dimensions/"
+      ],
+      "totalImpressions": 16,
+      "totalClicks": 0,
+      "avgPosition": 5.8,
+      "clusterCTR": 0,
+      "intentType": "spec",
+      "cannibalized": true,
+      "opportunityScore": 4.2
+    },
+    {
+      "fingerprint": "capacity-steelcase-weight",
+      "representativeQuery": "what is the weight capacity of the steelcase gesture chair?",
+      "queries": [
+        "what is the weight capacity of the steelcase gesture chair?",
+        "what is the weight capacity of the steelcase leap chair?"
+      ],
+      "pages": [
+        "/chairs/steelcase-gesture/",
+        "/chairs/steelcase-gesture/weight-limit/"
+      ],
+      "totalImpressions": 20,
+      "totalClicks": 0,
+      "avgPosition": 9.6,
+      "clusterCTR": 0,
+      "intentType": "brand",
+      "cannibalized": true,
+      "opportunityScore": 4.2
+    },
+    {
       "fingerprint": "herman-miller-size",
       "representativeQuery": "herman miller size c",
       "queries": [
         "herman miller size c",
         "size c herman miller aeron",
-        "size c herman miller areon",
         "herman miller size",
         "herman miller size a vs b",
         "herman miller size b",
@@ -1583,20 +1647,21 @@
         "size b herman miller",
         "size b herman miller aeron",
         "what is herman miller size b",
-        "what size herman miller aeron"
+        "what size herman miller aeron",
+        "size c herman miller areon"
       ],
       "pages": [
         "/chairs/herman-miller-aeron/",
         "/chairs/herman-miller-aeron/size-guide/",
         "/chairs/herman-miller-aeron/tall-people/"
       ],
-      "totalImpressions": 33,
+      "totalImpressions": 34,
       "totalClicks": 0,
-      "avgPosition": 16.3,
+      "avgPosition": 16.7,
       "clusterCTR": 0,
       "intentType": "brand",
       "cannibalized": true,
-      "opportunityScore": 4
+      "opportunityScore": 4.1
     },
     {
       "fingerprint": "ergonomic-leading-office",
@@ -1608,13 +1673,13 @@
       "pages": [
         "/best-office-chairs-under-500/"
       ],
-      "totalImpressions": 14,
+      "totalImpressions": 15,
       "totalClicks": 0,
-      "avgPosition": 6,
+      "avgPosition": 6.2,
       "clusterCTR": 0,
       "intentType": "spec",
       "cannibalized": false,
-      "opportunityScore": 3.5
+      "opportunityScore": 3.7
     },
     {
       "fingerprint": "aeron-leap",
@@ -1622,18 +1687,19 @@
       "queries": [
         "aeron leap",
         "aeron vs leap",
+        "aeron vs leap v2",
         "leap vs aeron"
       ],
       "pages": [
         "/aeron-vs-leap-plus/"
       ],
-      "totalImpressions": 19,
+      "totalImpressions": 26,
       "totalClicks": 0,
-      "avgPosition": 16.8,
+      "avgPosition": 24.9,
       "clusterCTR": 0,
       "intentType": "buyer",
       "cannibalized": false,
-      "opportunityScore": 3.4
+      "opportunityScore": 3.1
     },
     {
       "fingerprint": "chair-herman-miller",
@@ -1648,32 +1714,32 @@
         "/chairs/herman-miller-aeron/",
         "/chairs/herman-miller-aeron/size-guide/"
       ],
-      "totalImpressions": 27,
+      "totalImpressions": 31,
       "totalClicks": 0,
-      "avgPosition": 22.4,
+      "avgPosition": 21.1,
       "clusterCTR": 0,
       "intentType": "brand",
       "cannibalized": true,
-      "opportunityScore": 2.4
+      "opportunityScore": 2.9
     },
     {
-      "fingerprint": "capacity-steelcase-weight",
-      "representativeQuery": "what is the weight capacity of the steelcase gesture chair?",
+      "fingerprint": "dimensions-gesture-steelcase",
+      "representativeQuery": "steelcase gesture dimensions",
       "queries": [
-        "what is the weight capacity of the steelcase gesture chair?",
-        "what is the weight capacity of the steelcase leap chair?"
+        "steelcase gesture dimensions"
       ],
       "pages": [
         "/chairs/steelcase-gesture/",
+        "/chairs/steelcase-gesture/seat-depth/",
         "/chairs/steelcase-gesture/weight-limit/"
       ],
-      "totalImpressions": 11,
+      "totalImpressions": 16,
       "totalClicks": 0,
-      "avgPosition": 9.3,
+      "avgPosition": 12.3,
       "clusterCTR": 0,
       "intentType": "brand",
       "cannibalized": true,
-      "opportunityScore": 2.4
+      "opportunityScore": 2.6
     },
     {
       "fingerprint": "chair-office-tall",
@@ -1693,6 +1759,24 @@
       "intentType": "informational",
       "cannibalized": false,
       "opportunityScore": 2.3
+    },
+    {
+      "fingerprint": "height-seat-standard",
+      "representativeQuery": "what is the standard seat height range of the steelcase leap chair?",
+      "queries": [
+        "what is the standard seat height range of the steelcase leap chair?"
+      ],
+      "pages": [
+        "/chairs/steelcase-leap-plus/seat-height/",
+        "/chairs/steelcase-leap-plus/tall-people/"
+      ],
+      "totalImpressions": 9,
+      "totalClicks": 0,
+      "avgPosition": 8.3,
+      "clusterCTR": 0,
+      "intentType": "brand",
+      "cannibalized": true,
+      "opportunityScore": 2.2
     },
     {
       "fingerprint": "aeron-size-size",
@@ -1732,63 +1816,6 @@
       "opportunityScore": 2
     },
     {
-      "fingerprint": "dimensions-gesture-steelcase",
-      "representativeQuery": "steelcase gesture dimensions",
-      "queries": [
-        "steelcase gesture dimensions"
-      ],
-      "pages": [
-        "/chairs/steelcase-gesture/",
-        "/chairs/steelcase-gesture/seat-depth/",
-        "/chairs/steelcase-gesture/weight-limit/"
-      ],
-      "totalImpressions": 12,
-      "totalClicks": 0,
-      "avgPosition": 12.1,
-      "clusterCTR": 0,
-      "intentType": "brand",
-      "cannibalized": true,
-      "opportunityScore": 2
-    },
-    {
-      "fingerprint": "chair-desk-dimensions",
-      "representativeQuery": "desk chair dimensions ergonomics",
-      "queries": [
-        "desk chair dimensions",
-        "desk chair dimensions ergonomics"
-      ],
-      "pages": [
-        "/chair-specs/",
-        "/correct-chair-dimensions/"
-      ],
-      "totalImpressions": 52,
-      "totalClicks": 0,
-      "avgPosition": 44.5,
-      "clusterCTR": 0,
-      "intentType": "spec",
-      "cannibalized": true,
-      "opportunityScore": 1.8
-    },
-    {
-      "fingerprint": "best-budget-office",
-      "representativeQuery": "best budget office chairs",
-      "queries": [
-        "best budget office chair for tall person",
-        "best budget office chairs"
-      ],
-      "pages": [
-        "/office-chairs-for-tall-people/",
-        "/best-office-chairs-under-500/"
-      ],
-      "totalImpressions": 8,
-      "totalClicks": 1,
-      "avgPosition": 14.4,
-      "clusterCTR": 12.5,
-      "intentType": "buyer",
-      "cannibalized": true,
-      "opportunityScore": 1.7
-    },
-    {
       "fingerprint": "best-chairs-tall",
       "representativeQuery": "best chairs for tall people",
       "queries": [
@@ -1807,21 +1834,24 @@
       "opportunityScore": 1.6
     },
     {
-      "fingerprint": "chair-size-study",
-      "representativeQuery": "study chair size in feet",
+      "fingerprint": "best-budget-office",
+      "representativeQuery": "best budget office chairs",
       "queries": [
-        "study chair size in feet"
+        "best budget office chair for tall person",
+        "best budget office chair for big guys",
+        "best budget office chairs"
       ],
       "pages": [
-        "/correct-chair-dimensions/"
+        "/office-chairs-for-tall-people/",
+        "/best-office-chairs-under-500/"
       ],
-      "totalImpressions": 35,
-      "totalClicks": 0,
-      "avgPosition": 21.7,
-      "clusterCTR": 0,
-      "intentType": "informational",
-      "cannibalized": false,
-      "opportunityScore": 1.6
+      "totalImpressions": 9,
+      "totalClicks": 1,
+      "avgPosition": 18.1,
+      "clusterCTR": 11.11,
+      "intentType": "buyer",
+      "cannibalized": true,
+      "opportunityScore": 1.5
     },
     {
       "fingerprint": "best-inexpensive-office",
@@ -1842,23 +1872,61 @@
       "opportunityScore": 1.5
     },
     {
-      "fingerprint": "chair-height",
-      "representativeQuery": "height of chair",
+      "fingerprint": "chair-rated-steelcase",
+      "representativeQuery": "which steelcase chair is rated for users up to 500 lbs?",
       "queries": [
-        "chair height",
-        "height of a chair",
-        "height of chair"
+        "which steelcase chair is rated for users up to 500 lbs?"
       ],
       "pages": [
+        "/chairs/steelcase-gesture/weight-limit/",
+        "/chairs/steelcase-leap-plus/"
+      ],
+      "totalImpressions": 5,
+      "totalClicks": 0,
+      "avgPosition": 6.7,
+      "clusterCTR": 0,
+      "intentType": "brand",
+      "cannibalized": true,
+      "opportunityScore": 1.5
+    },
+    {
+      "fingerprint": "chair-desk-dimensions",
+      "representativeQuery": "desk chair dimensions ergonomics",
+      "queries": [
+        "desk chair dimensions",
+        "dimensions of a desk chair",
+        "desk chair dimensions ergonomics"
+      ],
+      "pages": [
+        "/chair-specs/",
         "/correct-chair-dimensions/"
       ],
-      "totalImpressions": 22,
+      "totalImpressions": 46,
       "totalClicks": 0,
-      "avgPosition": 21.6,
+      "avgPosition": 50.1,
       "clusterCTR": 0,
       "intentType": "spec",
-      "cannibalized": false,
-      "opportunityScore": 1.5
+      "cannibalized": true,
+      "opportunityScore": 1.4
+    },
+    {
+      "fingerprint": "chair-tall",
+      "representativeQuery": "tall chair",
+      "queries": [
+        "tall chair",
+        "how tall is the chair"
+      ],
+      "pages": [
+        "/",
+        "/correct-chair-dimensions/"
+      ],
+      "totalImpressions": 9,
+      "totalClicks": 0,
+      "avgPosition": 6.7,
+      "clusterCTR": 0,
+      "intentType": "informational",
+      "cannibalized": true,
+      "opportunityScore": 1.3
     },
     {
       "fingerprint": "best-chair-steelcase",
@@ -1876,6 +1944,25 @@
       "clusterCTR": 0,
       "intentType": "buyer",
       "cannibalized": true,
+      "opportunityScore": 1.3
+    },
+    {
+      "fingerprint": "chair-height",
+      "representativeQuery": "height of chair",
+      "queries": [
+        "chair height",
+        "height of a chair",
+        "height of chair"
+      ],
+      "pages": [
+        "/correct-chair-dimensions/"
+      ],
+      "totalImpressions": 19,
+      "totalClicks": 0,
+      "avgPosition": 21.9,
+      "clusterCTR": 0,
+      "intentType": "spec",
+      "cannibalized": false,
       "opportunityScore": 1.3
     },
     {
@@ -1916,47 +2003,41 @@
       "opportunityScore": 1.1
     },
     {
-      "fingerprint": "chair-tall",
-      "representativeQuery": "tall chair",
+      "fingerprint": "aeron",
+      "representativeQuery": "aeron c",
       "queries": [
-        "tall chair",
-        "how tall is the chair"
+        "aeron c",
+        "aeron b or c"
       ],
       "pages": [
-        "/",
-        "/correct-chair-dimensions/"
+        "/chairs/herman-miller-aeron/",
+        "/chairs/herman-miller-aeron/size-guide/"
       ],
-      "totalImpressions": 7,
+      "totalImpressions": 16,
       "totalClicks": 0,
-      "avgPosition": 7,
+      "avgPosition": 28.2,
       "clusterCTR": 0,
-      "intentType": "informational",
+      "intentType": "brand",
       "cannibalized": true,
-      "opportunityScore": 1
+      "opportunityScore": 1.1
     },
     {
-      "fingerprint": "chair-office-standard",
-      "representativeQuery": "standard office chair dimensions cm",
+      "fingerprint": "best-ergonomic-office",
+      "representativeQuery": "best ergonomic office chairs under $500",
       "queries": [
-        "standard office chair dimensions cm",
-        "office chair standard dimensions",
-        "office chair standard height",
-        "office chair standard size",
-        "standard office chair dimensions",
-        "standard office chair height",
-        "standard office chair height cm",
-        "standard office chair size"
+        "best ergonomic office chairs under $500",
+        "best ergonomic office chair under $500",
+        "best ergonomic office chair under 500"
       ],
       "pages": [
-        "/chair-specs/",
-        "/correct-chair-dimensions/"
+        "/best-office-chairs-under-500/"
       ],
-      "totalImpressions": 26,
-      "totalClicks": 0,
-      "avgPosition": 39.2,
-      "clusterCTR": 0,
-      "intentType": "spec",
-      "cannibalized": true,
+      "totalImpressions": 3,
+      "totalClicks": 1,
+      "avgPosition": 9,
+      "clusterCTR": 33.33,
+      "intentType": "buyer",
+      "cannibalized": false,
       "opportunityScore": 1
     },
     {
@@ -1978,62 +2059,46 @@
       "opportunityScore": 0.9
     },
     {
-      "fingerprint": "leap-steelcase-weight",
-      "representativeQuery": "steelcase leap weight limit",
+      "fingerprint": "chair-office-standard",
+      "representativeQuery": "standard office chair dimensions cm",
       "queries": [
-        "steelcase leap weight",
-        "steelcase leap v2 weight",
-        "steelcase leap v2 weight limit",
-        "steelcase leap weight capacity",
-        "steelcase leap weight limit"
+        "standard office chair dimensions cm",
+        "office chair standard dimensions",
+        "office chair standard height",
+        "office chair standard size",
+        "standard office chair dimensions",
+        "standard office chair height",
+        "standard office chair height cm",
+        "standard office chair size"
       ],
       "pages": [
-        "/chairs/steelcase-leap-plus/",
-        "/chairs/steelcase-leap-plus/weight-limit/"
-      ],
-      "totalImpressions": 9,
-      "totalClicks": 0,
-      "avgPosition": 20.5,
-      "clusterCTR": 0,
-      "intentType": "brand",
-      "cannibalized": true,
-      "opportunityScore": 0.9
-    },
-    {
-      "fingerprint": "height-seat-standard",
-      "representativeQuery": "what is the standard seat height range of the steelcase leap chair?",
-      "queries": [
-        "what is the standard seat height range of the steelcase leap chair?"
-      ],
-      "pages": [
-        "/chairs/steelcase-leap-plus/seat-height/",
-        "/chairs/steelcase-leap-plus/tall-people/"
-      ],
-      "totalImpressions": 4,
-      "totalClicks": 0,
-      "avgPosition": 8.8,
-      "clusterCTR": 0,
-      "intentType": "brand",
-      "cannibalized": true,
-      "opportunityScore": 0.9
-    },
-    {
-      "fingerprint": "yes",
-      "representativeQuery": "yes",
-      "queries": [
-        "yes"
-      ],
-      "pages": [
-        "/review/leap-plus/",
-        "/chairs/herman-miller-aeron/size-guide/",
+        "/chair-specs/",
         "/correct-chair-dimensions/"
       ],
-      "totalImpressions": 3,
-      "totalClicks": 1,
-      "avgPosition": 4,
-      "clusterCTR": 33.33,
-      "intentType": "informational",
+      "totalImpressions": 22,
+      "totalClicks": 0,
+      "avgPosition": 37.5,
+      "clusterCTR": 0,
+      "intentType": "spec",
       "cannibalized": true,
+      "opportunityScore": 0.9
+    },
+    {
+      "fingerprint": "chair-people-tall",
+      "representativeQuery": "chair for tall people",
+      "queries": [
+        "chair for tall people",
+        "tall people chair"
+      ],
+      "pages": [
+        "/"
+      ],
+      "totalImpressions": 7,
+      "totalClicks": 0,
+      "avgPosition": 8.3,
+      "clusterCTR": 0,
+      "intentType": "informational",
+      "cannibalized": false,
       "opportunityScore": 0.8
     },
     {
@@ -2073,62 +2138,6 @@
       "opportunityScore": 0.8
     },
     {
-      "fingerprint": "chair-ergonomic-office",
-      "representativeQuery": "ergonomic office chair under $500",
-      "queries": [
-        "ergonomic office chair under $500",
-        "ergonomic office chair dimensions"
-      ],
-      "pages": [
-        "/best-office-chairs-under-500/",
-        "/correct-chair-dimensions/"
-      ],
-      "totalImpressions": 2,
-      "totalClicks": 0,
-      "avgPosition": 9,
-      "clusterCTR": 0,
-      "intentType": "buyer",
-      "cannibalized": true,
-      "opportunityScore": 0.7
-    },
-    {
-      "fingerprint": "aeron",
-      "representativeQuery": "aeron c",
-      "queries": [
-        "aeron c",
-        "aeron b or c"
-      ],
-      "pages": [
-        "/chairs/herman-miller-aeron/",
-        "/chairs/herman-miller-aeron/size-guide/"
-      ],
-      "totalImpressions": 9,
-      "totalClicks": 0,
-      "avgPosition": 25.6,
-      "clusterCTR": 0,
-      "intentType": "brand",
-      "cannibalized": true,
-      "opportunityScore": 0.7
-    },
-    {
-      "fingerprint": "chair-rated-steelcase",
-      "representativeQuery": "which steelcase chair is rated for users up to 500 lbs?",
-      "queries": [
-        "which steelcase chair is rated for users up to 500 lbs?"
-      ],
-      "pages": [
-        "/chairs/steelcase-gesture/weight-limit/",
-        "/chairs/steelcase-leap-plus/"
-      ],
-      "totalImpressions": 2,
-      "totalClicks": 0,
-      "avgPosition": 5.5,
-      "clusterCTR": 0,
-      "intentType": "brand",
-      "cannibalized": true,
-      "opportunityScore": 0.7
-    },
-    {
       "fingerprint": "aeron-chair-height",
       "representativeQuery": "aeron chair height",
       "queries": [
@@ -2138,13 +2147,31 @@
         "/chairs/herman-miller-aeron/",
         "/chairs/herman-miller-aeron/size-guide/"
       ],
-      "totalImpressions": 3,
+      "totalImpressions": 4,
       "totalClicks": 0,
       "avgPosition": 9.8,
       "clusterCTR": 0,
       "intentType": "brand",
       "cannibalized": true,
-      "opportunityScore": 0.6
+      "opportunityScore": 0.8
+    },
+    {
+      "fingerprint": "chair-person-tall",
+      "representativeQuery": "chair for tall person",
+      "queries": [
+        "chair for tall person",
+        "tall person chair"
+      ],
+      "pages": [
+        "/"
+      ],
+      "totalImpressions": 8,
+      "totalClicks": 0,
+      "avgPosition": 11.7,
+      "clusterCTR": 0,
+      "intentType": "informational",
+      "cannibalized": false,
+      "opportunityScore": 0.7
     },
     {
       "fingerprint": "herman-miller-sizes",
@@ -2156,30 +2183,72 @@
       "pages": [
         "/chairs/herman-miller-aeron/size-guide/"
       ],
-      "totalImpressions": 6,
+      "totalImpressions": 7,
       "totalClicks": 0,
-      "avgPosition": 21.6,
+      "avgPosition": 19.4,
       "clusterCTR": 0,
       "intentType": "brand",
       "cannibalized": false,
+      "opportunityScore": 0.7
+    },
+    {
+      "fingerprint": "chair-dimensions-office",
+      "representativeQuery": "office chair dimensions",
+      "queries": [
+        "office chair dimensions",
+        "office chair dimensions in feet",
+        "office chair dimensions top view"
+      ],
+      "pages": [
+        "/chair-specs/",
+        "/correct-chair-dimensions/"
+      ],
+      "totalImpressions": 10,
+      "totalClicks": 0,
+      "avgPosition": 23.5,
+      "clusterCTR": 0,
+      "intentType": "spec",
+      "cannibalized": true,
       "opportunityScore": 0.6
     },
     {
-      "fingerprint": "chair-people-tall",
-      "representativeQuery": "chair for tall people",
+      "fingerprint": "leap-steelcase-weight",
+      "representativeQuery": "steelcase leap weight limit",
       "queries": [
-        "chair for tall people",
-        "tall people chair"
+        "steelcase leap weight limit",
+        "steelcase leap weight",
+        "steelcase leap v2 weight",
+        "steelcase leap weight capacity"
       ],
       "pages": [
-        "/"
+        "/chairs/steelcase-gesture/weight-limit/",
+        "/chairs/steelcase-leap-plus/",
+        "/chairs/steelcase-leap-plus/weight-limit/"
       ],
-      "totalImpressions": 4,
+      "totalImpressions": 5,
       "totalClicks": 0,
-      "avgPosition": 8,
+      "avgPosition": 17.4,
       "clusterCTR": 0,
+      "intentType": "brand",
+      "cannibalized": true,
+      "opportunityScore": 0.6
+    },
+    {
+      "fingerprint": "yes",
+      "representativeQuery": "yes",
+      "queries": [
+        "yes"
+      ],
+      "pages": [
+        "/review/leap-plus/",
+        "/chairs/herman-miller-aeron/size-guide/"
+      ],
+      "totalImpressions": 2,
+      "totalClicks": 1,
+      "avgPosition": 4,
+      "clusterCTR": 50,
       "intentType": "informational",
-      "cannibalized": false,
+      "cannibalized": true,
       "opportunityScore": 0.5
     },
     {
@@ -2201,24 +2270,6 @@
       "opportunityScore": 0.5
     },
     {
-      "fingerprint": "best-ergonomic-office",
-      "representativeQuery": "best ergonomic office chair under $500",
-      "queries": [
-        "best ergonomic office chair under $500",
-        "best ergonomic office chair under 500"
-      ],
-      "pages": [
-        "/best-office-chairs-under-500/"
-      ],
-      "totalImpressions": 2,
-      "totalClicks": 0,
-      "avgPosition": 12.5,
-      "clusterCTR": 0,
-      "intentType": "buyer",
-      "cannibalized": false,
-      "opportunityScore": 0.5
-    },
-    {
       "fingerprint": "durable-most-office",
       "representativeQuery": "most durable office chair alternatives",
       "queries": [
@@ -2234,24 +2285,6 @@
       "clusterCTR": 0,
       "intentType": "buyer",
       "cannibalized": false,
-      "opportunityScore": 0.5
-    },
-    {
-      "fingerprint": "chair-specs",
-      "representativeQuery": "chair specs",
-      "queries": [
-        "chair specs"
-      ],
-      "pages": [
-        "/chair-specs/",
-        "/correct-chair-dimensions/"
-      ],
-      "totalImpressions": 11,
-      "totalClicks": 0,
-      "avgPosition": 20.1,
-      "clusterCTR": 0,
-      "intentType": "informational",
-      "cannibalized": true,
       "opportunityScore": 0.5
     },
     {
@@ -2271,24 +2304,6 @@
       "intentType": "brand",
       "cannibalized": true,
       "opportunityScore": 0.5
-    },
-    {
-      "fingerprint": "chair-office-under",
-      "representativeQuery": "office chair under $500",
-      "queries": [
-        "office chair under $500",
-        "office chair under 500"
-      ],
-      "pages": [
-        "/best-office-chairs-under-500/"
-      ],
-      "totalImpressions": 5,
-      "totalClicks": 0,
-      "avgPosition": 36.3,
-      "clusterCTR": 0,
-      "intentType": "buyer",
-      "cannibalized": false,
-      "opportunityScore": 0.4
     },
     {
       "fingerprint": "chairs-office-tall",
@@ -2346,6 +2361,24 @@
       "opportunityScore": 0.4
     },
     {
+      "fingerprint": "chair-specs",
+      "representativeQuery": "chair specs",
+      "queries": [
+        "chair specs"
+      ],
+      "pages": [
+        "/chair-specs/",
+        "/correct-chair-dimensions/"
+      ],
+      "totalImpressions": 8,
+      "totalClicks": 0,
+      "avgPosition": 18.9,
+      "clusterCTR": 0,
+      "intentType": "informational",
+      "cannibalized": true,
+      "opportunityScore": 0.4
+    },
+    {
       "fingerprint": "leap-seat-steelcase",
       "representativeQuery": "steelcase leap v2 seat depth",
       "queries": [
@@ -2367,23 +2400,22 @@
       "opportunityScore": 0.4
     },
     {
-      "fingerprint": "chair-dimensions-office",
-      "representativeQuery": "office chair dimensions",
+      "fingerprint": "chair-office-under",
+      "representativeQuery": "office chair under $500",
       "queries": [
-        "office chair dimensions",
-        "office chair dimensions in feet",
-        "office chair dimensions top view"
+        "office chair under $500",
+        "office chair under 500"
       ],
       "pages": [
-        "/correct-chair-dimensions/"
+        "/best-office-chairs-under-500/"
       ],
-      "totalImpressions": 5,
+      "totalImpressions": 4,
       "totalClicks": 0,
-      "avgPosition": 20.7,
+      "avgPosition": 37.5,
       "clusterCTR": 0,
-      "intentType": "spec",
+      "intentType": "buyer",
       "cannibalized": false,
-      "opportunityScore": 0.4
+      "opportunityScore": 0.3
     },
     {
       "fingerprint": "aeron-chair-sizing",
@@ -2427,15 +2459,14 @@
       "representativeQuery": "average height of a chair",
       "queries": [
         "average height for a chair",
-        "average height of a chair",
-        "average height of chair seat"
+        "average height of a chair"
       ],
       "pages": [
         "/correct-chair-dimensions/"
       ],
-      "totalImpressions": 10,
+      "totalImpressions": 8,
       "totalClicks": 0,
-      "avgPosition": 46.3,
+      "avgPosition": 36.4,
       "clusterCTR": 0,
       "intentType": "spec",
       "cannibalized": false,
@@ -2451,9 +2482,9 @@
       "pages": [
         "/correct-chair-dimensions/"
       ],
-      "totalImpressions": 6,
+      "totalImpressions": 4,
       "totalClicks": 0,
-      "avgPosition": 27.3,
+      "avgPosition": 22.1,
       "clusterCTR": 0,
       "intentType": "spec",
       "cannibalized": false,
@@ -2515,24 +2546,6 @@
       "opportunityScore": 0.2
     },
     {
-      "fingerprint": "dimensions-leap-steelcase",
-      "representativeQuery": "steelcase leap dimensions",
-      "queries": [
-        "steelcase leap dimensions"
-      ],
-      "pages": [
-        "/chairs/steelcase-leap-plus/",
-        "/chairs/steelcase-leap-plus/seat-height/"
-      ],
-      "totalImpressions": 2,
-      "totalClicks": 0,
-      "avgPosition": 20.5,
-      "clusterCTR": 0,
-      "intentType": "brand",
-      "cannibalized": true,
-      "opportunityScore": 0.2
-    },
-    {
       "fingerprint": "chair-dimension-office",
       "representativeQuery": "office chair dimension",
       "queries": [
@@ -2547,24 +2560,6 @@
       "avgPosition": 40,
       "clusterCTR": 0,
       "intentType": "informational",
-      "cannibalized": false,
-      "opportunityScore": 0.2
-    },
-    {
-      "fingerprint": "chair-office-typical",
-      "representativeQuery": "typical office chair height",
-      "queries": [
-        "typical office chair height",
-        "typical office chair seat height range 16 21 inches"
-      ],
-      "pages": [
-        "/correct-chair-dimensions/"
-      ],
-      "totalImpressions": 2,
-      "totalClicks": 0,
-      "avgPosition": 20,
-      "clusterCTR": 0,
-      "intentType": "spec",
       "cannibalized": false,
       "opportunityScore": 0.2
     },
@@ -2586,6 +2581,24 @@
       "intentType": "spec",
       "cannibalized": true,
       "opportunityScore": 0.1
+    },
+    {
+      "fingerprint": "dimensions-leap-steelcase",
+      "representativeQuery": "steelcase leap dimensions",
+      "queries": [
+        "steelcase leap dimensions"
+      ],
+      "pages": [
+        "/chairs/steelcase-leap-plus/",
+        "/chairs/steelcase-leap-plus/seat-height/"
+      ],
+      "totalImpressions": 2,
+      "totalClicks": 0,
+      "avgPosition": 29,
+      "clusterCTR": 0,
+      "intentType": "brand",
+      "cannibalized": true,
+      "opportunityScore": 0.1
     }
   ],
   "cannibalization": [
@@ -2597,11 +2610,11 @@
         "/chairs/steelcase-leap-plus/tall-people/"
       ],
       "positions": [
-        10.7,
+        10.8,
         19,
         7
       ],
-      "impressions": 296,
+      "impressions": 297,
       "risk": "medium"
     },
     {
@@ -2611,11 +2624,11 @@
         "/chairs/herman-miller-aeron/size-guide/"
       ],
       "positions": [
-        45.4,
-        40.4
+        44.5,
+        40.2
       ],
-      "impressions": 170,
-      "risk": "medium"
+      "impressions": 186,
+      "risk": "high"
     },
     {
       "query": "herman miller aeron size c",
@@ -2626,12 +2639,12 @@
         "/chairs/herman-miller-aeron/tall-people/"
       ],
       "positions": [
-        11.9,
+        12.9,
         8.5,
         11,
         12
       ],
-      "impressions": 142,
+      "impressions": 167,
       "risk": "high"
     },
     {
@@ -2642,9 +2655,9 @@
       ],
       "positions": [
         30.5,
-        46.1
+        45.8
       ],
-      "impressions": 138,
+      "impressions": 148,
       "risk": "medium"
     },
     {
@@ -2661,9 +2674,9 @@
         3,
         14,
         9,
-        12.4
+        12.5
       ],
-      "impressions": 97,
+      "impressions": 99,
       "risk": "medium"
     },
     {
@@ -2673,10 +2686,10 @@
         "/chairs/herman-miller-aeron/size-guide/"
       ],
       "positions": [
-        29,
-        36.3
+        25,
+        37.1
       ],
-      "impressions": 72,
+      "impressions": 78,
       "risk": "medium"
     },
     {
@@ -2686,10 +2699,10 @@
         "/chairs/herman-miller-aeron/size-guide/"
       ],
       "positions": [
-        42.8,
+        41,
         11.8
       ],
-      "impressions": 65,
+      "impressions": 70,
       "risk": "medium"
     },
     {
@@ -2699,10 +2712,10 @@
         "/chairs/herman-miller-aeron/size-guide/"
       ],
       "positions": [
-        28,
-        36.1
+        26.6,
+        36
       ],
-      "impressions": 64,
+      "impressions": 66,
       "risk": "medium"
     },
     {
@@ -2713,39 +2726,11 @@
         "/chairs/steelcase-gesture/weight-limit/"
       ],
       "positions": [
-        15.5,
-        9.1,
-        20
+        15.3,
+        9.3,
+        17
       ],
-      "impressions": 57,
-      "risk": "medium"
-    },
-    {
-      "query": "steelcase gesture weight limit",
-      "pages": [
-        "/chairs/steelcase-gesture/",
-        "/chairs/steelcase-gesture/weight-limit/"
-      ],
-      "positions": [
-        17,
-        8.4
-      ],
-      "impressions": 52,
-      "risk": "medium"
-    },
-    {
-      "query": "steelcase gesture for tall people",
-      "pages": [
-        "/aeron-vs-gesture/",
-        "/chair-headrest-tall-people/",
-        "/chairs/steelcase-gesture/"
-      ],
-      "positions": [
-        18,
-        16.8,
-        7.9
-      ],
-      "impressions": 49,
+      "impressions": 60,
       "risk": "medium"
     },
     {
@@ -2758,7 +2743,7 @@
         40.4,
         39.8
       ],
-      "impressions": 49,
+      "impressions": 53,
       "risk": "high"
     },
     {
@@ -2771,7 +2756,52 @@
         7,
         15
       ],
-      "impressions": 45,
+      "impressions": 51,
+      "risk": "medium"
+    },
+    {
+      "query": "best office chair for tall person",
+      "pages": [
+        "/office-chairs-for-tall-people/",
+        "/aeron-vs-gesture/",
+        "/best-office-chairs-under-500/"
+      ],
+      "positions": [
+        11.5,
+        4,
+        48
+      ],
+      "impressions": 49,
+      "risk": "medium"
+    },
+    {
+      "query": "steelcase gesture weight limit",
+      "pages": [
+        "/chairs/steelcase-gesture/",
+        "/chairs/steelcase-gesture/weight-limit/"
+      ],
+      "positions": [
+        15.5,
+        9
+      ],
+      "impressions": 49,
+      "risk": "medium"
+    },
+    {
+      "query": "steelcase gesture for tall people",
+      "pages": [
+        "/chairs/steelcase-gesture/",
+        "/aeron-vs-gesture/",
+        "/chair-headrest-tall-people/",
+        "/chairs/steelcase-gesture/seat-depth/"
+      ],
+      "positions": [
+        7.8,
+        18,
+        16.8,
+        11
+      ],
+      "impressions": 46,
       "risk": "medium"
     },
     {
@@ -2781,23 +2811,10 @@
         "/chairs/herman-miller-aeron/size-guide/"
       ],
       "positions": [
-        45.3,
+        42.7,
         37.3
       ],
-      "impressions": 38,
-      "risk": "medium"
-    },
-    {
-      "query": "herman miller size c",
-      "pages": [
-        "/chairs/herman-miller-aeron/",
-        "/chairs/herman-miller-aeron/size-guide/"
-      ],
-      "positions": [
-        42.3,
-        51
-      ],
-      "impressions": 23,
+      "impressions": 41,
       "risk": "medium"
     },
     {
@@ -2807,11 +2824,50 @@
         "/chairs/herman-miller-aeron/size-guide/"
       ],
       "positions": [
-        26.3,
-        37.4
+        22.3,
+        33.4
       ],
-      "impressions": 22,
+      "impressions": 26,
       "risk": "medium"
+    },
+    {
+      "query": "herman miller size c",
+      "pages": [
+        "/chairs/herman-miller-aeron/",
+        "/chairs/herman-miller-aeron/size-guide/"
+      ],
+      "positions": [
+        38.3,
+        51
+      ],
+      "impressions": 25,
+      "risk": "medium"
+    },
+    {
+      "query": "steelcase gesture vs steelcase leap for a tall person: which one fits better?",
+      "pages": [
+        "/chairs/steelcase-gesture/",
+        "/chairs/steelcase-leap-plus/tall-people/"
+      ],
+      "positions": [
+        8.3,
+        8.6
+      ],
+      "impressions": 20,
+      "risk": "high"
+    },
+    {
+      "query": "what is the weight capacity of the steelcase gesture chair?",
+      "pages": [
+        "/chairs/steelcase-gesture/",
+        "/chairs/steelcase-gesture/weight-limit/"
+      ],
+      "positions": [
+        10.3,
+        5.9
+      ],
+      "impressions": 18,
+      "risk": "high"
     },
     {
       "query": "seat height for tall person",
@@ -2821,26 +2877,54 @@
       ],
       "positions": [
         3.4,
-        8
+        8.1
       ],
-      "impressions": 18,
+      "impressions": 16,
       "risk": "high"
+    },
+    {
+      "query": "aeron c",
+      "pages": [
+        "/chairs/herman-miller-aeron/",
+        "/chairs/herman-miller-aeron/size-guide/"
+      ],
+      "positions": [
+        41.4,
+        15
+      ],
+      "impressions": 16,
+      "risk": "medium"
+    },
+    {
+      "query": "steelcase gesture dimensions",
+      "pages": [
+        "/chairs/steelcase-gesture/",
+        "/chairs/steelcase-gesture/seat-depth/",
+        "/chairs/steelcase-gesture/weight-limit/"
+      ],
+      "positions": [
+        9.9,
+        7,
+        20
+      ],
+      "impressions": 16,
+      "risk": "medium"
     }
   ],
   "affiliateOpportunities": [
     {
       "page": "/aeron-vs-gesture/",
-      "buyerIntentImpressions": 303,
+      "buyerIntentImpressions": 333,
       "topBuyerQueries": [
         "steelcase gesture vs herman miller aeron",
         "aeron vs gesture",
-        "gesture vs aeron"
+        "herman miller aeron vs steelcase gesture"
       ],
       "affiliateUrgency": "high"
     },
     {
       "page": "/gesture-vs-leap-plus/",
-      "buyerIntentImpressions": 297,
+      "buyerIntentImpressions": 271,
       "topBuyerQueries": [
         "steelcase leap vs gesture",
         "gesture vs leap v2",
@@ -2850,106 +2934,113 @@
     },
     {
       "page": "/best-office-chairs-under-500/",
-      "buyerIntentImpressions": 214,
+      "buyerIntentImpressions": 246,
       "topBuyerQueries": [
-        "best office chair under 500",
         "best office chair under 50",
+        "best office chair under 500",
         "best office chair under $500"
       ],
       "affiliateUrgency": "high"
     },
     {
+      "page": "/office-chairs-for-tall-people/",
+      "buyerIntentImpressions": 92,
+      "topBuyerQueries": [
+        "best office chair for tall person",
+        "best office chairs for tall people",
+        "best computer chair for tall people"
+      ],
+      "affiliateUrgency": "medium"
+    },
+    {
       "page": "/chairs/herman-miller-aeron/size-guide/",
-      "buyerIntentImpressions": 48,
+      "buyerIntentImpressions": 52,
       "topBuyerQueries": [
         "herman miller vs giant",
         "herman miller aeron size b vs c",
-        "aeron size b vs size c"
+        "herman miller size b vs c"
       ],
-      "affiliateUrgency": "low"
+      "affiliateUrgency": "medium"
     },
     {
       "page": "/review/gesture/",
-      "buyerIntentImpressions": 47,
+      "buyerIntentImpressions": 46,
       "topBuyerQueries": [
         "steelcase gesture review"
       ],
       "affiliateUrgency": "low"
     },
     {
-      "page": "/office-chairs-for-tall-people/",
-      "buyerIntentImpressions": 36,
-      "topBuyerQueries": [
-        "best office chairs for tall people",
-        "best budget office chair for tall person"
-      ],
-      "affiliateUrgency": "low"
-    },
-    {
       "page": "/aeron-vs-leap-plus/",
-      "buyerIntentImpressions": 21,
+      "buyerIntentImpressions": 28,
       "topBuyerQueries": [
         "aeron vs leap",
         "leap vs aeron",
-        "herman miller aeron vs steelcase leap"
+        "aeron vs leap v2"
       ],
       "affiliateUrgency": "low"
     }
   ],
   "executiveSummary": {
-    "weeklyMomentum": "Impressions up 25.1% WoW (5103 vs 4078), clicks up 18% (59 vs 50), avg position declining (1 spots)",
-    "topOpportunity": "/chairs/herman-miller-aeron/size-guide/: content-depth (score 834) — pos 17.6 with 1668 impr — content too thin or lacks E-E-A-T signals, needs depth upgrade",
-    "biggestLeak": "/aeron-vs-leap-plus/ | \"aeron plus\" | 188 impr, pos 8.3, 0% CTR (expected 2.5%) | ~0.37 clicks/wk lost",
-    "affiliateAlert": "/aeron-vs-gesture/: 303 buyer-intent impr | queries: steelcase gesture vs herman miller aeron, aeron vs gesture",
-    "cannibalizationAlert": "\"herman miller aeron size c\" ranking from 4 pages: /review/aeron-size-c/, /chairs/herman-miller-aeron/, /chairs/herman-miller-aeron/size-guide/, /chairs/herman-miller-aeron/tall-people/",
+    "weeklyMomentum": "Impressions down 35.2% WoW (3307 vs 5103), clicks down 49.2% (30 vs 59), avg position declining (1.8 spots)",
+    "topOpportunity": "/chairs/herman-miller-aeron/size-guide/: content-depth (score 938) — pos 17.4 with 1876 impr — content too thin or lacks E-E-A-T signals, needs depth upgrade",
+    "biggestLeak": "/best-office-chairs-under-500/ | \"best office chair under $500\" | 31 impr, pos 3.3, 0% CTR (expected 12%) | ~0.29 clicks/wk lost",
+    "affiliateAlert": "/aeron-vs-gesture/: 333 buyer-intent impr | queries: steelcase gesture vs herman miller aeron, aeron vs gesture",
+    "cannibalizationAlert": "\"herman miller aeron sizes\" ranking from 2 pages: /chairs/herman-miller-aeron/, /chairs/herman-miller-aeron/size-guide/",
     "aioSuspects": 0
   },
   "queryEntropy": [
     {
       "page": "/correct-chair-dimensions/",
-      "entropy": 4.655,
-      "queryCount": 62,
+      "entropy": 4.396,
+      "queryCount": 49,
       "regime": "fragmented"
     },
     {
       "page": "/best-office-chairs-under-500/",
-      "entropy": 3.993,
+      "entropy": 3.771,
       "queryCount": 63,
       "regime": "fragmented"
     },
     {
       "page": "/chair-headrest-tall-people/",
-      "entropy": 3.222,
-      "queryCount": 11,
+      "entropy": 3.384,
+      "queryCount": 12,
       "regime": "balanced"
     },
     {
       "page": "/chairs/steelcase-gesture/",
-      "entropy": 3.107,
+      "entropy": 3.301,
       "queryCount": 19,
       "regime": "balanced"
     },
     {
+      "page": "/chair-specs/",
+      "entropy": 3.074,
+      "queryCount": 10,
+      "regime": "balanced"
+    },
+    {
+      "page": "/",
+      "entropy": 3.005,
+      "queryCount": 12,
+      "regime": "balanced"
+    },
+    {
       "page": "/chairs/herman-miller-aeron/size-guide/",
-      "entropy": 2.806,
-      "queryCount": 28,
+      "entropy": 2.853,
+      "queryCount": 29,
+      "regime": "balanced"
+    },
+    {
+      "page": "/back-pain-spine-height/",
+      "entropy": 2.845,
+      "queryCount": 8,
       "regime": "balanced"
     },
     {
       "page": "/aeron-size-c-vs-leap-plus/",
       "entropy": 2.75,
-      "queryCount": 7,
-      "regime": "balanced"
-    },
-    {
-      "page": "/",
-      "entropy": 2.745,
-      "queryCount": 11,
-      "regime": "balanced"
-    },
-    {
-      "page": "/chair-specs/",
-      "entropy": 2.732,
       "queryCount": 7,
       "regime": "balanced"
     },
@@ -2961,395 +3052,382 @@
     },
     {
       "page": "/chairs/herman-miller-aeron/",
-      "entropy": 2.422,
-      "queryCount": 20,
-      "regime": "balanced"
-    },
-    {
-      "page": "/back-pain-spine-height/",
-      "entropy": 2.375,
-      "queryCount": 8,
+      "entropy": 2.5,
+      "queryCount": 21,
       "regime": "balanced"
     },
     {
       "page": "/chairs/steelcase-leap-plus/",
-      "entropy": 2.34,
-      "queryCount": 8,
-      "regime": "balanced"
-    },
-    {
-      "page": "/chairs/herman-miller-aeron/tall-people/",
-      "entropy": 2.171,
+      "entropy": 2.476,
       "queryCount": 9,
       "regime": "balanced"
     },
     {
       "page": "/chairs/steelcase-leap-plus/tall-people/",
-      "entropy": 1.87,
+      "entropy": 1.987,
       "queryCount": 6,
       "regime": "balanced"
     },
     {
-      "page": "/chairs/steelcase-leap-plus/seat-height/",
-      "entropy": 1.842,
-      "queryCount": 4,
+      "page": "/office-chairs-for-tall-people/",
+      "entropy": 1.855,
+      "queryCount": 6,
       "regime": "balanced"
     },
     {
       "page": "/chairs/steelcase-gesture/weight-limit/",
-      "entropy": 1.427,
-      "queryCount": 10,
-      "regime": "concentrated"
+      "entropy": 1.808,
+      "queryCount": 11,
+      "regime": "balanced"
     },
     {
-      "page": "/office-chairs-for-tall-people/",
-      "entropy": 1.12,
+      "page": "/chairs/steelcase-leap-plus/seat-height/",
+      "entropy": 1.753,
       "queryCount": 4,
-      "regime": "concentrated"
+      "regime": "balanced"
     },
     {
-      "page": "/wide-seat-office-chairs-tall-people/",
-      "entropy": 0.705,
-      "queryCount": 2,
-      "regime": "concentrated"
+      "page": "/chairs/herman-miller-aeron/tall-people/",
+      "entropy": 1.716,
+      "queryCount": 7,
+      "regime": "balanced"
     },
     {
-      "page": "/chairs/steelcase-gesture/seat-depth/",
-      "entropy": 0.694,
-      "queryCount": 6,
-      "regime": "concentrated"
-    },
-    {
-      "page": "/gesture-vs-leap-plus/",
-      "entropy": 0.691,
+      "page": "/chairs/steelcase-leap-plus/weight-limit/",
+      "entropy": 0.811,
       "queryCount": 2,
       "regime": "concentrated"
     },
     {
       "page": "/aeron-vs-leap-plus/",
-      "entropy": 0.688,
+      "entropy": 0.804,
       "queryCount": 8,
       "regime": "concentrated"
     },
     {
-      "page": "/chairs/steelcase-leap-plus/weight-limit/",
-      "entropy": 0.503,
+      "page": "/wide-seat-office-chairs-tall-people/",
+      "entropy": 0.795,
+      "queryCount": 2,
+      "regime": "concentrated"
+    },
+    {
+      "page": "/chairs/steelcase-gesture/seat-depth/",
+      "entropy": 0.793,
+      "queryCount": 7,
+      "regime": "concentrated"
+    },
+    {
+      "page": "/gesture-vs-leap-plus/",
+      "entropy": 0.735,
       "queryCount": 2,
       "regime": "concentrated"
     },
     {
       "page": "/review/leap-plus/",
-      "entropy": 0.033,
+      "entropy": 0.032,
       "queryCount": 2,
       "regime": "concentrated"
     }
   ],
   "impressionGravity": [
     {
-      "page": "/correct-chair-dimensions/",
-      "clusterCount": 17,
-      "totalImpressions": 3847,
-      "gravityScore": 140.34,
+      "page": "/chairs/herman-miller-aeron/size-guide/",
+      "clusterCount": 18,
+      "totalImpressions": 1876,
+      "gravityScore": 135.66,
       "hubCandidate": true
     },
     {
-      "page": "/chairs/herman-miller-aeron/size-guide/",
-      "clusterCount": 18,
-      "totalImpressions": 1668,
-      "gravityScore": 133.55,
+      "page": "/correct-chair-dimensions/",
+      "clusterCount": 13,
+      "totalImpressions": 3405,
+      "gravityScore": 105.73,
       "hubCandidate": true
     },
     {
       "page": "/best-office-chairs-under-500/",
-      "clusterCount": 14,
-      "totalImpressions": 1257,
-      "gravityScore": 99.91,
+      "clusterCount": 13,
+      "totalImpressions": 1261,
+      "gravityScore": 92.82,
       "hubCandidate": true
     },
     {
       "page": "/chairs/herman-miller-aeron/",
       "clusterCount": 14,
-      "totalImpressions": 704,
-      "gravityScore": 91.79,
+      "totalImpressions": 752,
+      "gravityScore": 92.72,
       "hubCandidate": true
     },
     {
       "page": "/aeron-vs-gesture/",
       "clusterCount": 11,
-      "totalImpressions": 1022,
-      "gravityScore": 76.22,
+      "totalImpressions": 1069,
+      "gravityScore": 76.72,
       "hubCandidate": true
     },
     {
       "page": "/chairs/steelcase-gesture/",
       "clusterCount": 10,
-      "totalImpressions": 929,
-      "gravityScore": 68.34,
+      "totalImpressions": 838,
+      "gravityScore": 67.31,
       "hubCandidate": true
     },
     {
       "page": "/chairs/steelcase-gesture/weight-limit/",
-      "clusterCount": 7,
-      "totalImpressions": 498,
-      "gravityScore": 43.47,
-      "hubCandidate": false
+      "clusterCount": 8,
+      "totalImpressions": 469,
+      "gravityScore": 49.2,
+      "hubCandidate": true
     },
     {
       "page": "/chairs/steelcase-leap-plus/",
       "clusterCount": 7,
-      "totalImpressions": 298,
-      "gravityScore": 39.88,
+      "totalImpressions": 286,
+      "gravityScore": 39.59,
       "hubCandidate": false
     },
     {
       "page": "/chairs/steelcase-leap-plus/tall-people/",
       "clusterCount": 6,
-      "totalImpressions": 491,
-      "gravityScore": 37.18,
+      "totalImpressions": 520,
+      "gravityScore": 37.52,
       "hubCandidate": false
     },
     {
-      "page": "/chairs/herman-miller-aeron/tall-people/",
-      "clusterCount": 5,
-      "totalImpressions": 1083,
-      "gravityScore": 34.94,
+      "page": "/office-chairs-for-tall-people/",
+      "clusterCount": 4,
+      "totalImpressions": 5394,
+      "gravityScore": 34.37,
       "hubCandidate": false
     },
     {
       "page": "/chair-headrest-tall-people/",
       "clusterCount": 5,
-      "totalImpressions": 612,
-      "gravityScore": 32.08,
+      "totalImpressions": 591,
+      "gravityScore": 31.91,
+      "hubCandidate": false
+    },
+    {
+      "page": "/",
+      "clusterCount": 5,
+      "totalImpressions": 436,
+      "gravityScore": 30.39,
       "hubCandidate": false
     },
     {
       "page": "/aeron-vs-leap-plus/",
       "clusterCount": 5,
-      "totalImpressions": 333,
-      "gravityScore": 29.04,
+      "totalImpressions": 324,
+      "gravityScore": 28.9,
       "hubCandidate": false
     },
     {
-      "page": "/office-chairs-for-tall-people/",
-      "clusterCount": 3,
-      "totalImpressions": 4831,
-      "gravityScore": 25.45,
-      "hubCandidate": false
-    },
-    {
-      "page": "/",
+      "page": "/chairs/herman-miller-aeron/tall-people/",
       "clusterCount": 4,
-      "totalImpressions": 357,
-      "gravityScore": 23.51,
+      "totalImpressions": 996,
+      "gravityScore": 27.61,
+      "hubCandidate": false
+    },
+    {
+      "page": "/chairs/steelcase-gesture/seat-depth/",
+      "clusterCount": 4,
+      "totalImpressions": 507,
+      "gravityScore": 24.91,
       "hubCandidate": false
     },
     {
       "page": "/aeron-size-c-vs-leap-plus/",
       "clusterCount": 4,
-      "totalImpressions": 217,
-      "gravityScore": 21.52,
+      "totalImpressions": 215,
+      "gravityScore": 21.48,
+      "hubCandidate": false
+    },
+    {
+      "page": "/chair-specs/",
+      "clusterCount": 5,
+      "totalImpressions": 49,
+      "gravityScore": 19.46,
       "hubCandidate": false
     },
     {
       "page": "/chairs/steelcase-leap-plus/seat-height/",
       "clusterCount": 3,
-      "totalImpressions": 563,
-      "gravityScore": 19,
-      "hubCandidate": false
-    },
-    {
-      "page": "/chairs/steelcase-gesture/seat-depth/",
-      "clusterCount": 3,
-      "totalImpressions": 506,
-      "gravityScore": 18.68,
+      "totalImpressions": 516,
+      "gravityScore": 18.74,
       "hubCandidate": false
     },
     {
       "page": "/review/leap-plus/",
       "clusterCount": 2,
-      "totalImpressions": 2582,
-      "gravityScore": 15.71,
+      "totalImpressions": 2080,
+      "gravityScore": 15.28,
       "hubCandidate": false
     },
     {
       "page": "/gesture-vs-leap-plus/",
       "clusterCount": 2,
-      "totalImpressions": 1277,
-      "gravityScore": 14.3,
-      "hubCandidate": false
-    },
-    {
-      "page": "/chair-specs/",
-      "clusterCount": 4,
-      "totalImpressions": 20,
-      "gravityScore": 11.98,
+      "totalImpressions": 1196,
+      "gravityScore": 14.17,
       "hubCandidate": false
     },
     {
       "page": "/chairs/steelcase-leap-plus/weight-limit/",
       "clusterCount": 2,
-      "totalImpressions": 182,
-      "gravityScore": 10.41,
+      "totalImpressions": 142,
+      "gravityScore": 9.91,
       "hubCandidate": false
     },
     {
       "page": "/review/gesture/",
       "clusterCount": 1,
-      "totalImpressions": 2621,
-      "gravityScore": 7.87,
+      "totalImpressions": 2339,
+      "gravityScore": 7.76,
       "hubCandidate": false
     },
     {
       "page": "/review/aeron-size-c/",
       "clusterCount": 1,
-      "totalImpressions": 1159,
-      "gravityScore": 7.06,
+      "totalImpressions": 1231,
+      "gravityScore": 7.12,
       "hubCandidate": false
     },
     {
       "page": "/wide-seat-office-chairs-tall-people/",
       "clusterCount": 1,
-      "totalImpressions": 766,
-      "gravityScore": 6.64,
+      "totalImpressions": 796,
+      "gravityScore": 6.68,
       "hubCandidate": false
     },
     {
       "page": "/office-chairs-for-6-foot-6/",
       "clusterCount": 0,
-      "totalImpressions": 361,
-      "gravityScore": 0,
-      "hubCandidate": false
-    },
-    {
-      "page": "/knee-pain-seat-depth/",
-      "clusterCount": 0,
-      "totalImpressions": 2955,
+      "totalImpressions": 380,
       "gravityScore": 0,
       "hubCandidate": false
     },
     {
       "page": "/lumbar-support-tall-people/",
       "clusterCount": 0,
-      "totalImpressions": 262,
+      "totalImpressions": 293,
+      "gravityScore": 0,
+      "hubCandidate": false
+    },
+    {
+      "page": "/knee-pain-seat-depth/",
+      "clusterCount": 0,
+      "totalImpressions": 1627,
       "gravityScore": 0,
       "hubCandidate": false
     },
     {
       "page": "/office-chairs-for-6-foot-3/",
       "clusterCount": 0,
-      "totalImpressions": 553,
+      "totalImpressions": 527,
       "gravityScore": 0,
       "hubCandidate": false
     },
     {
       "page": "/office-chairs-for-6-foot-4/",
       "clusterCount": 0,
-      "totalImpressions": 460,
-      "gravityScore": 0,
-      "hubCandidate": false
-    },
-    {
-      "page": "/monitor-arm-tall-people/",
-      "clusterCount": 0,
-      "totalImpressions": 3236,
+      "totalImpressions": 406,
       "gravityScore": 0,
       "hubCandidate": false
     },
     {
       "page": "/seat-cushion-height-tall-people/",
       "clusterCount": 0,
-      "totalImpressions": 748,
+      "totalImpressions": 809,
+      "gravityScore": 0,
+      "hubCandidate": false
+    },
+    {
+      "page": "/monitor-arm-tall-people/",
+      "clusterCount": 0,
+      "totalImpressions": 3245,
       "gravityScore": 0,
       "hubCandidate": false
     },
     {
       "page": "/office-chairs-for-6-foot-5/",
       "clusterCount": 0,
-      "totalImpressions": 206,
+      "totalImpressions": 185,
       "gravityScore": 0,
       "hubCandidate": false
     },
     {
       "page": "/why-standard-chairs-dont-fit/",
       "clusterCount": 0,
-      "totalImpressions": 300,
+      "totalImpressions": 272,
       "gravityScore": 0,
       "hubCandidate": false
     },
     {
       "page": "/leg-pain-circulation/",
       "clusterCount": 0,
-      "totalImpressions": 580,
-      "gravityScore": 0,
-      "hubCandidate": false
-    },
-    {
-      "page": "/back-pain-spine-height/",
-      "clusterCount": 0,
-      "totalImpressions": 302,
-      "gravityScore": 0,
-      "hubCandidate": false
-    },
-    {
-      "page": "/fit-guides/",
-      "clusterCount": 0,
-      "totalImpressions": 275,
-      "gravityScore": 0,
-      "hubCandidate": false
-    },
-    {
-      "page": "/office-chair-lower-back-pain-tall-people/",
-      "clusterCount": 0,
-      "totalImpressions": 321,
-      "gravityScore": 0,
-      "hubCandidate": false
-    },
-    {
-      "page": "/office-chairs-for-6-foot-7/",
-      "clusterCount": 0,
-      "totalImpressions": 134,
-      "gravityScore": 0,
-      "hubCandidate": false
-    },
-    {
-      "page": "/heavy-duty-ergonomic-chairs-tall-people/",
-      "clusterCount": 0,
-      "totalImpressions": 337,
-      "gravityScore": 0,
-      "hubCandidate": false
-    },
-    {
-      "page": "/how-to-adjust-chair/",
-      "clusterCount": 0,
-      "totalImpressions": 151,
+      "totalImpressions": 551,
       "gravityScore": 0,
       "hubCandidate": false
     },
     {
       "page": "/standing-desk-converter-tall-people/",
       "clusterCount": 0,
-      "totalImpressions": 97,
+      "totalImpressions": 100,
+      "gravityScore": 0,
+      "hubCandidate": false
+    },
+    {
+      "page": "/back-pain-spine-height/",
+      "clusterCount": 0,
+      "totalImpressions": 274,
+      "gravityScore": 0,
+      "hubCandidate": false
+    },
+    {
+      "page": "/fit-guides/",
+      "clusterCount": 0,
+      "totalImpressions": 263,
+      "gravityScore": 0,
+      "hubCandidate": false
+    },
+    {
+      "page": "/office-chairs-for-6-foot-7/",
+      "clusterCount": 0,
+      "totalImpressions": 128,
+      "gravityScore": 0,
+      "hubCandidate": false
+    },
+    {
+      "page": "/heavy-duty-ergonomic-chairs-tall-people/",
+      "clusterCount": 0,
+      "totalImpressions": 370,
+      "gravityScore": 0,
+      "hubCandidate": false
+    },
+    {
+      "page": "/how-to-adjust-chair/",
+      "clusterCount": 0,
+      "totalImpressions": 150,
+      "gravityScore": 0,
+      "hubCandidate": false
+    },
+    {
+      "page": "/office-chair-lower-back-pain-tall-people/",
+      "clusterCount": 0,
+      "totalImpressions": 304,
       "gravityScore": 0,
       "hubCandidate": false
     },
     {
       "page": "/about/",
       "clusterCount": 0,
-      "totalImpressions": 63,
-      "gravityScore": 0,
-      "hubCandidate": false
-    },
-    {
-      "page": "/back-permit-spine-height/",
-      "clusterCount": 0,
-      "totalImpressions": 1,
+      "totalImpressions": 59,
       "gravityScore": 0,
       "hubCandidate": false
     },
     {
       "page": "/best-big-and-tall-office-chairs/",
       "clusterCount": 0,
-      "totalImpressions": 27,
+      "totalImpressions": 11,
       "gravityScore": 0,
       "hubCandidate": false
     },
@@ -3370,7 +3448,7 @@
     {
       "page": "/keyboard-tray-tall-people/",
       "clusterCount": 0,
-      "totalImpressions": 20,
+      "totalImpressions": 15,
       "gravityScore": 0,
       "hubCandidate": false
     },
@@ -3384,21 +3462,21 @@
     {
       "page": "/office-chair-return-policy/",
       "clusterCount": 0,
-      "totalImpressions": 131,
+      "totalImpressions": 122,
       "gravityScore": 0,
       "hubCandidate": false
     },
     {
       "page": "/pain-ergonomics/",
       "clusterCount": 0,
-      "totalImpressions": 297,
+      "totalImpressions": 280,
       "gravityScore": 0,
       "hubCandidate": false
     },
     {
       "page": "/refurbished-steelcase-leap-tall-people/",
       "clusterCount": 0,
-      "totalImpressions": 198,
+      "totalImpressions": 175,
       "gravityScore": 0,
       "hubCandidate": false
     },
@@ -3415,89 +3493,89 @@
       "totalImpressions": 1,
       "gravityScore": 0,
       "hubCandidate": false
-    },
-    {
-      "page": "/shoulder-pain-tall-people/",
-      "clusterCount": 0,
-      "totalImpressions": 1,
-      "gravityScore": 0,
-      "hubCandidate": false
     }
   ],
   "intentTransitions": [
     {
       "page": "/aeron-vs-gesture/",
-      "infoImpressions": 10,
-      "commercialImpressions": 303,
+      "infoImpressions": 11,
+      "commercialImpressions": 333,
       "transitionOpportunity": false,
       "recommendation": "No conversion gap detected"
     },
     {
       "page": "/gesture-vs-leap-plus/",
       "infoImpressions": 0,
-      "commercialImpressions": 297,
+      "commercialImpressions": 271,
       "transitionOpportunity": false,
       "recommendation": "No conversion gap detected"
     },
     {
       "page": "/best-office-chairs-under-500/",
-      "infoImpressions": 12,
-      "commercialImpressions": 214,
-      "transitionOpportunity": false,
-      "recommendation": "No conversion gap detected"
-    },
-    {
-      "page": "/chairs/herman-miller-aeron/size-guide/",
-      "infoImpressions": 95,
-      "commercialImpressions": 48,
-      "transitionOpportunity": false,
-      "recommendation": "No conversion gap detected"
-    },
-    {
-      "page": "/review/gesture/",
-      "infoImpressions": 0,
-      "commercialImpressions": 47,
+      "infoImpressions": 13,
+      "commercialImpressions": 246,
       "transitionOpportunity": false,
       "recommendation": "No conversion gap detected"
     },
     {
       "page": "/office-chairs-for-tall-people/",
       "infoImpressions": 0,
-      "commercialImpressions": 36,
+      "commercialImpressions": 92,
+      "transitionOpportunity": false,
+      "recommendation": "No conversion gap detected"
+    },
+    {
+      "page": "/chairs/herman-miller-aeron/size-guide/",
+      "infoImpressions": 112,
+      "commercialImpressions": 52,
+      "transitionOpportunity": false,
+      "recommendation": "No conversion gap detected"
+    },
+    {
+      "page": "/review/gesture/",
+      "infoImpressions": 0,
+      "commercialImpressions": 46,
       "transitionOpportunity": false,
       "recommendation": "No conversion gap detected"
     },
     {
       "page": "/aeron-vs-leap-plus/",
       "infoImpressions": 2,
-      "commercialImpressions": 21,
+      "commercialImpressions": 28,
       "transitionOpportunity": false,
       "recommendation": "No conversion gap detected"
     },
     {
       "page": "/",
       "infoImpressions": 1,
-      "commercialImpressions": 11,
+      "commercialImpressions": 16,
       "transitionOpportunity": false,
       "recommendation": "No conversion gap detected"
     },
     {
       "page": "/chairs/steelcase-gesture/",
-      "infoImpressions": 6,
+      "infoImpressions": 12,
+      "commercialImpressions": 14,
+      "transitionOpportunity": false,
+      "recommendation": "No conversion gap detected"
+    },
+    {
+      "page": "/chairs/steelcase-leap-plus/tall-people/",
+      "infoImpressions": 5,
       "commercialImpressions": 11,
       "transitionOpportunity": false,
       "recommendation": "No conversion gap detected"
     },
     {
       "page": "/chairs/steelcase-gesture/weight-limit/",
-      "infoImpressions": 8,
+      "infoImpressions": 15,
       "commercialImpressions": 1,
       "transitionOpportunity": false,
       "recommendation": "No conversion gap detected"
     },
     {
       "page": "/correct-chair-dimensions/",
-      "infoImpressions": 10,
+      "infoImpressions": 9,
       "commercialImpressions": 1,
       "transitionOpportunity": false,
       "recommendation": "No conversion gap detected"
@@ -3506,474 +3584,454 @@
   "aioRecommendations": [],
   "pageVelocity": [
     {
-      "page": "/pain-ergonomics/",
-      "currentPosition": 10.7,
-      "previousPosition": 14.5,
-      "positionDelta": -3.8,
-      "currentImpressions": 301,
-      "previousImpressions": 308,
-      "impressionDelta": -7,
-      "trend": "stable"
+      "page": "/review/sihoo-doro-s300/",
+      "currentPosition": 15.2,
+      "previousPosition": 8.5,
+      "positionDelta": 6.7,
+      "currentImpressions": 55,
+      "previousImpressions": 51,
+      "impressionDelta": 4,
+      "trend": "falling"
     },
     {
-      "page": "/chairs/herman-miller-aeron/size-guide/",
-      "currentPosition": 18.9,
-      "previousPosition": 21.5,
-      "positionDelta": -2.6,
-      "currentImpressions": 1379,
-      "previousImpressions": 1090,
-      "impressionDelta": 289,
-      "trend": "rising"
-    },
-    {
-      "page": "/leg-pain-circulation/",
-      "currentPosition": 11,
-      "previousPosition": 13.1,
-      "positionDelta": -2.1,
-      "currentImpressions": 572,
-      "previousImpressions": 586,
-      "impressionDelta": -14,
-      "trend": "stable"
-    },
-    {
-      "page": "/fit-guides/",
-      "currentPosition": 8,
-      "previousPosition": 10,
-      "positionDelta": -2,
-      "currentImpressions": 284,
-      "previousImpressions": 291,
-      "impressionDelta": -7,
-      "trend": "stable"
-    },
-    {
-      "page": "/back-pain-spine-height/",
-      "currentPosition": 8.6,
-      "previousPosition": 10.5,
-      "positionDelta": -1.9,
-      "currentImpressions": 292,
-      "previousImpressions": 296,
-      "impressionDelta": -4,
+      "page": "/",
+      "currentPosition": 6.1,
+      "previousPosition": 4.6,
+      "positionDelta": 1.5,
+      "currentImpressions": 357,
+      "previousImpressions": 203,
+      "impressionDelta": 154,
       "trend": "stable"
     },
     {
       "page": "/how-to-adjust-chair/",
-      "currentPosition": 8.4,
-      "previousPosition": 9.8,
-      "positionDelta": -1.4,
-      "currentImpressions": 138,
-      "previousImpressions": 124,
-      "impressionDelta": 14,
+      "currentPosition": 9.9,
+      "previousPosition": 8.4,
+      "positionDelta": 1.5,
+      "currentImpressions": 151,
+      "previousImpressions": 138,
+      "impressionDelta": 13,
+      "trend": "stable"
+    },
+    {
+      "page": "/chairs/herman-miller-aeron/size-guide/",
+      "currentPosition": 17.6,
+      "previousPosition": 18.9,
+      "positionDelta": -1.3,
+      "currentImpressions": 1668,
+      "previousImpressions": 1379,
+      "impressionDelta": 289,
       "trend": "rising"
-    },
-    {
-      "page": "/office-chairs-for-6-foot-7/",
-      "currentPosition": 6.9,
-      "previousPosition": 8,
-      "positionDelta": -1.1,
-      "currentImpressions": 142,
-      "previousImpressions": 157,
-      "impressionDelta": -15,
-      "trend": "stable"
-    },
-    {
-      "page": "/why-standard-chairs-dont-fit/",
-      "currentPosition": 6.1,
-      "previousPosition": 6.9,
-      "positionDelta": -0.8,
-      "currentImpressions": 314,
-      "previousImpressions": 318,
-      "impressionDelta": -4,
-      "trend": "stable"
-    },
-    {
-      "page": "/office-chairs-for-6-foot-6/",
-      "currentPosition": 7.2,
-      "previousPosition": 8,
-      "positionDelta": -0.8,
-      "currentImpressions": 359,
-      "previousImpressions": 382,
-      "impressionDelta": -23,
-      "trend": "stable"
-    },
-    {
-      "page": "/about/",
-      "currentPosition": 3.3,
-      "previousPosition": 4.1,
-      "positionDelta": -0.8,
-      "currentImpressions": 68,
-      "previousImpressions": 72,
-      "impressionDelta": -4,
-      "trend": "stable"
-    },
-    {
-      "page": "/refurbished-steelcase-leap-tall-people/",
-      "currentPosition": 7.4,
-      "previousPosition": 8.1,
-      "positionDelta": -0.7,
-      "currentImpressions": 243,
-      "previousImpressions": 361,
-      "impressionDelta": -118,
-      "trend": "falling"
-    },
-    {
-      "page": "/chairs/steelcase-leap-plus/",
-      "currentPosition": 10.4,
-      "previousPosition": 9.7,
-      "positionDelta": 0.7,
-      "currentImpressions": 318,
-      "previousImpressions": 376,
-      "impressionDelta": -58,
-      "trend": "falling"
-    },
-    {
-      "page": "/chairs/herman-miller-aeron/",
-      "currentPosition": 24.7,
-      "previousPosition": 25.3,
-      "positionDelta": -0.6,
-      "currentImpressions": 658,
-      "previousImpressions": 595,
-      "impressionDelta": 63,
-      "trend": "rising"
-    },
-    {
-      "page": "/review/gesture/",
-      "currentPosition": 6.5,
-      "previousPosition": 7,
-      "positionDelta": -0.5,
-      "currentImpressions": 2401,
-      "previousImpressions": 2655,
-      "impressionDelta": -254,
-      "trend": "stable"
-    },
-    {
-      "page": "/aeron-size-c-vs-leap-plus/",
-      "currentPosition": 6.7,
-      "previousPosition": 7.2,
-      "positionDelta": -0.5,
-      "currentImpressions": 223,
-      "previousImpressions": 246,
-      "impressionDelta": -23,
-      "trend": "stable"
-    },
-    {
-      "page": "/review/sihoo-doro-s300/",
-      "currentPosition": 8.5,
-      "previousPosition": 9,
-      "positionDelta": -0.5,
-      "currentImpressions": 51,
-      "previousImpressions": 48,
-      "impressionDelta": 3,
-      "trend": "stable"
-    },
-    {
-      "page": "/office-chair-lower-back-pain-tall-people/",
-      "currentPosition": 6.9,
-      "previousPosition": 7.3,
-      "positionDelta": -0.4,
-      "currentImpressions": 329,
-      "previousImpressions": 341,
-      "impressionDelta": -12,
-      "trend": "stable"
     },
     {
       "page": "/heavy-duty-ergonomic-chairs-tall-people/",
-      "currentPosition": 8.9,
-      "previousPosition": 8.5,
-      "positionDelta": 0.4,
-      "currentImpressions": 330,
-      "previousImpressions": 319,
-      "impressionDelta": 11,
+      "currentPosition": 10.1,
+      "previousPosition": 8.9,
+      "positionDelta": 1.2,
+      "currentImpressions": 337,
+      "previousImpressions": 330,
+      "impressionDelta": 7,
       "trend": "stable"
     },
     {
-      "page": "/office-chairs-for-tall-people/",
-      "currentPosition": 7.3,
-      "previousPosition": 7.6,
-      "positionDelta": -0.3,
-      "currentImpressions": 3959,
-      "previousImpressions": 3353,
-      "impressionDelta": 606,
-      "trend": "rising"
+      "page": "/chairs/herman-miller-aeron/",
+      "currentPosition": 25.4,
+      "previousPosition": 24.7,
+      "positionDelta": 0.7,
+      "currentImpressions": 704,
+      "previousImpressions": 658,
+      "impressionDelta": 46,
+      "trend": "stable"
     },
     {
-      "page": "/lumbar-support-tall-people/",
-      "currentPosition": 6.2,
-      "previousPosition": 5.9,
+      "page": "/chairs/steelcase-gesture/seat-depth/",
+      "currentPosition": 7.9,
+      "previousPosition": 7.3,
+      "positionDelta": 0.6,
+      "currentImpressions": 506,
+      "previousImpressions": 566,
+      "impressionDelta": -60,
+      "trend": "falling"
+    },
+    {
+      "page": "/best-office-chairs-under-500/",
+      "currentPosition": 10,
+      "previousPosition": 10.6,
+      "positionDelta": -0.6,
+      "currentImpressions": 1257,
+      "previousImpressions": 1244,
+      "impressionDelta": 13,
+      "trend": "stable"
+    },
+    {
+      "page": "/chair-headrest-tall-people/",
+      "currentPosition": 7.9,
+      "previousPosition": 7.3,
+      "positionDelta": 0.6,
+      "currentImpressions": 612,
+      "previousImpressions": 552,
+      "impressionDelta": 60,
+      "trend": "stable"
+    },
+    {
+      "page": "/back-pain-spine-height/",
+      "currentPosition": 9.1,
+      "previousPosition": 8.6,
+      "positionDelta": 0.5,
+      "currentImpressions": 302,
+      "previousImpressions": 292,
+      "impressionDelta": 10,
+      "trend": "stable"
+    },
+    {
+      "page": "/chairs/steelcase-leap-plus/",
+      "currentPosition": 10.9,
+      "previousPosition": 10.4,
+      "positionDelta": 0.5,
+      "currentImpressions": 298,
+      "previousImpressions": 318,
+      "impressionDelta": -20,
+      "trend": "stable"
+    },
+    {
+      "page": "/aeron-vs-gesture/",
+      "currentPosition": 7.4,
+      "previousPosition": 7.1,
       "positionDelta": 0.3,
-      "currentImpressions": 208,
-      "previousImpressions": 182,
-      "impressionDelta": 26,
+      "currentImpressions": 1022,
+      "previousImpressions": 902,
+      "impressionDelta": 120,
       "trend": "stable"
     },
     {
-      "page": "/wide-seat-office-chairs-tall-people/",
-      "currentPosition": 8,
-      "previousPosition": 8.3,
-      "positionDelta": -0.3,
-      "currentImpressions": 698,
-      "previousImpressions": 646,
-      "impressionDelta": 52,
+      "page": "/fit-guides/",
+      "currentPosition": 8.3,
+      "previousPosition": 8,
+      "positionDelta": 0.3,
+      "currentImpressions": 275,
+      "previousImpressions": 284,
+      "impressionDelta": -9,
       "trend": "stable"
     },
     {
       "page": "/knee-pain-seat-depth/",
-      "currentPosition": 5.9,
-      "previousPosition": 6.2,
-      "positionDelta": -0.3,
-      "currentImpressions": 3943,
-      "previousImpressions": 4414,
-      "impressionDelta": -471,
+      "currentPosition": 6.2,
+      "previousPosition": 5.9,
+      "positionDelta": 0.3,
+      "currentImpressions": 2955,
+      "previousImpressions": 3943,
+      "impressionDelta": -988,
       "trend": "falling"
     },
     {
-      "page": "/gesture-vs-leap-plus/",
-      "currentPosition": 9.6,
-      "previousPosition": 9.4,
+      "page": "/office-chairs-for-tall-people/",
+      "currentPosition": 7.5,
+      "previousPosition": 7.3,
       "positionDelta": 0.2,
-      "currentImpressions": 1156,
-      "previousImpressions": 1061,
-      "impressionDelta": 95,
+      "currentImpressions": 4831,
+      "previousImpressions": 3959,
+      "impressionDelta": 872,
       "trend": "stable"
     },
     {
-      "page": "/correct-chair-dimensions/",
-      "currentPosition": 9.2,
-      "previousPosition": 9.4,
-      "positionDelta": -0.2,
-      "currentImpressions": 4097,
-      "previousImpressions": 4452,
-      "impressionDelta": -355,
-      "trend": "stable"
-    },
-    {
-      "page": "/",
-      "currentPosition": 4.6,
-      "previousPosition": 4.4,
-      "positionDelta": 0.2,
-      "currentImpressions": 203,
-      "previousImpressions": 152,
-      "impressionDelta": 51,
-      "trend": "stable"
-    },
-    {
-      "page": "/best-big-and-tall-office-chairs/",
-      "currentPosition": 6.4,
-      "previousPosition": 6.2,
-      "positionDelta": 0.2,
-      "currentImpressions": 41,
-      "previousImpressions": 55,
-      "impressionDelta": -14,
-      "trend": "falling"
-    },
-    {
-      "page": "/keyboard-tray-tall-people/",
+      "page": "/review/gesture/",
       "currentPosition": 6.3,
       "previousPosition": 6.5,
       "positionDelta": -0.2,
-      "currentImpressions": 32,
-      "previousImpressions": 33,
-      "impressionDelta": -1,
+      "currentImpressions": 2621,
+      "previousImpressions": 2401,
+      "impressionDelta": 220,
+      "trend": "stable"
+    },
+    {
+      "page": "/gesture-vs-leap-plus/",
+      "currentPosition": 9.8,
+      "previousPosition": 9.6,
+      "positionDelta": 0.2,
+      "currentImpressions": 1277,
+      "previousImpressions": 1156,
+      "impressionDelta": 121,
+      "trend": "stable"
+    },
+    {
+      "page": "/office-chair-lower-back-pain-tall-people/",
+      "currentPosition": 6.7,
+      "previousPosition": 6.9,
+      "positionDelta": -0.2,
+      "currentImpressions": 321,
+      "previousImpressions": 329,
+      "impressionDelta": -8,
+      "trend": "stable"
+    },
+    {
+      "page": "/review/aeron-size-c/",
+      "currentPosition": 11.3,
+      "previousPosition": 11.1,
+      "positionDelta": 0.2,
+      "currentImpressions": 1159,
+      "previousImpressions": 1012,
+      "impressionDelta": 147,
+      "trend": "stable"
+    },
+    {
+      "page": "/aeron-vs-leap-plus/",
+      "currentPosition": 8.5,
+      "previousPosition": 8.7,
+      "positionDelta": -0.2,
+      "currentImpressions": 333,
+      "previousImpressions": 323,
+      "impressionDelta": 10,
+      "trend": "stable"
+    },
+    {
+      "page": "/office-chairs-for-6-foot-5/",
+      "currentPosition": 7,
+      "previousPosition": 6.8,
+      "positionDelta": 0.2,
+      "currentImpressions": 206,
+      "previousImpressions": 216,
+      "impressionDelta": -10,
+      "trend": "stable"
+    },
+    {
+      "page": "/refurbished-steelcase-leap-tall-people/",
+      "currentPosition": 7.2,
+      "previousPosition": 7.4,
+      "positionDelta": -0.2,
+      "currentImpressions": 198,
+      "previousImpressions": 243,
+      "impressionDelta": -45,
+      "trend": "falling"
+    },
+    {
+      "page": "/office-chair-return-policy/",
+      "currentPosition": 7.9,
+      "previousPosition": 8.1,
+      "positionDelta": -0.2,
+      "currentImpressions": 131,
+      "previousImpressions": 130,
+      "impressionDelta": 1,
+      "trend": "stable"
+    },
+    {
+      "page": "/seat-cushion-height-tall-people/",
+      "currentPosition": 7.2,
+      "previousPosition": 7.4,
+      "positionDelta": -0.2,
+      "currentImpressions": 748,
+      "previousImpressions": 620,
+      "impressionDelta": 128,
+      "trend": "rising"
+    },
+    {
+      "page": "/chairs/steelcase-leap-plus/seat-height/",
+      "currentPosition": 7.1,
+      "previousPosition": 6.9,
+      "positionDelta": 0.2,
+      "currentImpressions": 563,
+      "previousImpressions": 612,
+      "impressionDelta": -49,
+      "trend": "stable"
+    },
+    {
+      "page": "/chairs/herman-miller-aeron/tall-people/",
+      "currentPosition": 7.5,
+      "previousPosition": 7.3,
+      "positionDelta": 0.2,
+      "currentImpressions": 1083,
+      "previousImpressions": 1166,
+      "impressionDelta": -83,
+      "trend": "stable"
+    },
+    {
+      "page": "/about/",
+      "currentPosition": 3.1,
+      "previousPosition": 3.3,
+      "positionDelta": -0.2,
+      "currentImpressions": 63,
+      "previousImpressions": 68,
+      "impressionDelta": -5,
+      "trend": "stable"
+    },
+    {
+      "page": "/office-chairs-for-6-foot-4/",
+      "currentPosition": 6.1,
+      "previousPosition": 6,
+      "positionDelta": 0.1,
+      "currentImpressions": 460,
+      "previousImpressions": 504,
+      "impressionDelta": -44,
+      "trend": "stable"
+    },
+    {
+      "page": "/chairs/steelcase-gesture/weight-limit/",
+      "currentPosition": 7.6,
+      "previousPosition": 7.5,
+      "positionDelta": 0.1,
+      "currentImpressions": 498,
+      "previousImpressions": 515,
+      "impressionDelta": -17,
+      "trend": "stable"
+    },
+    {
+      "page": "/chairs/steelcase-leap-plus/tall-people/",
+      "currentPosition": 7.7,
+      "previousPosition": 7.6,
+      "positionDelta": 0.1,
+      "currentImpressions": 491,
+      "previousImpressions": 468,
+      "impressionDelta": 23,
+      "trend": "stable"
+    },
+    {
+      "page": "/review/leap-plus/",
+      "currentPosition": 7.8,
+      "previousPosition": 7.7,
+      "positionDelta": 0.1,
+      "currentImpressions": 2582,
+      "previousImpressions": 3174,
+      "impressionDelta": -592,
+      "trend": "falling"
+    },
+    {
+      "page": "/why-standard-chairs-dont-fit/",
+      "currentPosition": 6,
+      "previousPosition": 6.1,
+      "positionDelta": -0.1,
+      "currentImpressions": 300,
+      "previousImpressions": 314,
+      "impressionDelta": -14,
+      "trend": "stable"
+    },
+    {
+      "page": "/lumbar-support-tall-people/",
+      "currentPosition": 6.3,
+      "previousPosition": 6.2,
+      "positionDelta": 0.1,
+      "currentImpressions": 262,
+      "previousImpressions": 208,
+      "impressionDelta": 54,
+      "trend": "stable"
+    },
+    {
+      "page": "/pain-ergonomics/",
+      "currentPosition": 10.8,
+      "previousPosition": 10.7,
+      "positionDelta": 0.1,
+      "currentImpressions": 297,
+      "previousImpressions": 301,
+      "impressionDelta": -4,
+      "trend": "stable"
+    },
+    {
+      "page": "/chairs/steelcase-leap-plus/weight-limit/",
+      "currentPosition": 7.7,
+      "previousPosition": 7.8,
+      "positionDelta": -0.1,
+      "currentImpressions": 182,
+      "previousImpressions": 205,
+      "impressionDelta": -23,
+      "trend": "falling"
+    },
+    {
+      "page": "/wide-seat-office-chairs-tall-people/",
+      "currentPosition": 8.1,
+      "previousPosition": 8,
+      "positionDelta": 0.1,
+      "currentImpressions": 766,
+      "previousImpressions": 698,
+      "impressionDelta": 68,
+      "trend": "stable"
+    },
+    {
+      "page": "/leg-pain-circulation/",
+      "currentPosition": 10.9,
+      "previousPosition": 11,
+      "positionDelta": -0.1,
+      "currentImpressions": 580,
+      "previousImpressions": 572,
+      "impressionDelta": 8,
+      "trend": "stable"
+    },
+    {
+      "page": "/office-chairs-for-6-foot-3/",
+      "currentPosition": 7.1,
+      "previousPosition": 7,
+      "positionDelta": 0.1,
+      "currentImpressions": 553,
+      "previousImpressions": 522,
+      "impressionDelta": 31,
+      "trend": "stable"
+    },
+    {
+      "page": "/standing-desk-converter-tall-people/",
+      "currentPosition": 5.8,
+      "previousPosition": 5.7,
+      "positionDelta": 0.1,
+      "currentImpressions": 97,
+      "previousImpressions": 95,
+      "impressionDelta": 2,
       "trend": "stable"
     },
     {
       "page": "/monitor-arm-tall-people/",
       "currentPosition": 6,
-      "previousPosition": 6.1,
-      "positionDelta": -0.1,
-      "currentImpressions": 3120,
-      "previousImpressions": 3038,
-      "impressionDelta": 82,
+      "previousPosition": 6,
+      "positionDelta": 0,
+      "currentImpressions": 3236,
+      "previousImpressions": 3120,
+      "impressionDelta": 116,
       "trend": "stable"
     },
     {
-      "page": "/office-chairs-for-6-foot-4/",
-      "currentPosition": 6,
-      "previousPosition": 5.9,
-      "positionDelta": 0.1,
-      "currentImpressions": 504,
-      "previousImpressions": 623,
-      "impressionDelta": -119,
-      "trend": "falling"
-    },
-    {
-      "page": "/office-chairs-for-6-foot-3/",
-      "currentPosition": 7,
-      "previousPosition": 7.1,
-      "positionDelta": -0.1,
-      "currentImpressions": 522,
-      "previousImpressions": 534,
-      "impressionDelta": -12,
+      "page": "/office-chairs-for-6-foot-6/",
+      "currentPosition": 7.2,
+      "previousPosition": 7.2,
+      "positionDelta": 0,
+      "currentImpressions": 361,
+      "previousImpressions": 359,
+      "impressionDelta": 2,
       "trend": "stable"
     },
     {
-      "page": "/chairs/steelcase-gesture/weight-limit/",
-      "currentPosition": 7.5,
-      "previousPosition": 7.6,
-      "positionDelta": -0.1,
-      "currentImpressions": 515,
-      "previousImpressions": 521,
+      "page": "/aeron-size-c-vs-leap-plus/",
+      "currentPosition": 6.7,
+      "previousPosition": 6.7,
+      "positionDelta": 0,
+      "currentImpressions": 217,
+      "previousImpressions": 223,
       "impressionDelta": -6,
       "trend": "stable"
     },
     {
-      "page": "/review/leap-plus/",
-      "currentPosition": 7.7,
-      "previousPosition": 7.8,
-      "positionDelta": -0.1,
-      "currentImpressions": 3174,
-      "previousImpressions": 4772,
-      "impressionDelta": -1598,
-      "trend": "falling"
-    },
-    {
-      "page": "/chairs/steelcase-leap-plus/tall-people/",
-      "currentPosition": 7.6,
-      "previousPosition": 7.7,
-      "positionDelta": -0.1,
-      "currentImpressions": 468,
-      "previousImpressions": 487,
-      "impressionDelta": -19,
-      "trend": "stable"
-    },
-    {
-      "page": "/aeron-vs-gesture/",
-      "currentPosition": 7.1,
-      "previousPosition": 7.2,
-      "positionDelta": -0.1,
-      "currentImpressions": 902,
-      "previousImpressions": 785,
-      "impressionDelta": 117,
-      "trend": "rising"
-    },
-    {
-      "page": "/aeron-vs-leap-plus/",
-      "currentPosition": 8.7,
-      "previousPosition": 8.6,
-      "positionDelta": 0.1,
-      "currentImpressions": 323,
-      "previousImpressions": 322,
-      "impressionDelta": 1,
-      "trend": "stable"
-    },
-    {
-      "page": "/review/aeron-size-c/",
-      "currentPosition": 11.1,
-      "previousPosition": 11.2,
-      "positionDelta": -0.1,
-      "currentImpressions": 1012,
-      "previousImpressions": 916,
-      "impressionDelta": 96,
-      "trend": "rising"
-    },
-    {
-      "page": "/chairs/steelcase-leap-plus/weight-limit/",
-      "currentPosition": 7.8,
-      "previousPosition": 7.9,
-      "positionDelta": -0.1,
-      "currentImpressions": 205,
-      "previousImpressions": 212,
-      "impressionDelta": -7,
-      "trend": "stable"
-    },
-    {
-      "page": "/best-office-chairs-under-500/",
-      "currentPosition": 10.6,
-      "previousPosition": 10.5,
-      "positionDelta": 0.1,
-      "currentImpressions": 1244,
-      "previousImpressions": 1272,
-      "impressionDelta": -28,
+      "page": "/office-chairs-for-6-foot-7/",
+      "currentPosition": 6.9,
+      "previousPosition": 6.9,
+      "positionDelta": 0,
+      "currentImpressions": 134,
+      "previousImpressions": 142,
+      "impressionDelta": -8,
       "trend": "stable"
     },
     {
       "page": "/chairs/steelcase-gesture/",
       "currentPosition": 7.6,
-      "previousPosition": 7.5,
-      "positionDelta": 0.1,
-      "currentImpressions": 889,
-      "previousImpressions": 884,
-      "impressionDelta": 5,
-      "trend": "stable"
-    },
-    {
-      "page": "/chair-headrest-tall-people/",
-      "currentPosition": 7.3,
-      "previousPosition": 7.2,
-      "positionDelta": 0.1,
-      "currentImpressions": 552,
-      "previousImpressions": 500,
-      "impressionDelta": 52,
-      "trend": "stable"
-    },
-    {
-      "page": "/chairs/steelcase-leap-plus/seat-height/",
-      "currentPosition": 6.9,
-      "previousPosition": 6.8,
-      "positionDelta": 0.1,
-      "currentImpressions": 612,
-      "previousImpressions": 659,
-      "impressionDelta": -47,
-      "trend": "stable"
-    },
-    {
-      "page": "/seat-cushion-height-tall-people/",
-      "currentPosition": 7.4,
-      "previousPosition": 7.5,
-      "positionDelta": -0.1,
-      "currentImpressions": 620,
-      "previousImpressions": 599,
-      "impressionDelta": 21,
-      "trend": "stable"
-    },
-    {
-      "page": "/chairs/herman-miller-aeron/tall-people/",
-      "currentPosition": 7.3,
-      "previousPosition": 7.4,
-      "positionDelta": -0.1,
-      "currentImpressions": 1166,
-      "previousImpressions": 1279,
-      "impressionDelta": -113,
-      "trend": "stable"
-    },
-    {
-      "page": "/standing-desk-converter-tall-people/",
-      "currentPosition": 5.7,
-      "previousPosition": 5.8,
-      "positionDelta": -0.1,
-      "currentImpressions": 95,
-      "previousImpressions": 92,
-      "impressionDelta": 3,
-      "trend": "stable"
-    },
-    {
-      "page": "/office-chairs-for-6-foot-5/",
-      "currentPosition": 6.8,
-      "previousPosition": 6.8,
+      "previousPosition": 7.6,
       "positionDelta": 0,
-      "currentImpressions": 216,
-      "previousImpressions": 233,
-      "impressionDelta": -17,
+      "currentImpressions": 929,
+      "previousImpressions": 889,
+      "impressionDelta": 40,
       "trend": "stable"
     },
     {
-      "page": "/office-chair-return-policy/",
-      "currentPosition": 8.1,
-      "previousPosition": 8.1,
+      "page": "/correct-chair-dimensions/",
+      "currentPosition": 9.2,
+      "previousPosition": 9.2,
       "positionDelta": 0,
-      "currentImpressions": 130,
-      "previousImpressions": 133,
-      "impressionDelta": -3,
+      "currentImpressions": 3847,
+      "previousImpressions": 4097,
+      "impressionDelta": -250,
       "trend": "stable"
-    },
-    {
-      "page": "/chairs/steelcase-gesture/seat-depth/",
-      "currentPosition": 7.3,
-      "previousPosition": 7.3,
-      "positionDelta": 0,
-      "currentImpressions": 566,
-      "previousImpressions": 651,
-      "impressionDelta": -85,
-      "trend": "falling"
     }
   ],
   "contentGap": [],
