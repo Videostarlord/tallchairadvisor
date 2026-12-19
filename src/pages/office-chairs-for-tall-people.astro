@@ -127,7 +127,7 @@ const schema = [
     <section class="mb-12">
       <div class="bg-card border border-border rounded-lg p-6">
         <h2 class="font-serif text-xl text-heading mb-4">Quick Picks</h2>
-        <ul class="space-y-3 text-sm">
+        <ul class="tca-quick-picks space-y-3 text-sm">
           <li class="flex items-start gap-3">
             <span class="font-semibold text-primary min-w-fit">Best overall (6'0"–6'4"):</span>
             <span class="text-muted-foreground"><a href="https://www.amazon.com/dp/B01N32UFNT?tag=tallchairadvi-20" target="_blank" rel="noopener noreferrer sponsored" class="font-medium underline hover:text-primary" data-affiliate-cta="true" data-affiliate-program="amazon" data-affiliate-class="chair">Herman Miller Aeron Size C</a> — Breathable mesh, proven PostureFit SL lumbar, 20.5" max seat height <a href="/review/aeron-size-c/" class="link-internal text-xs ml-1">full review →</a></span>
@@ -876,4 +876,12 @@ const schema = [
         </ul>
       </nav>
   </article>
+  <style is:global>
+    /* Narrow screens: stack Quick Picks label above its pick so long labels
+       (min-w-fit) cannot push the row past the viewport. Page-scoped. */
+    @media (max-width: 639.98px) {
+      .tca-quick-picks > li { flex-direction: column; gap: 0.25rem; }
+      .tca-quick-picks > li > span { min-width: 0; overflow-wrap: anywhere; }
+    }
+  </style>
 </Layout>
