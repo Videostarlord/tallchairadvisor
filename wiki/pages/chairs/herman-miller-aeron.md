@@ -14,13 +14,13 @@ tags: [chair, herman-miller, aeron, research-based]
 
 | Spec | Value |
 |------|-------|
-| Seat depth | ~18.25" (FIXED — not adjustable) |
+| Seat depth | 18.5" (FIXED — not adjustable; Herman Miller Aeron product details page, verified 2026-12-18) |
 | Seat height | 16"–20.5" |
 | Back height | ~23.5" |
 | Weight capacity | 350 lbs |
 | Seat width | 20.75" |
 
-**Critical tall-person issue:** The 18.25" fixed seat depth is the key trade-off. Fits most 6'0"–6'3" users; becomes a problem at 6'4"+.
+**Critical tall-person issue:** The 18.5" fixed seat depth is the key trade-off. Fits most 6'0"–6'3" users; becomes a problem at 6'4"+.
 
 ## Site Pages (May 11 GSC)
 
