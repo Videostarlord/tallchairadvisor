@@ -1,14 +1,16 @@
 ---
+import { formatBylineDate } from '../lib/byline-date.mjs';
+
 interface Props {
-  publishedDate: string;   // ISO 8601, e.g. "2025-11-12"
-  updatedDate?: string;    // ISO 8601, optional
+  publishedDate?: string;  // ISO 8601, e.g. "2025-11-12". Omitted from output if missing or malformed.
+  updatedDate?: string;    // ISO 8601, optional. Omitted from output if missing or malformed.
 }
 
 const { publishedDate, updatedDate } = Astro.props;
 
-function formatDate(iso: string) {
-  return new Date(iso).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
-}
+// null when unavailable/malformed -> the <time> element is not rendered at all.
+const publishedText = formatBylineDate(publishedDate);
+const updatedText = formatBylineDate(updatedDate);
 ---
 
 <div class="flex items-center gap-3 py-4 border-b border-border mb-8 text-sm text-muted-foreground">
@@ -17,12 +19,16 @@ function formatDate(iso: string) {
   </div>
   <div>
     <span>By <a href="/author/jackson-christopher/" class="font-medium text-heading hover:text-primary transition-colors">Jackson Christopher</a><span class="text-muted-foreground">, 6'4" · ME, UC Berkeley</span></span>
-    <span class="mx-1.5">·</span>
-    <time datetime={publishedDate}>Published {formatDate(publishedDate)}</time>
-    {updatedDate && (
+    {publishedText && (
       <>
         <span class="mx-1.5">·</span>
-        <time datetime={updatedDate}>Updated {formatDate(updatedDate)}</time>
+        <time datetime={publishedDate}>Published {publishedText}</time>
+      </>
+    )}
+    {updatedText && (
+      <>
+        <span class="mx-1.5">·</span>
+        <time datetime={updatedDate}>Updated {updatedText}</time>
       </>
     )}
   </div>
