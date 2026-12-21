@@ -1,13 +1,39 @@
 ---
 type: concept
-last_updated: 2026-12-15
-sources: [raw/gsc/gsc-2026-12-15.json]
+last_updated: 2026-12-21
+sources: [raw/gsc/gsc-2026-12-21.json]
 tags: [gsc, performance, metrics, tracking]
 ---
 
 # GSC Performance Tracking
 
-## Latest Snapshot (2026-12-15)
+## Latest Snapshot (2026-12-21)
+
+| Metric | Value |
+|--------|-------|
+| Total impressions | 33778 |
+| Total clicks | 334 |
+| Avg CTR | 0.99% |
+| Avg position | 9.1 |
+
+## Top Pages
+
+| /office-chairs-for-tall-people/ | 5525 impr | pos 7.6 | 2.21% CTR | 122 clicks |
+| /monitor-arm-tall-people/ | 3122 impr | pos 5.9 | 0.16% CTR | 5 clicks |
+| /correct-chair-dimensions/ | 3038 impr | pos 9.5 | 0.53% CTR | 16 clicks |
+| /review/gesture/ | 2240 impr | pos 6.6 | 0.4% CTR | 9 clicks |
+| /chairs/herman-miller-aeron/size-guide/ | 1942 impr | pos 17.7 | 0.57% CTR | 11 clicks |
+| /review/leap-plus/ | 1721 impr | pos 8.8 | 0.64% CTR | 11 clicks |
+| /best-office-chairs-under-500/ | 1347 impr | pos 9.9 | 1.11% CTR | 15 clicks |
+| /review/aeron-size-c/ | 1223 impr | pos 12.7 | 0.74% CTR | 9 clicks |
+| /knee-pain-seat-depth/ | 1152 impr | pos 7.5 | 0.78% CTR | 9 clicks |
+| /gesture-vs-leap-plus/ | 1107 impr | pos 10 | 0.54% CTR | 6 clicks |
+
+*Raw pull — full audit with meta/schema analysis pending (Tuesday)*
+
+## Historical Snapshots
+
+### 2026-12-15
 
 | Metric | Value |
 |--------|-------|
@@ -15,23 +41,6 @@ tags: [gsc, performance, metrics, tracking]
 | Total clicks | 341 |
 | Avg CTR | 0.98% |
 | Avg position | 8.8 |
-
-## Top Pages
-
-| /office-chairs-for-tall-people/ | 5394 impr | pos 7.4 | 2.28% CTR | 123 clicks |
-| /correct-chair-dimensions/ | 3405 impr | pos 9.2 | 0.53% CTR | 18 clicks |
-| /monitor-arm-tall-people/ | 3245 impr | pos 6 | 0.15% CTR | 5 clicks |
-| /review/gesture/ | 2339 impr | pos 6.3 | 0.38% CTR | 9 clicks |
-| /review/leap-plus/ | 2080 impr | pos 8.4 | 0.53% CTR | 11 clicks |
-| /chairs/herman-miller-aeron/size-guide/ | 1876 impr | pos 17.4 | 0.59% CTR | 11 clicks |
-| /knee-pain-seat-depth/ | 1627 impr | pos 6.8 | 0.55% CTR | 9 clicks |
-| /best-office-chairs-under-500/ | 1261 impr | pos 9.8 | 1.19% CTR | 15 clicks |
-| /review/aeron-size-c/ | 1231 impr | pos 11.9 | 0.81% CTR | 10 clicks |
-| /gesture-vs-leap-plus/ | 1196 impr | pos 10 | 0.5% CTR | 6 clicks |
-
-*Raw pull — full audit with meta/schema analysis pending (Tuesday)*
-
-## Historical Snapshots
 
 ### 2026-12-07
 
@@ -94,13 +103,4 @@ tags: [gsc, performance, metrics, tracking]
 | Total impressions | 47092 |
 | Total clicks | 268 |
 | Avg CTR | 0.57% |
-| Avg position | 8.8 |
-
-### 2026-10-19
-
-| Metric | Value |
-|--------|-------|
-| Total impressions | 49878 |
-| Total clicks | 273 |
-| Avg CTR | 0.55% |
 | Avg position | 8.8 |

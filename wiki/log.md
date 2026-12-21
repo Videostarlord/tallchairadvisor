@@ -2,6 +2,52 @@
 type: log
 ---
 
+## [2026-12-21] ga4-pull | GA4 Data Pull
+
+- Period: 2026-11-23 → 2026-12-21 (28 days)
+- Sessions: 951 | Users: 859 | Views: 1034
+- Engagement rate: 33.4% | Avg duration: 80s
+- Affiliate clicks: 193 | ChatGPT sessions: 10
+- Pages: 53 | Channels: 5
+
+
+## [2026-12-21] clarity-history | Behavioral Data
+
+- Window: 2 days ending 2026-12-21
+- Pages recorded: 20
+- Device split: {"mobile":0.381,"pc":0.619,"other":0}
+- Behavioral alerts: 8
+  - [low-scroll-depth] https://tallchairadvisor.com/chairs/steelcase-gesture/: 36% avg scroll depth — content below fold not seen
+  - [low-scroll-depth] https://tallchairadvisor.com/office-chairs-for-tall-people/: 29% avg scroll depth — content below fold not seen
+  - [low-scroll-depth] https://tallchairadvisor.com/office-chairs-for-6-foot-3/: 29% avg scroll depth — content below fold not seen
+  - [low-scroll-depth] https://tallchairadvisor.com/review/sihoo-doro-s300/: 26% avg scroll depth — content below fold not seen
+  - [low-scroll-depth] https://tallchairadvisor.com/aeron-vs-gesture/: 21% avg scroll depth — content below fold not seen
+- history.jsonl total dates: 110
+
+
+## [2026-12-21] gsc-analyze | GSC Intelligence Analysis
+
+- CTR leaks: 23 (top leak: /best-office-chairs-under-500/ — "best office chair under $500")
+- Opportunities: 43 actionable
+- AIO suspects: 0
+- Affiliate alerts: 3 high-urgency
+- Site momentum: Impressions down 50.5% WoW (1638 vs 3307), clicks down 76.7% (7 vs 30), avg position declining (1.3 spots)
+- Query entropy: 3 fragmented pages
+- Hub candidates: 6
+- Transition opportunities: 0
+- AIO recommendations: 0
+- Page velocity: 45 pages
+- Link audit: 0 high-impression pages with < 3 inbound links
+
+
+## [2026-12-21] gsc-pull | GSC Data Pull
+
+- Period: 2026-09-22 → 2026-12-21 (90 days)
+- Pages: 48 | Queries: 200 | PageQuery pairs: 500
+- Device rows: 104 | Daily trend rows: 89
+- Clicks: 334 | Impressions: 33778 | Avg pos: 9.1
+
+
 ## [2026-12-19] clarity-history | Behavioral Data
 
 - Window: 2 days ending 2026-12-19
