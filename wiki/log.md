@@ -2,6 +2,20 @@
 type: log
 ---
 
+## [2026-12-25] clarity-history | Behavioral Data
+
+- Window: 2 days ending 2026-12-25
+- Pages recorded: 23
+- Device split: {"mobile":0.25,"tablet":0.15,"pc":0.6,"other":0}
+- Behavioral alerts: 12
+  - [low-scroll-depth] https://tallchairadvisor.com/office-chairs-for-tall-people/: 35% avg scroll depth — content below fold not seen
+  - [low-scroll-depth] https://tallchairadvisor.com/why-standard-chairs-dont-fit/: 33% avg scroll depth — content below fold not seen
+  - [low-scroll-depth] https://tallchairadvisor.com/best-office-chairs-under-500/: 27% avg scroll depth — content below fold not seen
+  - [low-scroll-depth] https://tallchairadvisor.com/best-big-and-tall-office-chairs/?utm_source=perplexity: 27% avg scroll depth — content below fold not seen
+  - [low-scroll-depth] https://tallchairadvisor.com/office-chairs-for-6-foot-6/: 24% avg scroll depth — content below fold not seen
+- history.jsonl total dates: 112
+
+
 ## [2026-12-23] clarity-history | Behavioral Data
 
 - Window: 2 days ending 2026-12-23
