@@ -2,6 +2,52 @@
 type: log
 ---
 
+## [2026-12-28] ga4-pull | GA4 Data Pull
+
+- Period: 2026-11-30 → 2026-12-28 (28 days)
+- Sessions: 866 | Users: 793 | Views: 943
+- Engagement rate: 34.8% | Avg duration: 81s
+- Affiliate clicks: 182 | ChatGPT sessions: 5
+- Pages: 51 | Channels: 5
+
+
+## [2026-12-28] clarity-history | Behavioral Data
+
+- Window: 2 days ending 2026-12-28
+- Pages recorded: 28
+- Device split: {"mobile":0.229,"tablet":0.042,"pc":0.729,"other":0}
+- Behavioral alerts: 13
+  - [low-scroll-depth] https://tallchairadvisor.com/chairs/herman-miller-aeron/tall-people/: 36% avg scroll depth — content below fold not seen
+  - [low-scroll-depth] https://tallchairadvisor.com/chairs/herman-miller-aeron/size-guide/#1: 32% avg scroll depth — content below fold not seen
+  - [low-scroll-depth] https://tallchairadvisor.pages.dev/aeron-vs-gesture/: 30% avg scroll depth — content below fold not seen
+  - [low-scroll-depth] https://tallchairadvisor.com/office-chairs-for-6-foot-4/: 26% avg scroll depth — content below fold not seen
+  - [low-scroll-depth] https://tallchairadvisor.com/review/gesture/: 25% avg scroll depth — content below fold not seen
+- history.jsonl total dates: 114
+
+
+## [2026-12-28] gsc-analyze | GSC Intelligence Analysis
+
+- CTR leaks: 22 (top leak: /aeron-vs-gesture/ — "steelcase gesture vs herman miller aeron")
+- Opportunities: 38 actionable
+- AIO suspects: 0
+- Affiliate alerts: 3 high-urgency
+- Site momentum: Impressions up 43.9% WoW (2357 vs 1638), clicks up 142.9% (17 vs 7), avg position stable
+- Query entropy: 4 fragmented pages
+- Hub candidates: 9
+- Transition opportunities: 0
+- AIO recommendations: 0
+- Page velocity: 46 pages
+- Link audit: 1 high-impression pages with < 3 inbound links
+
+
+## [2026-12-28] gsc-pull | GSC Data Pull
+
+- Period: 2026-09-29 → 2026-12-28 (90 days)
+- Pages: 47 | Queries: 200 | PageQuery pairs: 500
+- Device rows: 103 | Daily trend rows: 89
+- Clicks: 332 | Impressions: 32639 | Avg pos: 9.5
+
+
 ## [2026-12-27] clarity-history | Behavioral Data
 
 - Window: 2 days ending 2026-12-27

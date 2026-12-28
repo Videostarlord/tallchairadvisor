@@ -1,19 +1,19 @@
 ---
 type: concept
-last_updated: 2026-12-21
+last_updated: 2026-12-28
 sources: [data/gsc/analysis.json]
 tags: [gsc, intelligence, opportunities, ctr, weekly]
 ---
 
 # GSC Weekly Intelligence Digest
 
-**Generated 2026-12-21 by gsc-analyze.ts** | Read this before writing strategy.ts prompt.
+**Generated 2026-12-28 by gsc-analyze.ts** | Read this before writing strategy.ts prompt.
 
 ---
 
 ## Momentum
 
-Impressions down 50.5% WoW (1638 vs 3307), clicks down 76.7% (7 vs 30), avg position declining (1.3 spots)
+Impressions up 43.9% WoW (2357 vs 1638), clicks up 142.9% (17 vs 7), avg position stable
 
 ---
 
@@ -21,11 +21,11 @@ Impressions down 50.5% WoW (1638 vs 3307), clicks down 76.7% (7 vs 30), avg posi
 
 | Page | Type | Impressions | Position | Action |
 |------|------|-------------|----------|--------|
-| /chairs/herman-miller-aeron/size-guide/ | content-depth | 1942 impr | pos 17.7 | pos 17.7 with 1942 impr — content too thin or lacks E-E-A-T signals, needs depth upgrade |
-| /monitor-arm-tall-people/ | near-p1 | 3122 impr | pos 5.9 | pos 5.9 with 2188 addressable impr — expand content depth + internal links to push into top 5 |
-| /chairs/herman-miller-aeron/ | content-depth | 789 impr | pos 27.1 | pos 27.1 with 789 impr — content too thin or lacks E-E-A-T signals, needs depth upgrade |
-| /office-chairs-for-tall-people/ | near-p1 | 5525 impr | pos 7.6 | pos 7.6 with 1091 addressable impr (of 5525 total — 20% named) — expand content depth + internal links to push into top 5 |
-| /review/gesture/ | near-p1 | 2240 impr | pos 6.6 | pos 6.6 with 719 addressable impr (of 2240 total — 32% named) — expand content depth + internal links to push into top 5 |
+| /chairs/herman-miller-aeron/size-guide/ | content-depth | 1909 impr | pos 17.6 | pos 17.6 with 1909 impr — content too thin or lacks E-E-A-T signals, needs depth upgrade |
+| /monitor-arm-tall-people/ | near-p1 | 3068 impr | pos 5.9 | pos 5.9 with 2161 addressable impr — expand content depth + internal links to push into top 5 |
+| /review/aeron-size-c/ | content-depth | 1387 impr | pos 15.1 | pos 15.1 with 1387 impr — content too thin or lacks E-E-A-T signals, needs depth upgrade |
+| /chairs/herman-miller-aeron/ | content-depth | 772 impr | pos 29.7 | pos 29.7 with 772 impr — content too thin or lacks E-E-A-T signals, needs depth upgrade |
+| /office-chairs-for-tall-people/ | near-p1 | 5817 impr | pos 7.8 | pos 7.8 with 1315 addressable impr (of 5817 total — 23% named) — expand content depth + internal links to push into top 5 |
 
 ---
 
@@ -33,11 +33,11 @@ Impressions down 50.5% WoW (1638 vs 3307), clicks down 76.7% (7 vs 30), avg posi
 
 | Page | Query | Impr | Position | CTR (exp) | Lost clicks/wk |
 |------|-------|------|----------|-----------|----------------|
-| /best-office-chairs-under-500/ | "best office chair under $500" | 31 impr | pos 3.3 | 0% (exp 12%) | ~0.29/wk |
-| /aeron-vs-gesture/ | "steelcase gesture vs herman miller aeron" | 150 impr | pos 9.2 | 0% (exp 2.2%) | ~0.26/wk |
-| /review/leap-plus/ | "steelcase leap plus" | 293 impr | pos 10.7 | 0.34% (exp 2%) | ~0.38/wk |
-| /aeron-vs-leap-plus/ | "aeron plus" | 173 impr | pos 8.3 | 0% (exp 2.5%) | ~0.34/wk |
-| /gesture-vs-leap-plus/ | "steelcase leap vs gesture" | 150 impr | pos 9.5 | 0.67% (exp 2.2%) | ~0.18/wk |
+| /aeron-vs-gesture/ | "steelcase gesture vs herman miller aeron" | 157 impr | pos 9.3 | 0% (exp 2.2%) | ~0.27/wk |
+| /review/leap-plus/ | "steelcase leap plus" | 303 impr | pos 10.7 | 0.33% (exp 2%) | ~0.39/wk |
+| /aeron-vs-leap-plus/ | "aeron plus" | 159 impr | pos 8.4 | 0% (exp 2.5%) | ~0.31/wk |
+| /best-office-chairs-under-500/ | "best office chair under $500" | 32 impr | pos 4.1 | 0% (exp 8%) | ~0.2/wk |
+| /gesture-vs-leap-plus/ | "steelcase leap vs gesture" | 144 impr | pos 9.5 | 0.69% (exp 2.2%) | ~0.17/wk |
 
 
 
@@ -45,23 +45,23 @@ Impressions down 50.5% WoW (1638 vs 3307), clicks down 76.7% (7 vs 30), avg posi
 
 ## Affiliate Alerts
 
-- **/aeron-vs-gesture/** [high]: 350 buyer-intent impr | queries: steelcase gesture vs herman miller aeron, aeron vs gesture
-- **/gesture-vs-leap-plus/** [high]: 263 buyer-intent impr | queries: steelcase leap vs gesture, gesture vs leap v2
-- **/best-office-chairs-under-500/** [high]: 257 buyer-intent impr | queries: best office chair under 50, best office chair under 500
+- **/aeron-vs-gesture/** [high]: 360 buyer-intent impr | queries: steelcase gesture vs herman miller aeron, aeron vs gesture
+- **/best-office-chairs-under-500/** [high]: 286 buyer-intent impr | queries: best office chair under 50, best office chair under 500
+- **/gesture-vs-leap-plus/** [high]: 256 buyer-intent impr | queries: steelcase leap vs gesture, gesture vs leap v2
 
 ---
 
 ## Cannibalization Risks
 
-- **"steelcase leap plus"** [medium risk]: /review/leap-plus/ vs /chairs/steelcase-leap-plus/ vs /chairs/steelcase-leap-plus/tall-people/ (304 impr)
-- **"herman miller aeron sizes"** [high risk]: /chairs/herman-miller-aeron/ vs /chairs/herman-miller-aeron/size-guide/ (194 impr)
-- **"herman miller aeron size c"** [medium risk]: /review/aeron-size-c/ vs /chairs/herman-miller-aeron/ vs /chairs/herman-miller-aeron/size-guide/ vs /chairs/herman-miller-aeron/tall-people/ (178 impr)
+- **"steelcase leap plus"** [medium risk]: /review/leap-plus/ vs /chairs/steelcase-leap-plus/ vs /chairs/steelcase-leap-plus/tall-people/ (317 impr)
+- **"herman miller aeron size c"** [medium risk]: /review/aeron-size-c/ vs /chairs/herman-miller-aeron/ vs /chairs/herman-miller-aeron/size-guide/ vs /chairs/herman-miller-aeron/tall-people/ (214 impr)
+- **"herman miller aeron sizes"** [high risk]: /chairs/herman-miller-aeron/ vs /chairs/herman-miller-aeron/size-guide/ (187 impr)
 
 ---
 
 ## Device Split
 
-Mobile: 21% of impressions | Mobile CTR 0.31% vs Desktop 0.25% (gap: -0.06pp)
+Mobile: 23% of impressions | Mobile CTR 0.26% vs Desktop 0.24% (gap: -0.02pp)
 
 ---
 
@@ -70,29 +70,33 @@ Mobile: 21% of impressions | Mobile CTR 0.31% vs Desktop 0.25% (gap: -0.06pp)
 **Most fragmented pages** (topic generalists, low per-cluster authority):
 | Page | Entropy | Clusters | Regime |
 |------|---------|----------|--------|
-| /best-office-chairs-under-500/ | 3.988 | 69 | fragmented |
-| / | 3.779 | 23 | fragmented |
-| /chair-headrest-tall-people/ | 3.764 | 16 | fragmented |
+| / | 4.322 | 33 | fragmented |
+| /chair-headrest-tall-people/ | 4.031 | 21 | fragmented |
+| /best-office-chairs-under-500/ | 3.929 | 69 | fragmented |
+| /chairs/steelcase-gesture/ | 3.625 | 22 | fragmented |
 
 
 **Most concentrated pages** (single-keyword risk):
 | Page | Entropy | Clusters | Regime |
 |------|---------|----------|--------|
-| /review/leap-plus/ | 0.057 | 2 | concentrated |
-| /gesture-vs-leap-plus/ | 0.74 | 2 | concentrated |
-| /chairs/steelcase-gesture/seat-depth/ | 0.764 | 7 | concentrated |
+| /review/leap-plus/ | 0.055 | 2 | concentrated |
+| /chairs/steelcase-gesture/seat-depth/ | 0.533 | 5 | concentrated |
+| /gesture-vs-leap-plus/ | 0.751 | 2 | concentrated |
 
 
 ---
 
 ## Impression Gravity (Hub Candidates)
 
-- **/chairs/herman-miller-aeron/size-guide/**: 21 clusters, gravity score 159
-- **/chairs/herman-miller-aeron/**: 17 clusters, gravity score 113.4
-- **/best-office-chairs-under-500/**: 15 clusters, gravity score 108.08
-- **/aeron-vs-gesture/**: 12 clusters, gravity score 83.86
-- **/chairs/steelcase-gesture/**: 11 clusters, gravity score 73.72
-- **/chairs/steelcase-gesture/weight-limit/**: 8 clusters, gravity score 48.82
+- **/chairs/herman-miller-aeron/size-guide/**: 21 clusters, gravity score 158.64
+- **/chairs/herman-miller-aeron/**: 18 clusters, gravity score 119.68
+- **/best-office-chairs-under-500/**: 13 clusters, gravity score 94.44
+- **/aeron-vs-gesture/**: 13 clusters, gravity score 91.13
+- **/chairs/steelcase-gesture/**: 11 clusters, gravity score 71.78
+- **/chairs/steelcase-leap-plus/tall-people/**: 11 clusters, gravity score 65.91
+- **/chairs/steelcase-gesture/weight-limit/**: 9 clusters, gravity score 53.58
+- **/aeron-vs-leap-plus/**: 8 clusters, gravity score 45.76
+- **/chairs/steelcase-leap-plus/**: 8 clusters, gravity score 40.24
 
 ---
 
@@ -112,11 +116,11 @@ _No AIO suspects in current CTR leak set_
 
 | Page | Cur Pos | Prev Pos | Pos Δ | Impr Δ | Trend |
 |------|---------|----------|-------|--------|-------|
-| /chairs/steelcase-leap-plus/ | 12.4 | 10.9 | +1.5 | -12 | stable |
-| /review/sihoo-doro-s300/ | 16.6 | 15.2 | +1.4 | 0 | stable |
-| /chairs/herman-miller-aeron/ | 26.3 | 25.4 | +0.9 | +48 | stable |
-| /heavy-duty-ergonomic-chairs-tall-people/ | 11 | 10.1 | +0.9 | +33 | stable |
-| /how-to-adjust-chair/ | 10.6 | 9.9 | +0.7 | -1 | stable |
+| /how-to-adjust-chair/ | 12.8 | 10.6 | +2.2 | +1 | falling |
+| /fit-guides/ | 10.2 | 8.7 | +1.5 | +4 | stable |
+| /chairs/steelcase-leap-plus/ | 13.4 | 12.4 | +1 | -44 | falling |
+| /chairs/herman-miller-aeron/ | 27.1 | 26.3 | +0.8 | +37 | stable |
+| /review/aeron-size-c/ | 12.7 | 11.9 | +0.8 | -8 | stable |
 
 ---
 
