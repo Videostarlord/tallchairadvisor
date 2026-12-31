@@ -2,6 +2,20 @@
 type: log
 ---
 
+## [2026-12-31] clarity-history | Behavioral Data
+
+- Window: 2 days ending 2026-12-31
+- Pages recorded: 25
+- Device split: {"mobile":0.125,"pc":0.875,"other":0}
+- Behavioral alerts: 14
+  - [low-scroll-depth] https://tallchairadvisor.pages.dev/: 35% avg scroll depth — content below fold not seen
+  - [low-scroll-depth] https://tallchairadvisor.com/office-chairs-for-tall-people/: 30% avg scroll depth — content below fold not seen
+  - [low-scroll-depth] https://tallchairadvisor.com/chair-headrest-tall-people/: 29% avg scroll depth — content below fold not seen
+  - [low-scroll-depth] https://tallchairadvisor.com/review/aeron-size-c/: 26% avg scroll depth — content below fold not seen
+  - [low-scroll-depth] https://tallchairadvisor.com/chairs/herman-miller-aeron/size-guide/: 24% avg scroll depth — content below fold not seen
+- history.jsonl total dates: 116
+
+
 ## [2026-12-29] clarity-history | Behavioral Data
 
 - Window: 2 days ending 2026-12-29
