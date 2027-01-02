@@ -233,7 +233,11 @@ const breadcrumbs: { name: string; href: string }[] = breadcrumbSchema?.itemList
           };
 
           document.addEventListener('click', trackAffiliateClick, true);
-          document.addEventListener('auxclick', trackAffiliateClick, true);
+          // auxclick also fires for right click (button 2) when the context
+          // menu opens; only a middle click (button 1) opens the link.
+          document.addEventListener('auxclick', (event) => {
+            if (event.button === 1) trackAffiliateClick(event);
+          }, true);
         </script>
       </>
     )}

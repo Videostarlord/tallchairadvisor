@@ -451,4 +451,11 @@ const schema = [
         </ul>
       </nav>
   </article>
+  <style is:global>
+    /* Raw citation text contains unbroken URLs; let article paragraphs and
+       list items wrap them instead of widening the page. Tables keep their
+       own overflow-x-auto scrolling (cells are not targeted). Page-scoped. */
+    .container-article .prose-tca p,
+    .container-article .prose-tca li { overflow-wrap: anywhere; }
+  </style>
 </Layout>
